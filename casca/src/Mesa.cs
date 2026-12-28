@@ -20,7 +20,7 @@ namespace Config {
     public static void Encerrar() { if (!Aberta) return; try { System.Threading.EventWaitHandle.OpenExisting(Nome + "Fim").Set(); } catch (Exception e) { Dados.Erro(e); } for (int i = 0; i < 30 && Aberta; i++) System.Threading.Thread.Sleep(100); }
     public static int Rodar() {
       bool novo; var mx = new System.Threading.Mutex(true, Nome, out novo); if (!novo) return 0; bool x; var fim = new System.Threading.EventWaitHandle(false, System.Threading.EventResetMode.AutoReset, Nome + "Fim", out x);
-      Telas.Iniciar(); Prog.Marcar(); Ui.ChaveModo = "SystemUsesLightTheme"; var app = Prog.Novo(); Ui.AoRecado = s => Balao.Mostrar(null, s); app.ShutdownMode = ShutdownMode.OnExplicitShutdown; app.SessionEnding += (o, e) => { Prog.Saindo = true; }; var m = new Mesa(); m.Show(); Prog.Casa(m.h);
+      Telas.Iniciar(); Prog.Marcar(); Ui.ChaveModo = "SystemUsesLightTheme"; var app = Prog.Novo(); Ui.AoRecado = s => Balao.Mostrar(null, s); app.ShutdownMode = ShutdownMode.OnExplicitShutdown; app.SessionEnding += (o, e) => { Prog.Saindo = true; }; var m = new Mesa(); m.Show(); Prog.Casa(m.h); Troca.Iniciar();
       int sem = 0, n = 0; var t = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromMilliseconds(500) }; t.Tick += (o, e) => { try { if (fim.WaitOne(0)) { Prog.Sair(0); return; } Prog.Escutar(); if (Prog.Saindo) return; if (++n % 2 == 0) { sem = Casca.Rodando ? 0 : sem + 1; if (sem > 5) { Prog.Sair(0); return; } if (Telas.EscalaMudou()) { Prog.Sair(0); return; } } m.Conferir(); } catch (Exception z) { Dados.Erro(z); } }; t.Start();
       app.Run(); GC.KeepAlive(mx); return 0;
     }

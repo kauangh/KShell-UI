@@ -103,7 +103,9 @@ namespace Config {
     public static bool Pastas {
       get { return Reg.Texto(@"HKCU\Software\Classes\Directory\shell", "") == Verbo; }
       set {
-        foreach (var c in Classes) { string k = @"Software\Classes\" + c + @"\shell"; if (value) { using (var r = Registry.CurrentUser.CreateSubKey(k)) r.SetValue("", Verbo); using (var r = Registry.CurrentUser.CreateSubKey(k + "\\" + Verbo)) r.SetValue("", "Abrir em Arquivos"); using (var r = Registry.CurrentUser.CreateSubKey(k + "\\" + Verbo + "\\command")) r.SetValue("", "\"" + Exe("Interface.exe") + "\" /arquivos \"%1\""); } else { using (var r = Registry.CurrentUser.OpenSubKey(k, true)) if (r != null) { if ((r.GetValue("") as string) == Verbo) r.DeleteValue("", false); r.DeleteSubKeyTree(Verbo, false); } } }
+        foreach (var c in Classes) { string k = @"Software\Classes\" + c + @"\shell"; if (value) { using (var r = Registry.CurrentUser.CreateSubKey(k)) r.SetValue("", Verbo); using (var r = Registry.CurrentUser.CreateSubKey(k + "\\" + Verbo)) r.SetValue("", "Abrir em Arquivos"); using (var r = Registry.CurrentUser.CreateSubKey(k + "\\" + Verbo + "\\command")) r.SetValue("", "\"" + Exe("Interface.exe") + "\" /pasta \"%1\""); } else { using (var r = Registry.CurrentUser.OpenSubKey(k, true)) if (r != null) { if ((r.GetValue("") as string) == Verbo) r.DeleteValue("", false); r.DeleteSubKeyTree(Verbo, false); } } }
+        // "Mostrar na pasta" e vários programas pedem estes dois verbos pelo nome. DelegateExecute vazio anula o do Explorer.
+        foreach (var v in new[] { "open", "explore" }) { string k = @"Software\Classes\Folder\shell\" + v, c = k + "\\command"; if (value) using (var r = Registry.CurrentUser.CreateSubKey(c)) { r.SetValue("", "\"" + Exe("Interface.exe") + "\" /pasta \"%1\""); r.SetValue("DelegateExecute", ""); } else { bool nossa; using (var r = Registry.CurrentUser.OpenSubKey(c)) nossa = r != null && (r.GetValue("") as string ?? "").IndexOf("Interface.exe\" /pasta", StringComparison.OrdinalIgnoreCase) >= 0; if (nossa) Registry.CurrentUser.DeleteSubKeyTree(k, false); } }
         Win.SHChangeNotify(0x8000000, 0, IntPtr.Zero, IntPtr.Zero);
       }
     }
