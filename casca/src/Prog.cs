@@ -53,8 +53,10 @@ namespace Config {
     }
 
     // Processo leve que acompanha a interface. Se ela cair, abre de novo; se cair demais, devolve o Windows original.
+    // Campos, e não variáveis: numa variável o .NET pode descartar a marca numa limpeza de memória, com o programa ainda aberto.
+    static Mutex marcaVigia, marcaBarra;
     static int Vigiar(bool completo) {
-      bool novo; var mx = new Mutex(true, "InterfaceKauanVigia", out novo); if (!novo) return 0; try { if (Casca.Admin) Casca.LimparCompat(); } catch (Exception e) { Dados.Erro(e); }
+      bool novo; marcaVigia = new Mutex(true, "InterfaceKauanVigia", out novo); if (!novo) return 0; try { if (Casca.Admin) Casca.LimparCompat(); } catch (Exception e) { Dados.Erro(e); }
       var quedas = new List<DateTime>(); while (true) {
         Process p; try { p = Process.Start(new ProcessStartInfo(Exe, "/barra" + (completo ? " completo" : "")) { UseShellExecute = false }); } catch (Exception e) { Dados.Erro(e); Devolver(completo); return 1; } p.WaitForExit(); int c = p.ExitCode; if (c == 77) continue; if (c == 79) return 0; if (c == 0 || c == 78) { Devolver(completo && c == 78); return 0; }
         quedas.Add(DateTime.Now); quedas.RemoveAll(x => (DateTime.Now - x).TotalSeconds > 60); if (quedas.Count >= 3) { Devolver(completo); return 1; } Thread.Sleep(400);
@@ -69,6 +71,7 @@ namespace Config {
     public static void Escutar() { if (Saindo) return; var d = File.GetLastWriteTimeUtc(Recado_); if (d == visto) return; string s; try { s = File.ReadAllText(Recado_); } catch { return; } if (s == "") return; visto = d; if (s.StartsWith("77")) Sair(77); else if (s.StartsWith("78")) Sair(78); }
 
     static int Interface() {
+      bool nb; marcaBarra = new Mutex(false, Casca.MarcaBarra, out nb);
       visto = File.GetLastWriteTimeUtc(Recado_); Telas.Iniciar(); if (!Completo) { for (int i = 0; i < 400 && Jans.BarraOriginal() == IntPtr.Zero && !Teste; i++) Thread.Sleep(100); Barra.Original(false); }
       if (Dados.Op("bloquear", "0") == "1") try { Casca.Bloquear(true); Casca.Encerrar(); } catch (Exception e) { Dados.Erro(e); }
       Jans.SetCurrentProcessExplicitAppUserModelID("Kauan.Interface"); if (Reg.Num(@"HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Personalize", "SystemUsesLightTheme", 1) != Reg.Num(@"HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Personalize", "AppsUseLightTheme", 1)) { }

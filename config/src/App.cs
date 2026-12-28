@@ -19,10 +19,11 @@ namespace Config {
     public static Pag Atual; static Pg pg;
     static T F<T>(string n) where T : class { return jan.FindName(n) as T; }
 
+    static Mutex marca; // campo, para o .NET não descartar
     [STAThread]
     static void Main(string[] a) {
       if (Elevar.Passar(Elevar.Config, ref a, "/pagina [a-z0-9]+")) return;
-      bool novo; var mutex = new Mutex(true, "ConfiguracoesKauan", out novo); if (!novo && a.Length == 0) { foreach (var q in System.Diagnostics.Process.GetProcessesByName(System.Diagnostics.Process.GetCurrentProcess().ProcessName)) if (q.MainWindowHandle != IntPtr.Zero && q.Id != System.Diagnostics.Process.GetCurrentProcess().Id) { Win.ShowWindow(q.MainWindowHandle, 9); Win.SetForegroundWindow(q.MainWindowHandle); return; } }
+      bool novo; marca = new Mutex(true, "ConfiguracoesKauan", out novo); if (!novo && a.Length == 0) { foreach (var q in System.Diagnostics.Process.GetProcessesByName(System.Diagnostics.Process.GetCurrentProcess().ProcessName)) if (q.MainWindowHandle != IntPtr.Zero && q.Id != System.Diagnostics.Process.GetCurrentProcess().Id) { Win.ShowWindow(q.MainWindowHandle, 9); Win.SetForegroundWindow(q.MainWindowHandle); return; } }
       var app = new Application();
       app.DispatcherUnhandledException += (o, e) => { e.Handled = true; Registrar(e.Exception); if (Ui.Jan != null) Ui.Recado("Algo deu errado: " + e.Exception.Message); };
       AppDomain.CurrentDomain.UnhandledException += (o, e) => Registrar(e.ExceptionObject as Exception);
@@ -40,7 +41,7 @@ namespace Config {
 #if TESTE
       if (a.Length > 0 && a[0] == "/fotos") jan.Loaded += (o, e) => Fotos(a);
 #endif
-      Elevar.Frente(jan); app.Run(jan); GC.KeepAlive(mutex);
+      Elevar.Frente(jan); app.Run(jan); GC.KeepAlive(marca);
     }
     static void Registrar(Exception e) { try { var d = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Configuracoes"); Directory.CreateDirectory(d); File.AppendAllText(Path.Combine(d, "erros.log"), DateTime.Now + " " + (Atual == null ? "" : Atual.Id) + "\r\n" + e + "\r\n\r\n"); } catch { } }
     static System.Windows.Threading.DispatcherTimer tema;

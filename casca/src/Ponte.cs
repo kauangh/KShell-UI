@@ -52,7 +52,9 @@ namespace Config {
     }
     static object Local(string p) { var i = Sh.Pidl(p); if (i == IntPtr.Zero) return null; try { var b = new byte[ILGetSize(i)]; Marshal.Copy(i, b, 0, b.Length); return b; } finally { ILFree(i); } }
     void Registrar() {
-      object l = Local(pasta), nada = null; if (l == null) return; js = (IJanelasPasta)new JanelasPasta(); const int Classe = 1; int c = js.RegisterPending(GetCurrentThreadId(), ref l, ref nada, Classe); cookie = js.Register(this, h.ToInt32(), Classe); if (cookie == 0) cookie = c; js.OnNavigate(cookie, ref l);
+      object l = Local(pasta), nada = null; if (l == null) return; js = (IJanelasPasta)new JanelasPasta(); const int Classe = 1; int c = js.RegisterPending(GetCurrentThreadId(), ref l, ref nada, Classe); string erro = "";
+      foreach (int k in new[] { Classe, 0, 2 }) try { cookie = js.Register(this, h.ToInt32(), k); if (cookie != 0) break; } catch (Exception e) { erro += " classe " + k + ": " + e.GetType().Name + " 0x" + e.HResult.ToString("X8"); }
+      if (cookie == 0) { try { js.Revoke(c); } catch { } js = null; Dados.Erro(new Exception("mostrar na pasta: janela " + h + erro)); return; } js.OnNavigate(cookie, ref l);
     }
 #if TESTE
     // Percorre a tabela de funções como um programa de fora faria.

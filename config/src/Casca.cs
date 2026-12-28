@@ -18,6 +18,9 @@ namespace Config {
     public static string Exe(string n) { var p = Path.Combine(Dir, n); return File.Exists(p) ? p : Path.Combine(DirAntigo, n); }
     public static bool Existe { get { return File.Exists(Exe("Interface.exe")); } }
     // As janelas de Arquivos usam o mesmo programa, por isso quem conta é a trava do vigia.
+    public const string MarcaBarra = "InterfaceKauanBarra"; static bool Marca(string n) { try { Mutex.OpenExisting(n).Close(); return true; } catch (UnauthorizedAccessException) { return true; } catch { return false; } }
+    // A área de trabalho só pode fechar quando não há mais vigia nem barra.
+    public static bool AlgumaParte { get { return Rodando || Marca(MarcaBarra); } }
     public static bool Rodando { get { try { Mutex.OpenExisting("InterfaceKauanVigia").Close(); return true; } catch (UnauthorizedAccessException) { return true; } catch { return false; } } }
     public static bool Admin { get { try { return new System.Security.Principal.WindowsPrincipal(System.Security.Principal.WindowsIdentity.GetCurrent()).IsInRole(System.Security.Principal.WindowsBuiltInRole.Administrator); } catch { return false; } } }
 
