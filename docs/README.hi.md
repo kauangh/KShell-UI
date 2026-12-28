@@ -12,8 +12,8 @@ KShell UI, Windows के इंटरफ़ेस की जगह अपना
 
 ## डाउनलोड
 
-- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): सब कुछ
-- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): केवल स्टोर
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup.exe): सब कुछ
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup.exe): केवल स्टोर
 
 ## ज़रूरी
 
