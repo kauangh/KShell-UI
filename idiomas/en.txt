@@ -1,0 +1,1330 @@
+The file
+is in use. Close the program and try again.
+Choose the language
+Next
+Cancel
+Update Interface
+Install Interface
+Taskbar, Start menu, file explorer, Settings and Universal Store. Nothing in Windows is deleted.
+What to install
+Taskbar, Start and Files
+They take the place of the originals
+New look, opens as administrator
+Settings
+Always included, with the interface options
+When signing in to Windows
+Open in place of the Windows taskbar and Start
+Starts by itself at every sign-in
+Use in place of the whole Explorer
+These stop working: Microsoft Store apps, the original Settings, on-screen notifications and Windows + V
+Prevent the original Start and Search from opening
+They come back if you return to the original or uninstall
+Open folders in the new explorer
+When other programs open a folder or drive
+Shortcuts
+Desktop shortcuts
+Settings, Universal Store and Back to original Windows
+Refresh
+Install
+Close Settings and Universal Store if they are open.
+Waiting
+In progress
+It didn't work
+Try again
+Close
+Close running versions
+Copy the programs
+Create the shortcuts
+Set up Windows sign-in
+Open the interface
+Installing
+All set
+Sign out and back in for it to take the place of the whole Explorer.
+The interface is already open. To go back to the original, right-click an empty area of the taskbar or use the Back to original Windows shortcut.
+The programs are in the Start menu.
+Open Settings
+Removes the interface, Settings and Universal Store from this computer and brings back the Windows taskbar, Start and Search. Programs you installed through the store stay.
+Uninstall
+Uninstalling
+Restore the original Windows and remove the programs
+Removed
+If the original Start doesn't open right away, sign out and back in.
+Files
+Interface Settings
+Back to original Windows
+Accessibility
+Automotive
+Games
+Creativity and media
+Development
+Productivity
+Utilities and tools
+Other
+Close tab
+New tab
+Home
+This PC
+Recycle Bin
+Network
+USB drive
+DVD drive
+Local Disk
+Windows can't find "
+Search in
+Loading...
+The Recycle Bin is empty.
+This folder is empty.
+You don't have permission to open this folder.
+Searching...
+Search doesn't work in this location.
+No items match your search.
+items, searching...
+Back
+Up
+Previous folders
+Subfolders of
+No subfolders
+Desktop
+Documents
+Pictures
+Music
+Videos
+Open in new tab
+Unpin from Quick access
+Empty Recycle Bin
+Properties
+Quick access
+Recent
+Open
+Open file location
+Files you open appear here.
+Devices and drives
+free of
+Eject
+Name
+Folder
+Date modified
+Type
+Size
+Large icons
+Details
+New
+Cut
+Copy
+Paste
+Rename
+Delete
+Sort
+View
+Extract all
+Restore
+item
+items
+selected
+selected
+Select an item to see its details.
+items selected
+Modified on
+Location
+Open a folder on the computer to do this.
+Empty the Recycle Bin?
+All items in the Recycle Bin will be permanently deleted.
+Empty
+Recycle Bin emptied.
+The Recycle Bin was already empty.
+New folder
+You don't have permission to create items in this folder.
+items?
+All selected items will open at once.
+Text Document
+Compressed (zipped) folder
+Ascending
+Descending
+File name extensions
+Hidden items
+Sort by
+Open in Terminal
+Copy folder path
+Open in new window
+Delete permanently
+Open with...
+Run as administrator
+Pin to Quick access
+Compress to ZIP file
+Copy as path
+Show more options
+Tiles
+Extra large icons
+Notifications
+Clear all
+No new notifications
+notification
+notifications
+Couldn't read the notifications.
+Show or hide the calendar
+Next month
+Previous month
+Taskbar
+Start
+Search
+Task view
+Show hidden icons
+Network, volume and battery
+Clock and notifications
+Show desktop
+Hide from taskbar
+Always show on taskbar
+No hidden icons
+App
+Unpin from taskbar
+Pin to taskbar
+End task
+Windows didn't allow this program to be ended.
+Close window
+Close all windows
+Installed apps
+Power options
+System
+Device Manager
+Network Connections
+Disk Management
+Terminal (Admin)
+Task Manager
+File Explorer
+Run
+Shut down or sign out
+Taskbar settings
+Appearance
+Icons in the center
+Icons on the left
+Search box
+Go back to the Windows taskbar
+The program took too long to respond.
+Search for apps, settings and documents
+Change account settings
+Lock
+Sign out
+Account:
+Power
+Unpin from Start
+Pin to Start
+Pinned
+Recommended
+Show all
+View:
+All
+Loading apps...
+See all in
+Recently added
+Now
+min ago
+h ago
+d ago
+Apps
+More
+Run command
+Search the web
+Files and folders
+Category
+Grid
+List
+These items can't be copied from here.
+Weak
+The destination folder is inside the source folder.
+These items can't be deleted from here.
+Compressing...
+Compressed folder created.
+Extracting...
+This archive has unsafe paths and was not fully extracted.
+Files extracted.
+Display settings
+Personalize
+Couldn't open this location.
+Windows didn't open this location.
+File folder
+File
+Access denied.
+The file or shortcut was not found.
+Windows didn't open this item.
+Windows didn't allow this action.
+Windows didn't complete this action.
+Your interface is active
+Right-click an empty area of the taskbar to change its look or go back to the Windows taskbar.
+Something went wrong:
+Go back to the Windows interface?
+The original Explorer comes back now and every time you sign in.
+Sleep
+Shut down
+Restart
+Quick settings
+See
+No Wi-Fi adapter was found.
+Airplane mode
+Energy saver
+Saves energy whenever the computer is on battery
+Live captions
+All settings
+Battery
+No Wi-Fi
+Available
+No Bluetooth
+Not connected
+Brightness
+Mute
+Sound output
+More Wi-Fi settings
+Searching for networks...
+Wi-Fi is off.
+No networks nearby.
+Open Location
+Connected
+Secured
+Open
+Disconnect
+Open in Settings
+Enter the network security key
+Connect automatically
+Connect
+The password must have at least 8 characters.
+More Bluetooth settings
+Loading devices...
+Connected
+Paired
+No paired devices.
+More volume settings
+Volume mixer
+Unknown error.
+On
+Off
+The interface isn't installed yet. Use the installer to add the taskbar, Start and explorer to this computer.
+The interface is active
+The interface is closed
+Its own taskbar, Start and panels in place of the originals
+Windows is using the original taskbar and Start
+Reopen
+Open now
+Language
+Interface language
+Applies to the taskbar, Start, Files, Settings and Universal Store
+Alignment
+Center
+Left
+Translucency effect
+On the taskbar, Start and panels. Also depends on transparency effects in Colors
+Task view button
+Seconds on the clock
+End task on right-click
+Forces a frozen program to close
+Start menu
+All apps view
+New apps and recently opened files
+Open folders in the interface's explorer
+When a folder or drive is opened from the desktop or other programs
+Folder view
+Checking
+Open the interface with Windows
+As administrator, without asking. The original taskbar stays hidden from sign-in
+Both are still loaded in the background, unused
+Takes effect again when the interface opens
+The block is on, but Windows still keeps one of them open
+Blocked: neither of them is running
+Windows didn't allow the block to be changed.
+Also replaces the desktop. Some Windows features stop working
+Closes the interface and releases the original Start and Search
+Go back to Explorer
+Done. Explorer comes back at the next sign-in.
+Use at sign-in
+Use in place of Explorer?
+Done. Sign out and back in to use it.
+Windows didn't allow this option to be saved.
+Windows protects this option from changes by other programs.
+The command took too long.
+The command ended with code
+Couldn't open:
+Windows refused the change.
+This Windows doesn't offer this feature.
+Windows took too long to respond.
+No adapter was found.
+Connect the computer to the internet before using the hotspot.
+The hotspot couldn't be turned
+on
+off
+(code
+Windows couldn't remove the device.
+Local account
+Open this page in Windows
+Couldn't load this page:
+Open in Windows
+No results
+Windows Security
+Control Panel
+Open in Files
+Windows only shows Wi-Fi networks when Location is on.
+The Windows Wi-Fi service (WlanSvc) is stopped.
+Couldn't connect. Check the password.
+Windows didn't accept this network's details. Check the password.
+Couldn't connect to "
+Check the password.
+Unnamed device
+Turn on Bluetooth first.
+Couldn't remove it (code
+Pairing canceled.
+Couldn't start pairing (code
+Pairing wasn't completed. Put the device in pairing mode and try again (code
+Computer
+Phone
+Audio
+Keyboard or mouse
+Imaging
+Other device
+Audio device
+Windows refused to switch the device.
+System sounds
+The monitor doesn't accept this video mode.
+Windows didn't apply the change (code
+Monitor not found.
+Windows didn't apply the scale.
+Windows didn't switch the plan.
+Windows refused the change (code
+The power mode can only be changed with the Balanced plan.
+Display
+Monitors, brightness, resolution, scale
+Sound
+Volume levels, output, input, sound devices
+Alerts from apps and system
+Focus
+Reduce distractions
+Power & battery
+Screen and sleep, power mode, energy saver
+Storage
+Storage space, drives, cleanup
+Nearby sharing
+Who can send content to this computer
+Multitasking
+Snap windows, desktops, task switching
+Advanced
+File Explorer, developer features
+Activation
+Activation state, product key
+Troubleshoot
+Recommended troubleshooters, history
+Recovery
+Reset, advanced startup, restore
+Projecting to this PC
+Permissions, pairing PIN, discoverability
+Remote Desktop
+Connection permissions
+Clipboard
+Cut and copy history, clear
+System components
+Components preinstalled in Windows
+AI components
+AI components installed on the computer
+Optional features
+Extra functionality for your device
+About
+Device specifications, rename computer
+Bluetooth & devices
+Devices
+Bluetooth devices, add and remove
+Printers & scanners
+Default printer, queue, remove
+Mobile devices
+Access your mobile devices from the computer
+Cameras
+Connected cameras
+Buttons, mouse pointer speed, scrolling
+Keyboard
+Character repeat
+Taps, gestures, scrolling, zoom
+AutoPlay
+Defaults for removable drives and memory cards
+Use AutoPlay for all media and devices
+Connection and charger notifications
+Connection notifications
+Notify me of issues connecting USB devices
+Show a notification if the computer is charging slowly over USB
+Network & internet
+Connect, manage known networks
+IP address, DNS, properties
+Add, connect, manage
+Mobile hotspot
+Share your internet connection
+Stop wireless communication
+Proxy server for Wi-Fi and Ethernet connections
+Dial-up
+Set up a dial-up internet connection
+Advanced network settings
+Network adapters, DNS, network reset
+Personalization
+Taskbar, Start, files and startup with Windows
+Background
+Background image, color, fit
+Colors
+Accent color, transparency effects, color theme
+Themes
+Apply installed themes
+Dynamic Lighting
+Connected devices, effects
+Lock screen
+Lock screen images, apps
+Text input
+Touch keyboard, voice typing, emoji
+Recent items and apps, layout
+Taskbar
+Taskbar behaviors, system pins
+Fonts
+Install, view
+Uninstall and manage apps on the computer
+Advanced app settings
+Where to get apps, archive apps
+Default apps
+Defaults for file and link types
+Actions
+Windows can recommend actions from these apps
+Offline maps
+Downloads, storage location
+Apps for websites
+Websites that can open in an app
+Video playback
+Video adjustments, HDR streaming
+Startup
+Apps that start automatically when you sign in
+Accounts
+Your info
+Profile picture
+Your accounts
+Add or manage accounts used in Windows
+Sign-in options
+Windows Hello, security key, password
+Family
+Manage your family group
+Other users
+Accounts that have access to this device
+Windows Backup
+Back up files, apps, preferences
+Access work or school
+Organization resources
+Passkeys
+Sign in to apps and websites with face, fingerprint or PIN
+hour
+Time & language
+Date & time
+Time zone, automatic clock
+Language & region
+Display language, preferred languages, regional formats
+Typing
+Touch keyboard, text suggestions
+Show text suggestions when typing on the physical keyboard
+Multilingual text suggestions
+Autocorrect misspelled words
+Highlight misspelled words
+More typing options
+Speech
+Speech language, microphone, voices
+Xbox mode
+Full-screen experience for playing with a controller
+Keyboard and controller shortcuts
+Allow your controller to open Game Bar
+The controller's Xbox button opens Game Bar
+Captures
+Background game recording
+Game recording
+Allow captures with Game Bar
+Record what happened
+Keeps the last moments of the game in the background. Uses more processor.
+Capture audio when recording a game
+Capture the mouse cursor
+Game Mode
+Optimize your computer for play
+Turns off background tasks while you play
+Hardware-accelerated GPU scheduling
+Restart the computer to apply. Only works if the graphics card supports it.
+Graphics settings
+Choose the graphics card for each app
+Text size
+Text size throughout Windows and apps
+Visual effects
+Scroll bars, transparency, animations, notification time
+Mouse pointer and touch
+Mouse pointer color and size
+Text cursor
+Cursor thickness
+Magnifier
+Magnifier reading, zoom increment
+Color filters
+Color blindness filters, grayscale, inverted
+Screen tint
+Subtle color overlay for the screen
+Contrast themes
+Color themes for low vision
+Narrator
+Voice, verbosity, keyboard, braille
+Mono audio, visual alerts
+Hearing devices
+Presets, ambient sound control
+Captions
+Styles, live captions
+Voice access, voice typing
+Sticky, Toggle and Filter keys
+Mouse keys
+Eye control
+Eye tracker, text to speech
+Privacy & security
+Antivirus, browser, firewall and network protection
+Find my device
+Track your device if you think you've lost it
+Device encryption
+Recommendations & offers
+Advertising ID, app launches, suggestions
+Speech
+Online speech recognition
+Use Microsoft's online speech recognition technology
+Inking & typing personalization
+Custom dictionary
+Custom inking and typing dictionary
+Uses your typing history to create a dictionary
+Diagnostics & feedback
+Diagnostic data, feedback frequency
+Search history, cloud content
+Filter adult content in web previews
+Moderate
+Strict
+Search cloud content: Microsoft account
+Search cloud content: work account
+Search history on this device
+Show search highlights
+Update history
+Updates installed on this computer
+Advanced options
+Active hours, notifications, other products
+No connection
+Disconnected
+Recommended settings
+Recent and commonly used settings
+Accessibility preferences
+Tune your settings for a better experience
+Touch keyboard
+Bluetooth devices
+Manage, add and remove devices
+No adapter found
+Personalize your device
+Color mode
+Browse more backgrounds, colors and themes
+Your device info
+Processor
+Installed RAM
+Edition
+OS build
+More about the device
+Use up to 15 letters, numbers and hyphens. The new name applies after a restart.
+Rename your computer
+Invalid name. Use letters without accents, numbers and hyphens.
+Windows didn't accept this name.
+Done. The computer will be named
+after restarting.
+Brightness & color
+Reading brightness...
+This monitor doesn't allow brightness to be adjusted from Windows
+Adjust the brightness of the built-in display
+Night light
+Use warmer colors to block blue light
+Video, games and apps with more color
+Scale & layout
+(Recommended)
+Scale
+Change the size of text, apps and other items
+Display resolution
+Adjust the resolution to fit your connected display
+Display orientation
+Landscape
+Portrait
+Landscape (flipped)
+Portrait (flipped)
+Refresh rate
+The higher it is, the smoother the motion
+Related settings
+Multiple displays
+Choose the presentation mode for your displays
+Graphics
+Graphics card per app
+Going back to the previous setting in 15 seconds.
+Going back to the previous setting in
+seconds.
+Keep these display settings?
+Keep changes
+Revert
+Volume of each open app
+No app is using sound right now
+More sound settings
+Classic sound panel
+Output
+Input
+Couldn't access audio:
+No output device was found.
+No microphone was found.
+Choose where to play sound
+Choose a device for speaking or recording
+Volume
+No audio
+Mute sound output
+Mute the microphone
+Get notifications from apps and other senders
+Allow notifications to play sounds
+Show notifications on the lock screen
+Do not disturb
+Times and priorities
+Notifications from apps and other senders
+Listing apps...
+No app has sent notifications yet.
+Additional settings
+Show the welcome experience after updates
+Get tips and suggestions when using Windows
+Suggest ways to get the most out of Windows
+Never
+minute
+minutes
+hours
+Plugged in
+Time left: about
+Running on battery
+Power
+Power mode
+Optimize your device based on power use and performance
+Best power efficiency
+Balanced
+Best performance
+Screen, sleep and hibernate timeouts
+Plugged in
+On battery
+Turn my screen off after
+Make my device sleep after
+Make my device hibernate after
+Buttons and lid
+What happens when you press the button or close the lid
+Do nothing
+Hibernate
+When pressing the power button
+When closing the lid
+Power plan
+Classic Windows plans
+Turn on automatically when battery level is at
+Always
+Battery usage
+Consumption per app
+Local disk
+free
+used
+Storage management
+Storage Sense
+Frees up space and deletes temporary files automatically
+Calculating temporary files...
+Clean up
+Remove temporary files?
+Files in the temporary folders will be permanently deleted. Files in use will stay.
+Remove
+freed.
+Temporary files
+Permanently delete everything in the Recycle Bin
+Advanced settings
+Usage by category
+Apps, documents, system
+Disks & volumes
+Drive optimization
+Defragment and optimize
+Disk Cleanup
+Share with nearby devices over Bluetooth and Wi-Fi
+My devices only
+Everyone nearby
+Location of received files
+Snap windows
+Snap windows to resize and arrange them automatically
+When I snap a window, suggest what to snap next to it
+Show layouts when hovering over the maximize button
+Show layouts when dragging a window to the top of the screen
+Show my snapped windows on the taskbar and in Alt+Tab
+Show app tabs when snapping or pressing Alt+Tab
+20 most recent tabs
+5 most recent tabs
+3 most recent tabs
+Don't show tabs
+Desktops
+On the taskbar, show open windows
+Show windows when pressing Alt+Tab
+On all desktops
+Only on the desktop I'm using
+Title bar window shake
+When I shake a window, minimize all the others
+Show file extensions
+Show hidden files
+Show protected system files
+Show the full path in the title bar
+For developers
+Developer Mode
+Install apps from any source, including loose files
+Show "End task" when right-clicking the taskbar
+Enable long paths
+Removes the 260-character limit in paths
+Enable sudo
+Run elevated commands from an unelevated console
+In a new window
+With input disabled
+Inline
+More advanced options
+System tools
+Environment variables
+Performance options
+Services
+Checking activation...
+Activation state
+No product key installed
+Windows is activated
+Windows isn't activated
+Windows needs to be activated
+Active
+Inactive
+Product key
+Ends in
+Evaluation period
+Time remaining
+Remaining:
+days
+This is an evaluation edition. When the period ends, Windows starts shutting down by itself from time to time.
+Change product key
+If you're having problems with your computer, these options may help.
+Reset this PC
+Choose to keep or remove your files, then reinstall Windows
+Fix problems using Windows Update
+Reinstall the current version and keep files and apps
+Advanced startup
+Restart to change startup settings or start from USB
+Restart now
+Restart now?
+Save your work first. The computer will restart into the advanced options menu.
+Restore points
+System Restore
+Take Windows back to an earlier point
+System Protection
+Create or configure restore points
+Recovery drive
+Create a recovery USB stick
+Connect to this computer from another device
+Require Network Level Authentication
+Recommended: asks for the password before opening the session
+Computer name
+Use this name to connect
+Remote Desktop users
+Choose who can access
+Clipboard history
+Saves multiple items to paste later. Press Windows + V to view.
+Clear clipboard data
+Clears everything except pinned items
+Clipboard cleared.
+Current item cleared. The history couldn't be cleared from here.
+Sync across devices
+Add an optional feature
+Fonts, tools and languages
+Windows features
+Turning features on or off can take a few minutes and require a restart.
+Listing features...
+Restart the computer to finish.
+Windows couldn't change this feature (code
+Device name
+Device ID
+Product ID
+System type
+64-bit operating system, x64-based processor
+32-bit operating system
+Version
+Installed on
+Device specifications
+Windows specifications
+Related
+Printers and other drivers, hardware properties
+Copied.
+No Bluetooth adapter was found on this computer
+Discoverable as "
+Add device
+Put the device in pairing mode
+Search
+Your devices
+To use this device again, you'll need to pair it once more.
+Device settings
+Allow other devices to find this computer
+Send or receive files via Bluetooth
+Classic panel
+Searching for nearby devices, about 10 seconds...
+Found nearby
+Pair
+was paired.
+Nothing new was found. Bluetooth LE mice and keyboards only appear in the Windows wizard.
+Windows wizard
+For Bluetooth LE devices, TVs and wireless adapters
+Pair device
+Does this same code appear on the device?
+Enter this code on the device:
+Yes, connect
+Add a printer or scanner
+Listing printers...
+Default
+Set as default
+Set
+Windows didn't change the default printer.
+Print queue
+Test page
+Print
+Test page sent.
+The printer will be removed from this computer. You can add it again later.
+No printers installed.
+Preferences
+Let Windows manage my default printer
+The default becomes the last one you used
+Searching for cameras...
+Has a problem
+No cameras connected.
+Primary mouse button
+Left
+Right
+Mouse pointer speed
+Enhance pointer precision
+Changes the speed as you move the mouse
+Roll the mouse wheel to scroll
+Multiple lines at a time
+One screen at a time
+Lines to scroll at a time
+Scroll inactive windows when hovering over them
+Additional mouse settings
+Pointer icons, double-click
+Character repeat delay
+Higher: takes longer to repeat
+Character repeat rate
+You aren't connected to any network
+Checking Wi-Fi...
+No Wi-Fi adapter was found on this computer.
+Manage known networks
+See the password or forget a network
+Add hidden network
+Add
+Properties of
+Signal
+No IP details
+Available networks
+Connected,
+secured
+open
+, saved
+Forget
+Corporate network: sign in with user name and password in Windows.
+Security key
+Other people may be able to see what you send over this network.
+The saved password will be deleted. You'll need it to connect again.
+View password
+Password for
+This network has no saved password.
+Network name
+Security type
+Enter the network name.
+Connecting to
+IP assignment
+Automatic (DHCP)
+Manual
+Edit
+DNS server assignment
+IPv4 address
+Mask
+Default gateway
+DNS servers
+IPv6 address
+Speed
+Description
+Physical address (MAC)
+IP address
+Gateway (optional)
+Edit IP of
+Save
+Check the addresses. Example: 192.168.0.10
+Change saved.
+Preferred DNS
+Alternate DNS (optional)
+Edit DNS of
+Check the DNS addresses.
+No Ethernet adapter was found.
+VPN connections
+Add a new connection
+Add VPN
+Listing connections...
+· Connected
+No VPN configured.
+Checking the hotspot...
+Share your internet connection with other devices
+Network password
+Hotspot password
+Edit name, password and band
+Checking the radios...
+Turn off all wireless connections
+Turns Wi-Fi and Bluetooth off or on at once
+Windows airplane mode
+Also shows the airplane icon on the taskbar
+Automatic proxy setup
+Setup script
+Script address. Leave empty to not use it.
+Saved.
+Manual proxy setup
+Use a proxy server
+Server
+Example: 192.168.0.1:8080
+Don't use the proxy for
+Separate addresses with semicolons
+Save server
+Automatically detect settings
+Network adapters
+Listing adapters...
+Windows didn't change the adapter.
+Disabled
+Adapter disabled
+More settings
+Clear DNS cache
+Helps when a website doesn't open
+DNS cache cleared.
+Data usage
+Advanced sharing
+Network discovery, files and printers
+Classic adapter panel
+Network reset
+Removes and reinstalls the adapters and resets everything to default
+Reset now
+Reset the network?
+Saved Wi-Fi networks, static IPs, VPNs and virtual adapters will be erased. This includes the static IP used with an ENET cable or VCI. The computer needs to be restarted.
+Reset
+Windows didn't complete the reset (code
+Network reset. Restart the computer.
+Light
+Dark
+Custom
+No themes found.
+Select a theme to apply
+Windows didn't accept this image.
+Choose a photo
+Browse photos
+Choose a fit for your image
+Fill
+Fit
+Stretch
+Tile
+Span
+Use a solid color
+Slideshow and Windows spotlight
+Choose your mode
+Change the colors that appear in Windows and your apps
+Default Windows mode
+Taskbar and Start menu
+Default app mode
+Transparency effects
+Windows and surfaces appear translucent
+Accent color
+Automatic
+Windows picks the color from the wallpaper.
+Custom colors
+Hexadecimal color code
+Apply
+Invalid code. Example: #0078D4
+Show accent color on Start and taskbar
+Works with Windows dark mode
+Show accent color on title bars and window borders
+Installed themes
+Sounds
+Mouse cursor
+Desktop icons
+What takes up more space in the Start menu
+More pins
+More recommendations
+Show recently added apps
+Show most used apps
+Show recommended files and recent items
+Also applies to jump lists and File Explorer
+Show recommendations for tips, shortcuts and new apps
+Show account-related notifications
+Folders next to the Power button
+The options below apply to the original Windows taskbar and Start.
+Taskbar items
+Hide
+Search icon only
+Search icon and label
+Taskbar behaviors
+Taskbar alignment
+Automatically hide the taskbar
+Show badges on taskbar apps
+Show flashing on taskbar apps
+Show the taskbar on all displays
+Click the corner of the taskbar to show the desktop
+Show seconds on the clock
+Uses more power
+Combine taskbar buttons and hide labels
+When the taskbar is full
+System tray icons
+Choose what appears near the clock
+Install fonts
+Choose files
+These fonts were already installed.
+1 font installed.
+fonts installed.
+Fonts folder
+View or remove fonts
+Available fonts
+Filter fonts
+Type to see other fonts.
+The quick brown fox 123
+Store app
+The app and its related info will be removed.
+Invalid package.
+Uninstall canceled.
+The uninstaller ended with code
+. Try "Force removal" in Universal Store.
+Search apps
+Name (A to Z)
+Size (largest first)
+1 app found
+apps found
+Apps can be set to start when you sign in. The change applies at the next sign-in.
+Reading startup...
+Startup folder
+No apps start with Windows.
+Store apps at startup
+Administrator
+Standard user
+Sign in with a Microsoft account
+Links this computer to your account
+Listing users...
+You
+Add or remove an account
+Local users and groups
+Advanced management
+Time zone
+Region:
+Change date and time
+Change
+Use the format day/month/year and hour:minute.
+Set time automatically
+Set the date and time manually
+Sync now
+Server:
+Couldn't sync. Check the internet.
+Clock synced.
+Set time zone automatically
+Uses the device's location
+Show time and date in the system tray
+Windows display language
+Preferred languages
+Add a language
+Language, keyboard and speech packs
+Region
+Country or region
+Regional format
+Change date, time and number formats
+Classic Region panel
+Vision
+Hearing
+Interaction
+Text size preview
+Drag until the preview is easy to read, then apply
+Saved. Some apps only change after you sign out and back in.
+Always show scrollbars
+Make some window backgrounds transparent
+Animation effects
+Dismiss notifications after this amount of time
+5 seconds
+7 seconds
+15 seconds
+30 seconds
+1 minute
+5 minutes
+Text cursor thickness
+Text cursor indicator
+Indicator color and size
+Windows + plus sign to turn on, Windows + Esc to turn off
+Zoom increment
+Docked
+Full screen
+Lens
+Invert colors
+Mono audio
+Merges the left and right channels. Applies to apps opened afterwards.
+Flash the screen during audio notifications
+Title bar of the active window
+Active window
+Windows refused the read.
+Sticky keys
+Press one key at a time for shortcuts
+Shortcut: press Shift five times
+Filter keys
+Ignore repeated keystrokes
+Shortcut: hold right Shift for 8 seconds
+Toggle keys
+Play a sound when pressing Caps Lock, Num Lock and Scroll Lock
+Shortcut: hold Num Lock for 5 seconds
+On-screen keyboard and shortcuts
+Underline access keys
+Show even without pressing Alt
+Use Print Screen to open screen capture
+Use the numeric keypad to move the pointer
+Location
+Who can know where you are
+Camera
+Which apps can use the camera
+Microphone
+Which apps can use the microphone
+Voice activation
+Apps that listen for keywords
+Notification access
+Who can read your notifications
+Account info
+Name, picture and other account data
+Contacts
+Calendar
+Phone calls
+Call history
+Email
+Tasks
+Messaging
+Radios
+Turn Wi-Fi and Bluetooth on and off
+Other devices
+Unpaired wireless devices
+App diagnostics
+Downloads folder
+Music library
+File system
+Access to all your files
+Screenshot borders
+Screenshots and screen recording
+Text and image generation
+Security
+Windows permissions
+App permissions
+This Windows controls this permission only on its own page
+Applies to everyone who uses this computer
+Let apps use this feature
+Choose each app below
+No Store app has asked for this permission.
+Let desktop apps use this feature
+No app has used it yet
+Let apps show me personalized ads
+Uses your advertising ID
+Let websites access my language list
+To show local content
+Let Windows track app launches
+Improves the Start menu and search
+Show suggested content in the Settings app
+Show notifications in the Settings app
+Send optional diagnostic data
+When off, Windows sends only required data
+Tailored experiences
+Use diagnostic data for tips, ads and recommendations
+Feedback frequency
+Windows should ask for my feedback
+Automatically
+Delete diagnostic data
+View device security and health
+Open Windows Security
+Protection areas
+Checking antivirus...
+Antivirus:
+On and up to date
+On, with outdated definitions
+No antivirus registered on this computer.
+Couldn't check the antivirus.
+Virus & threat protection
+Firewall & network protection
+App & browser control
+Device security
+Service disabled
+Paused
+Restart required
+View updates
+The Windows Update service is disabled on this computer.
+Can't reach the Windows Update servers. Check the internet.
+Windows Update failed (0x
+of
+Downloading
+No updates could be installed.
+updates failed. See the history.
+Working...
+You can keep using the computer
+Windows Update is disabled
+The update service was turned off on this computer
+Enable the service
+Updates paused
+Updates resume on
+Resume updates
+The computer needs to restart to finish the updates
+Save your work before continuing.
+Check for updates
+You're up to date
+Updates available
+Checked just now
+Download & install all
+Check for updates
+Checking for updates...
+Optional
+Recommended
+· up to
+More options
+Get the latest updates as soon as they're available
+Pause updates
+Don't pause
+1 week
+2 weeks
+3 weeks
+4 weeks
+5 weeks
+Windows Insider Program
+Get preview versions of Windows
+Preparing...
+Updates installed. Restart to finish.
+Updates installed.
+Reading history...
+Successfully installed on
+In progress since
+Failed on
+No updates recorded.
+Uninstall updates
+Receive updates for other Microsoft products
+Along with Windows updates
+Get me up to date
+Restart as soon as possible, even during active hours
+Download updates over metered connections
+Data charges may apply
+Notify me when a restart is required
+Active hours can last from 1 to 18 hours.
+Active hours
+The computer won't restart by itself during this period
+End
+Optional updates
+Drivers and features
+Delivery Optimization
+Download from other computers
+Minimize
+Maximize
+Address
+Items
+Find a setting
+Your account
+Taskbar, Start, files, translucency and startup with Windows
+Update now
+Downloads
+Uninstall?
+Terminal
+Internet
+Signature
+Trust the signature of these programs
+Adds the creator's certificate to this computer's trusted authorities. Their name then appears in the administrator prompt
+Update Universal Store
+Install Universal Store
+Search, install, update and remove apps from Winget, Chocolatey, Scoop and others in one place.
+Desktop shortcut
+Update KShell UI
+Install KShell UI
+Always open as administrator
+Removes Universal Store from this computer. The apps you installed with it stay.
+Remove Universal Store
+KShell UI Settings

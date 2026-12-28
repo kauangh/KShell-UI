@@ -1,0 +1,32 @@
+# KShell UI
+
+[English](../README.md) · [Português](README.pt.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Deutsch** · [Русский](README.ru.md) · [简体中文](README.zh.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, Desktop, Datei-Explorer und Einstellungen im Stil von Windows 11. Enthalten ist Universal Store zum Suchen, Installieren, Aktualisieren und Entfernen von Apps aus Winget, Chocolatey, Scoop und anderen.
+
+**Es tritt an die Stelle des Explorers.** Im vollen Modus laufen die originale Taskleiste, Start und Suche nicht weiter, damit der Computer schneller wird und weniger RAM braucht. Der Gewinn hängt vom PC ab; Messwerte sind noch nicht veröffentlicht.
+
+**Getestet auf:**
+- KShell UI: nur auf Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: auf Windows 10 und demselben Windows 11
+
+## Herunterladen
+
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): alles
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): nur der Store
+
+## Wichtig
+
+Im vollen Modus funktionieren Microsoft Store-Apps, die originalen Einstellungen, Bildschirmhinweise und Windows + V nicht mehr.
+
+## Zurück zum Original
+
+Zurück geht es per Rechtsklick auf eine freie Stelle der Taskleiste oder über die Verknüpfung zum originalen Windows. Von Windows wird nichts gelöscht. Bleibt der Bildschirm leer, Strg+Umschalt+Esc drücken und `explorer.exe` ausführen.
+
+## Signatur und Administrator
+
+Die Programme tragen eine selbst erstellte Signatur, daher kann SmartScreen warnen. Das Setup fügt dieses Zertifikat (nur Codesignatur) den vertrauenswürdigen Stellen des Computers hinzu, die Deinstallation entfernt es. Die Programme laufen als Administrator.
+
+## Lizenz
+
+MIT. Frei nutzen, ändern, verkaufen und teilen. Nur die Nennung von @kauan_prog und der Lizenztext müssen erhalten bleiben.

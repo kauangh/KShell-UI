@@ -1,0 +1,71 @@
+inicio|Início|Configurações|Início
+sistema|Sistema|Configurações|Sistema
+tela|Tela|Sistema|Tela Monitores, brilho, resolução, escala
+som|Som|Sistema|Som Níveis de volume, saída, entrada, dispositivos de som
+notificacoes|Notificações|Sistema|Notificações Alertas de aplicativos e do sistema
+energia|Energia e bateria|Sistema|Energia e bateria Tela e suspensão, modo de energia, economia de energia
+armazenamento|Armazenamento|Sistema|Armazenamento Espaço de armazenamento, unidades, limpeza
+proximidade|Compartilhamento por proximidade|Sistema|Compartilhamento por proximidade Quem pode enviar conteúdo para este computador
+multitarefas|Multitarefas|Sistema|Multitarefas Ajustar janelas, áreas de trabalho, mudança de tarefas
+avancado|Avançado|Sistema|Avançado Explorador de Arquivos, recursos de desenvolvedor
+ativacao|Ativação|Sistema|Ativação Estado de ativação, chave do produto
+recuperacao|Recuperação|Sistema|Recuperação Redefinir, inicialização avançada, restauração
+remota|Área de Trabalho Remota|Sistema|Área de Trabalho Remota Permissões de conexão
+transferencia|Área de Transferência|Sistema|Área de Transferência Histórico de recortar e copiar, limpar
+recursos|Recursos opcionais|Sistema|Recursos opcionais Funcionalidade extra para seu dispositivo
+sobre|Sobre|Sistema|Sobre Especificações do dispositivo, renomear computador
+dispositivos|Bluetooth e dispositivos|Configurações|Bluetooth e dispositivos
+bluetooth|Dispositivos|Bluetooth e dispositivos|Dispositivos Dispositivos Bluetooth, adicionar e remover
+impressoras|Impressoras e scanners|Bluetooth e dispositivos|Impressoras e scanners Impressora padrão, fila, remover
+cameras|Câmeras|Bluetooth e dispositivos|Câmeras Câmeras conectadas
+mouse|Mouse|Bluetooth e dispositivos|Mouse Botões, velocidade do ponteiro do mouse, rolagem
+teclado|Teclado|Bluetooth e dispositivos|Teclado Repetição de caracteres
+autoplay|Reprodução Automática|Bluetooth e dispositivos|Reprodução Automática Padrões para unidades removíveis e cartões de memória
+usb|USB|Bluetooth e dispositivos|USB Notificações de conexão e carregador
+rede|Rede e Internet|Configurações|Rede e Internet
+wifi|Wi-Fi|Rede e Internet|Wi-Fi Conectar, gerenciar redes conhecidas
+ethernet|Ethernet|Rede e Internet|Ethernet Endereço IP, DNS, propriedades
+vpn|VPN|Rede e Internet|VPN Adicionar, conectar, gerenciar
+hotspot|Hotspot móvel|Rede e Internet|Hotspot móvel Compartilhar sua conexão com a Internet
+aviao|Modo avião|Rede e Internet|Modo avião Parar a comunicação sem fio
+proxy|Proxy|Rede e Internet|Proxy Servidor proxy para conexões Wi-Fi e Ethernet
+redeavancada|Configurações avançadas de rede|Rede e Internet|Configurações avançadas de rede Adaptadores de rede, DNS, redefinir a rede
+personalizacao|Personalização|Configurações|Personalização
+fundo|Tela de fundo|Personalização|Tela de fundo Imagem de tela de fundo, cor, ajuste
+cores|Cores|Personalização|Cores Cor de destaque, efeitos de transparência, tema de cor
+temas|Temas|Personalização|Temas Aplicar temas instalados
+interface|Interface|Personalização|Interface Barra de tarefas, Iniciar, arquivos, translucidez e início com o Windows
+iniciar|Iniciar|Personalização|Iniciar Itens e aplicativos recentes, layout
+barra|Barra de Tarefas|Personalização|Barra de Tarefas Comportamentos da barra de tarefas, itens fixados do sistema
+fontes|Fontes|Personalização|Fontes Instalar, ver
+apps|Aplicativos|Configurações|Aplicativos
+instalados|Aplicativos instalados|Aplicativos|Aplicativos instalados Desinstalar e gerenciar aplicativos no computador
+inicializacao|Inicialização|Aplicativos|Inicialização Aplicativos iniciados automaticamente quando você entra
+contas|Contas|Configurações|Contas
+usuarios|Outros usuários|Contas|Outros usuários Contas que têm acesso a este dispositivo
+hora|Hora e idioma|Configurações|Hora e idioma
+data|Data e hora|Hora e idioma|Data e hora Fuso horário, relógio automático
+idioma|Idioma e região|Hora e idioma|Idioma e região Idioma de exibição, idiomas preferenciais, formatos regionais
+digitacao|Digitação|Hora e idioma|Digitação Teclado virtual, sugestões de texto
+jogos|Jogos|Configurações|Jogos
+gamebar|Xbox Game Bar|Jogos|Xbox Game Bar Atalhos de teclado e controle
+capturas|Capturas|Jogos|Capturas Gravação de jogos em segundo plano
+modojogo|Modo de Jogo|Jogos|Modo de Jogo Otimize seu computador para jogar
+acessibilidade|Acessibilidade|Configurações|Acessibilidade
+texto|Tamanho do texto|Acessibilidade|Tamanho do texto Tamanho do texto em todo o Windows e nos aplicativos
+efeitos|Efeitos visuais|Acessibilidade|Efeitos visuais Barras de rolagem, transparência, animações, tempo das notificações
+cursor|Cursor de texto|Acessibilidade|Cursor de texto Espessura do cursor
+lupa|Lupa|Acessibilidade|Lupa Leitura da lupa, incremento de zoom
+audioacc|Áudio|Acessibilidade|Áudio Áudio mono, avisos visuais
+tecladoacc|Teclado|Acessibilidade|Teclado Teclas de Aderência, Alternância e Filtragem
+mouseacc|Mouse|Acessibilidade|Mouse Teclas do mouse
+privacidade|Privacidade e segurança|Configurações|Privacidade e segurança
+seguranca|Segurança do Windows|Privacidade e segurança|Segurança do Windows Antivírus, navegador, firewall e proteção de rede
+geral|Recomendações e ofertas|Privacidade e segurança|Recomendações e ofertas ID de anúncio, inicializações de aplicativos, sugestões
+voz|Controle por Voz|Privacidade e segurança|Controle por Voz Reconhecimento de fala online
+tinta|Personalização de escrita à tinta e digitação|Privacidade e segurança|Personalização de escrita à tinta e digitação Dicionário personalizado
+diagnostico|Diagnóstico e comentários|Privacidade e segurança|Diagnóstico e comentários Dados de diagnóstico, frequência de comentários
+pesquisa|Pesquisar|Privacidade e segurança|Pesquisar Histórico de pesquisa, conteúdo na nuvem
+update|Windows Update|Configurações|Windows Update
+historico|Histórico de atualização|Windows Update|Histórico de atualização Atualizações instaladas neste computador
+wuavancado|Opções avançadas|Windows Update|Opções avançadas Horário ativo, notificações, outros produtos

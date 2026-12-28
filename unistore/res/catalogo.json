@@ -1,0 +1,45 @@
+[
+ {"grupo":"@g_store","itens":[
+  {"nome":"Microsoft Store","id":"store","fonte":"store","desc":"Microsoft","cor":"#0067C0"}]},
+ {"grupo":"@g_browsers","itens":[
+  {"nome":"Google Chrome","id":"Google.Chrome","desc":"Google","cor":"#1A73E8"},
+  {"nome":"Mozilla Firefox","id":"Mozilla.Firefox","desc":"Mozilla","cor":"#D9480F"},
+  {"nome":"Microsoft Edge","id":"Microsoft.Edge","desc":"Microsoft","cor":"#0C7C8C"},
+  {"nome":"Brave","id":"Brave.Brave","desc":"Brave Software","cor":"#C2410C"},
+  {"nome":"Opera","id":"Opera.Opera","desc":"Opera","cor":"#C81E3A"},
+  {"nome":"Opera GX","id":"Opera.OperaGX","desc":"Opera","cor":"#A3123A"},
+  {"nome":"Vivaldi","id":"Vivaldi.Vivaldi","desc":"Vivaldi","cor":"#B4303B"},
+  {"nome":"Zen Browser","id":"Zen-Team.Zen-Browser","desc":"Zen","cor":"#4B5563"}]},
+ {"grupo":"@g_dev","itens":[
+  {"nome":"Windows Terminal","id":"Microsoft.WindowsTerminal","desc":"Microsoft","cor":"#374151"},
+  {"nome":"PowerShell 7","id":"Microsoft.PowerShell","desc":"Microsoft","cor":"#1D4E89"},
+  {"nome":"Git","id":"Git.Git","desc":"Git","cor":"#C2410C"},
+  {"nome":"Visual Studio Code","id":"Microsoft.VisualStudioCode","desc":"Microsoft","cor":"#0B6BB5"},
+  {"nome":"Notepad++","id":"Notepad++.Notepad++","desc":"Notepad++","cor":"#4D7C0F"},
+  {"nome":"HxD","id":"MHNexus.HxD","desc":"Maël Hörz","cor":"#7C2D52"}]},
+ {"grupo":"@g_tools","itens":[
+  {"nome":"7-Zip","id":"7zip.7zip","desc":"Igor Pavlov","cor":"#111827"},
+  {"nome":"WinRAR","id":"RARLab.WinRAR","desc":"win.rar","cor":"#6D28D9"},
+  {"nome":"PowerToys","id":"Microsoft.PowerToys","desc":"Microsoft","cor":"#0067C0"},
+  {"nome":"AnyDesk","id":"AnyDesk.AnyDesk","desc":"AnyDesk","cor":"#C2261C"},
+  {"nome":"Rufus","id":"Rufus.Rufus","desc":"Akeo","cor":"#475569"},
+  {"nome":"Adobe Acrobat Reader","id":"Adobe.Acrobat.Reader.64-bit","desc":"Adobe","cor":"#B3130B"},
+  {"nome":"LibreOffice","id":"TheDocumentFoundation.LibreOffice","desc":"The Document Foundation","cor":"#15803D"},
+  {"nome":"qBittorrent","id":"qBittorrent.qBittorrent","desc":"qBittorrent","cor":"#2563A8"}]},
+ {"grupo":"@g_media","itens":[
+  {"nome":"VLC","id":"VideoLAN.VLC","desc":"VideoLAN","cor":"#C2560C"},
+  {"nome":"Spotify","id":"Spotify.Spotify","desc":"Spotify","cor":"#15803D"},
+  {"nome":"OBS Studio","id":"OBSProject.OBSStudio","desc":"OBS Project","cor":"#1F2937"},
+  {"nome":"Discord","id":"Discord.Discord","desc":"Discord","cor":"#4752C4"},
+  {"nome":"Telegram","id":"Telegram.TelegramDesktop","desc":"Telegram","cor":"#1B7FB5"},
+  {"nome":"Steam","id":"Valve.Steam","desc":"Valve","cor":"#1B2838"},
+  {"nome":"Epic Games","id":"EpicGames.EpicGamesLauncher","desc":"Epic Games","cor":"#27272A"}]},
+ {"grupo":"@g_runtime","itens":[
+  {"nome":"Visual C++ 2015+ x64","id":"Microsoft.VCRedist.2015+.x64","desc":"Microsoft","cor":"#5B3A8E"},
+  {"nome":"Visual C++ 2015+ x86","id":"Microsoft.VCRedist.2015+.x86","desc":"Microsoft","cor":"#5B3A8E"},
+  {"nome":".NET Desktop 8","id":"Microsoft.DotNet.DesktopRuntime.8","desc":"Microsoft","cor":"#4C1D95"},
+  {"nome":".NET Desktop 10","id":"Microsoft.DotNet.DesktopRuntime.10","desc":"Microsoft","cor":"#4C1D95"},
+  {"nome":"DirectX","id":"Microsoft.DirectX","desc":"Microsoft","cor":"#166534"},
+  {"nome":"WebView2","id":"Microsoft.EdgeWebView2Runtime","desc":"Microsoft","cor":"#0C7C8C"},
+  {"nome":"Java 21","id":"EclipseAdoptium.Temurin.21.JRE","desc":"Eclipse Adoptium","cor":"#9A3412"}]}
+]

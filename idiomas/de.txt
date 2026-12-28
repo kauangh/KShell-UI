@@ -1,0 +1,1330 @@
+Die Datei
+wird verwendet. Schließen Sie das Programm und versuchen Sie es erneut.
+Sprache auswählen
+Weiter
+Abbrechen
+Oberfläche aktualisieren
+Oberfläche installieren
+Taskleiste, Startmenü, Datei-Explorer, Einstellungen und Universal Store. Von Windows wird nichts gelöscht.
+Was installiert wird
+Taskleiste, Start und Dateien
+Ersetzen die Originale
+Neues Design, öffnet als Administrator
+Einstellungen
+Immer dabei, mit den Optionen der Oberfläche
+Beim Anmelden bei Windows
+Anstelle von Windows-Taskleiste und Start öffnen
+Startet bei jeder Anmeldung von selbst
+Anstelle des gesamten Explorers verwenden
+Funktionieren nicht mehr: Microsoft Store-Apps, die originalen Einstellungen, Bildschirmhinweise und Windows + V
+Öffnen von originalem Start und Suche verhindern
+Kommen zurück, wenn Sie zum Original wechseln oder deinstallieren
+Ordner im neuen Explorer öffnen
+Wenn andere Programme einen Ordner oder ein Laufwerk öffnen
+Verknüpfungen
+Desktopverknüpfungen
+Einstellungen, Universal Store und Zurück zum originalen Windows
+Aktualisieren
+Installieren
+Schließen Sie Einstellungen und Universal Store, falls geöffnet.
+Wartet
+Wird ausgeführt
+Hat nicht geklappt
+Erneut versuchen
+Schließen
+Laufende Versionen schließen
+Programme kopieren
+Verknüpfungen erstellen
+Windows-Anmeldung einrichten
+Oberfläche öffnen
+Wird installiert
+Alles bereit
+Melden Sie sich ab und wieder an, damit sie den gesamten Explorer ersetzt.
+Die Oberfläche ist bereits geöffnet. Zum Original gelangen Sie per Rechtsklick auf eine freie Stelle der Leiste oder über die Verknüpfung Zurück zum originalen Windows.
+Die Programme befinden sich im Startmenü.
+Einstellungen öffnen
+Entfernt Oberfläche, Einstellungen und Universal Store von diesem Computer und stellt Taskleiste, Start und Suche von Windows wieder her. Über den Store installierte Programme bleiben.
+Deinstallieren
+Wird deinstalliert
+Originales Windows wiederherstellen und Programme entfernen
+Entfernt
+Falls der originale Start nicht sofort öffnet, melden Sie sich ab und wieder an.
+Dateien
+Einstellungen der Oberfläche
+Zurück zum originalen Windows
+Barrierefreiheit
+Automobil
+Spiele
+Kreativität und Medien
+Entwicklung
+Produktivität
+Dienstprogramme und Tools
+Andere
+Tab schließen
+Neuer Tab
+Startseite
+Dieser PC
+Papierkorb
+Netzwerk
+USB-Laufwerk
+DVD-Laufwerk
+Lokaler Datenträger
+Windows kann Folgendes nicht finden: "
+Suchen in
+Wird geladen...
+Der Papierkorb ist leer.
+Dieser Ordner ist leer.
+Sie haben keine Berechtigung, diesen Ordner zu öffnen.
+Suche...
+Die Suche funktioniert an diesem Ort nicht.
+Keine Elemente entsprechen der Suche.
+Elemente, Suche...
+Zurück
+Nach oben
+Vorherige Ordner
+Unterordner von
+Keine Unterordner
+Desktop
+Dokumente
+Bilder
+Musik
+Videos
+In neuem Tab öffnen
+Von Schnellzugriff lösen
+Papierkorb leeren
+Eigenschaften
+Schnellzugriff
+Zuletzt verwendet
+Öffnen
+Dateispeicherort öffnen
+Geöffnete Dateien werden hier angezeigt.
+Geräte und Laufwerke
+frei von
+Auswerfen
+Name
+Ordner
+Änderungsdatum
+Typ
+Größe
+Große Symbole
+Details
+Neu
+Ausschneiden
+Kopieren
+Einfügen
+Umbenennen
+Löschen
+Sortieren
+Anzeigen
+Alle extrahieren
+Wiederherstellen
+Element
+Elemente
+ausgewählt
+ausgewählt
+Wählen Sie ein Element aus, um Details zu sehen.
+Elemente ausgewählt
+Geändert am
+Speicherort
+Öffnen Sie dazu einen Ordner auf dem Computer.
+Papierkorb leeren?
+Alle Elemente im Papierkorb werden endgültig gelöscht.
+Leeren
+Papierkorb geleert.
+Der Papierkorb war bereits leer.
+Neuer Ordner
+Sie haben keine Berechtigung, in diesem Ordner Elemente zu erstellen.
+Elemente?
+Alle ausgewählten Elemente werden gleichzeitig geöffnet.
+Textdokument
+ZIP-komprimierter Ordner
+Aufsteigend
+Absteigend
+Dateinamenerweiterungen
+Ausgeblendete Elemente
+Sortieren nach
+In Terminal öffnen
+Ordnerpfad kopieren
+In neuem Fenster öffnen
+Endgültig löschen
+Öffnen mit...
+Als Administrator ausführen
+An Schnellzugriff anheften
+In ZIP-Datei komprimieren
+Als Pfad kopieren
+Weitere Optionen anzeigen
+Kacheln
+Extra große Symbole
+Benachrichtigungen
+Alle löschen
+Keine neuen Benachrichtigungen
+Benachrichtigung
+Benachrichtigungen
+Benachrichtigungen konnten nicht gelesen werden.
+Kalender ein- oder ausblenden
+Nächster Monat
+Vorheriger Monat
+Taskleiste
+Start
+Suchen
+Taskansicht
+Ausgeblendete Symbole einblenden
+Netzwerk, Lautstärke und Akku
+Uhr und Benachrichtigungen
+Desktop anzeigen
+Aus der Leiste ausblenden
+Immer in der Leiste anzeigen
+Keine ausgeblendeten Symbole
+App
+Von Taskleiste lösen
+An Taskleiste anheften
+Task beenden
+Windows hat das Beenden dieses Programms nicht zugelassen.
+Fenster schließen
+Alle Fenster schließen
+Installierte Apps
+Energieoptionen
+System
+Geräte-Manager
+Netzwerkverbindungen
+Datenträgerverwaltung
+Terminal (Administrator)
+Task-Manager
+Datei-Explorer
+Ausführen
+Herunterfahren oder abmelden
+Taskleisteneinstellungen
+Darstellung
+Symbole zentriert
+Symbole links
+Suchfeld
+Zurück zur Windows-Taskleiste
+Das Programm hat zu lange nicht geantwortet.
+Apps, Einstellungen und Dokumente suchen
+Kontoeinstellungen ändern
+Sperren
+Abmelden
+Konto von
+Ein/Aus
+Von Start lösen
+An Start anheften
+Angeheftet
+Empfohlen
+Alle anzeigen
+Ansicht:
+Alle
+Apps werden geladen...
+Alle anzeigen in
+Kürzlich hinzugefügt
+Jetzt
+Min. her
+Std. her
+T. her
+Apps
+Mehr
+Befehl ausführen
+Im Web suchen
+Dateien und Ordner
+Kategorie
+Raster
+Liste
+Diese Elemente können hier nicht kopiert werden.
+Schwach
+Der Zielordner liegt im Quellordner.
+Diese Elemente können hier nicht gelöscht werden.
+Wird komprimiert...
+Komprimierter Ordner erstellt.
+Wird extrahiert...
+Dieses Archiv enthält unsichere Pfade und wurde nicht vollständig extrahiert.
+Dateien extrahiert.
+Anzeigeeinstellungen
+Anpassen
+Dieser Ort konnte nicht geöffnet werden.
+Windows hat diesen Ort nicht geöffnet.
+Dateiordner
+Datei
+Zugriff verweigert.
+Datei oder Verknüpfung nicht gefunden.
+Windows hat dieses Element nicht geöffnet.
+Windows hat diese Aktion nicht zugelassen.
+Windows hat diese Aktion nicht abgeschlossen.
+Ihre Oberfläche ist aktiv
+Klicken Sie mit der rechten Maustaste auf eine freie Stelle der Leiste, um ihr Aussehen zu ändern oder zur Windows-Leiste zurückzukehren.
+Etwas ist schiefgelaufen:
+Zur Windows-Oberfläche zurückkehren?
+Der originale Explorer kehrt jetzt und bei jeder weiteren Anmeldung zurück.
+Energie sparen
+Herunterfahren
+Neu starten
+Schnelleinstellungen
+Anzeigen
+Kein WLAN-Adapter gefunden.
+Flugzeugmodus
+Energiesparmodus
+Spart Energie, sobald der Computer im Akkubetrieb läuft
+Liveuntertitel
+Alle Einstellungen
+Akku
+Kein WLAN
+Verfügbar
+Kein Bluetooth
+Nicht verbunden
+Helligkeit
+Stummschalten
+Soundausgabe
+Weitere WLAN-Einstellungen
+Suche nach Netzwerken...
+WLAN ist ausgeschaltet.
+Keine Netzwerke in der Nähe.
+Standort öffnen
+Verbunden
+Gesichert
+Offen
+Trennen
+In Einstellungen öffnen
+Netzwerksicherheitsschlüssel eingeben
+Automatisch verbinden
+Verbinden
+Das Kennwort muss mindestens 8 Zeichen haben.
+Weitere Bluetooth-Einstellungen
+Geräte werden geladen...
+Verbunden
+Gekoppelt
+Keine gekoppelten Geräte.
+Weitere Lautstärkeeinstellungen
+Lautstärkemixer
+Unbekannter Fehler.
+Ein
+Aus
+Die Oberfläche ist noch nicht installiert. Fügen Sie Leiste, Start und Explorer mit dem Installationsprogramm hinzu.
+Die Oberfläche ist aktiv
+Die Oberfläche ist geschlossen
+Eigene Leiste, Start und Bereiche statt der Originale
+Windows verwendet die originale Leiste und Start
+Neu öffnen
+Jetzt öffnen
+Sprache
+Sprache der Oberfläche
+Gilt für Leiste, Start, Dateien, Einstellungen und Universal Store
+Ausrichtung
+Mitte
+Links
+Transluzenzeffekt
+In Leiste, Start und Bereichen. Hängt auch von den Transparenzeffekten unter Farben ab
+Schaltfläche Taskansicht
+Sekunden in der Uhr
+Task beenden per Rechtsklick
+Erzwingt das Schließen eines hängenden Programms
+Startmenü
+Ansicht für Alle
+Neue Apps und zuletzt geöffnete Dateien
+Ordner im Explorer der Oberfläche öffnen
+Wenn Ordner oder Laufwerke vom Desktop oder von anderen Programmen geöffnet werden
+Ordneransicht
+Wird geprüft
+Oberfläche mit Windows öffnen
+Als Administrator, ohne Nachfrage. Die originale Leiste bleibt ab der Anmeldung ausgeblendet
+Beide sind weiterhin ungenutzt im Hintergrund geladen
+Gilt wieder, sobald die Oberfläche geöffnet wird
+Die Sperre ist aktiv, aber Windows hält noch eines davon geöffnet
+Gesperrt: Keines von beiden wird ausgeführt
+Windows hat die Änderung der Sperre nicht zugelassen.
+Ersetzt auch den Desktop. Einige Windows-Funktionen entfallen
+Schließt die Oberfläche und gibt originalen Start und Suche frei
+Zurück zum Explorer
+Fertig. Bei der nächsten Anmeldung kehrt der Explorer zurück.
+Bei Anmeldung verwenden
+Anstelle des Explorers verwenden?
+Fertig. Melden Sie sich ab und wieder an, um sie zu verwenden.
+Windows hat das Speichern dieser Option nicht zugelassen.
+Windows schützt diese Option vor Änderungen durch andere Programme.
+Der Befehl hat zu lange gedauert.
+Der Befehl endete mit Code
+Konnte nicht geöffnet werden:
+Windows hat die Änderung abgelehnt.
+Dieses Windows bietet diese Funktion nicht.
+Windows hat zu lange nicht geantwortet.
+Kein Adapter gefunden.
+Verbinden Sie den Computer mit dem Internet, bevor Sie den Hotspot nutzen.
+Hotspot konnte nicht geschaltet werden:
+ein
+aus
+(Code
+Windows konnte das Gerät nicht entfernen.
+Lokales Konto
+Diese Seite in Windows öffnen
+Diese Seite konnte nicht geladen werden:
+In Windows öffnen
+Keine Ergebnisse
+Windows-Sicherheit
+Systemsteuerung
+In Dateien öffnen
+Windows zeigt WLAN-Netzwerke nur bei aktiviertem Standort an.
+Der WLAN-Dienst von Windows (WlanSvc) ist beendet.
+Verbindung nicht möglich. Prüfen Sie das Kennwort.
+Windows hat die Netzwerkdaten nicht akzeptiert. Prüfen Sie das Kennwort.
+Keine Verbindung möglich mit "
+Prüfen Sie das Kennwort.
+Unbenanntes Gerät
+Schalten Sie zuerst Bluetooth ein.
+Entfernen nicht möglich (Code
+Kopplung abgebrochen.
+Kopplung konnte nicht gestartet werden (Code
+Kopplung nicht abgeschlossen. Versetzen Sie das Gerät in den Kopplungsmodus und versuchen Sie es erneut (Code
+Computer
+Telefon
+Audio
+Tastatur oder Maus
+Bild
+Anderes Gerät
+Audiogerät
+Windows hat den Gerätewechsel abgelehnt.
+Systemsounds
+Der Monitor unterstützt diesen Videomodus nicht.
+Windows hat die Änderung nicht übernommen (Code
+Monitor nicht gefunden.
+Windows hat die Skalierung nicht übernommen.
+Windows hat den Energieplan nicht gewechselt.
+Windows hat die Änderung abgelehnt (Code
+Der Energiemodus lässt sich nur mit dem Energieplan Ausbalanciert ändern.
+Bildschirm
+Monitore, Helligkeit, Auflösung, Skalierung
+Sound
+Lautstärke, Ausgabe, Eingabe, Soundgeräte
+Hinweise von Apps und System
+Fokus
+Ablenkungen reduzieren
+Netzbetrieb und Akku
+Bildschirm und Standby, Energiemodus, Energiesparmodus
+Speicher
+Speicherplatz, Laufwerke, Bereinigung
+Umgebungsfreigabe
+Wer Inhalte an diesen Computer senden darf
+Multitasking
+Fenster andocken, Desktops, Taskwechsel
+Erweitert
+Datei-Explorer, Entwicklerfunktionen
+Aktivierung
+Aktivierungsstatus, Produktschlüssel
+Problembehandlung
+Empfohlene Problembehandlungen, Verlauf
+Wiederherstellung
+Zurücksetzen, erweiterter Start, Wiederherstellen
+Auf diesen PC projizieren
+Berechtigungen, Kopplungs-PIN, Auffindbarkeit
+Remotedesktop
+Verbindungsberechtigungen
+Zwischenablage
+Verlauf zum Ausschneiden und Kopieren, löschen
+Systemkomponenten
+In Windows vorinstallierte Komponenten
+KI-Komponenten
+Auf dem Computer installierte KI-Komponenten
+Optionale Features
+Zusätzliche Funktionen für Ihr Gerät
+Info
+Gerätespezifikationen, Computer umbenennen
+Bluetooth und Geräte
+Geräte
+Bluetooth-Geräte hinzufügen und entfernen
+Drucker und Scanner
+Standarddrucker, Warteschlange, entfernen
+Mobile Geräte
+Vom Computer auf mobile Geräte zugreifen
+Kameras
+Angeschlossene Kameras
+Tasten, Zeigergeschwindigkeit, Scrollen
+Tastatur
+Zeichenwiederholung
+Tippen, Gesten, Scrollen, Zoom
+Automatische Wiedergabe
+Standards für Wechseldatenträger und Speicherkarten
+Automatische Wiedergabe für alle Medien und Geräte verwenden
+Verbindungs- und Ladegerätehinweise
+Verbindungshinweise
+Bei Problemen mit USB-Geräten benachrichtigen
+Benachrichtigung anzeigen, wenn der Computer langsam über USB lädt
+Netzwerk und Internet
+Verbinden, bekannte Netzwerke verwalten
+IP-Adresse, DNS, Eigenschaften
+Hinzufügen, verbinden, verwalten
+Mobiler Hotspot
+Internetverbindung freigeben
+Drahtlose Kommunikation beenden
+Proxyserver für WLAN- und Ethernet-Verbindungen
+DFÜ
+DFÜ-Internetverbindung einrichten
+Erweiterte Netzwerkeinstellungen
+Netzwerkadapter, DNS, Netzwerk zurücksetzen
+Personalisierung
+Taskleiste, Start, Dateien und Start mit Windows
+Hintergrund
+Hintergrundbild, Farbe, Anpassung
+Farben
+Akzentfarbe, Transparenzeffekte, Farbdesign
+Designs
+Installierte Designs anwenden
+Dynamische Beleuchtung
+Verbundene Geräte, Effekte
+Sperrbildschirm
+Sperrbildschirmbilder, Apps
+Texteingabe
+Bildschirmtastatur, Spracheingabe, Emojis
+Zuletzt verwendete Elemente und Apps, Layout
+Taskleiste
+Taskleistenverhalten, angeheftete Systemelemente
+Schriftarten
+Installieren, anzeigen
+Apps deinstallieren und verwalten
+Erweiterte App-Einstellungen
+App-Quellen, Apps archivieren
+Standard-Apps
+Standards für Datei- und Linktypen
+Aktionen
+Windows kann Aktionen dieser Apps empfehlen
+Offlinekarten
+Downloads, Speicherort
+Apps für Websites
+Websites, die in einer App geöffnet werden können
+Videowiedergabe
+Videoanpassungen, HDR-Streaming
+Autostart
+Apps, die bei der Anmeldung automatisch starten
+Konten
+Ihre Infos
+Profilbild
+Ihre Konten
+In Windows verwendete Konten hinzufügen oder verwalten
+Anmeldeoptionen
+Windows Hello, Sicherheitsschlüssel, Kennwort
+Familie
+Familiengruppe verwalten
+Andere Benutzer
+Konten mit Zugriff auf dieses Gerät
+Windows-Sicherung
+Dateien, Apps und Einstellungen sichern
+Auf Arbeits- oder Schulkonto zugreifen
+Ressourcen der Organisation
+Passkeys
+Bei Apps und Websites mit Gesicht, Fingerabdruck oder PIN anmelden
+Stunde
+Zeit und Sprache
+Datum und Uhrzeit
+Zeitzone, automatische Uhr
+Sprache und Region
+Anzeigesprache, bevorzugte Sprachen, regionale Formate
+Eingabe
+Bildschirmtastatur, Textvorschläge
+Textvorschläge bei Eingabe über die Hardwaretastatur anzeigen
+Mehrsprachige Textvorschläge
+Falsch geschriebene Wörter automatisch korrigieren
+Falsch geschriebene Wörter hervorheben
+Weitere Eingabeoptionen
+Spracherkennung
+Sprache, Mikrofon, Stimmen
+Xbox-Modus
+Vollbilderlebnis zum Spielen mit Controller
+Tastatur- und Controllerkürzel
+Controller darf die Game Bar öffnen
+Die Xbox-Taste des Controllers öffnet die Game Bar
+Aufnahmen
+Spielaufzeichnung im Hintergrund
+Spielaufzeichnung
+Aufnahmen mit der Game Bar zulassen
+Aufzeichnen, was passiert ist
+Hält die letzten Spielmomente im Hintergrund fest. Belastet den Prozessor stärker.
+Audio bei Spielaufzeichnung aufnehmen
+Mauszeiger aufnehmen
+Spielmodus
+Computer fürs Spielen optimieren
+Schaltet Hintergrundaufgaben beim Spielen ab
+Hardwarebeschleunigte GPU-Planung
+Zum Anwenden neu starten. Funktioniert nur, wenn die Grafikkarte es unterstützt.
+Grafikeinstellungen
+Grafikkarte pro App auswählen
+Textgröße
+Textgröße in Windows und Apps
+Visuelle Effekte
+Bildlaufleisten, Transparenz, Animationen, Hinweisdauer
+Mauszeiger und Toucheingabe
+Farbe und Größe des Mauszeigers
+Textcursor
+Cursorbreite
+Bildschirmlupe
+Lupenansage, Zoomschritte
+Farbfilter
+Filter für Farbenblindheit, Graustufen, umgekehrt
+Bildschirmtönung
+Dezente Farbüberlagerung für den Bildschirm
+Kontrastdesigns
+Farbdesigns für Sehschwäche
+Sprachausgabe
+Stimme, Ausführlichkeit, Tastatur, Braille
+Mono-Audio, visuelle Hinweise
+Hörgeräte
+Voreinstellungen, Umgebungsgeräusche
+Untertitel
+Stile, Liveuntertitel
+Sprachzugriff, Spracheingabe
+Einrast-, Umschalt- und Anschlagverzögerung
+Maustasten
+Augensteuerung
+Eye-Tracker, Sprachausgabe
+Datenschutz und Sicherheit
+Virenschutz, Browser, Firewall und Netzwerkschutz
+Mein Gerät suchen
+Orten Sie Ihr Gerät, wenn Sie es verloren haben
+Geräteverschlüsselung
+Empfehlungen und Angebote
+Werbe-ID, App-Starts, Vorschläge
+Spracherkennung
+Online-Spracherkennung
+Online-Spracherkennung von Microsoft verwenden
+Freihand- und Eingabeanpassung
+Benutzerwörterbuch
+Benutzerwörterbuch für Freihand und Eingabe
+Erstellt aus Ihrem Eingabeverlauf ein Wörterbuch
+Diagnose und Feedback
+Diagnosedaten, Feedbackhäufigkeit
+Suchverlauf, Cloudinhalte
+Nicht jugendfreie Inhalte in Webvorschauen filtern
+Moderat
+Streng
+Cloudinhalte durchsuchen: Microsoft-Konto
+Cloudinhalte durchsuchen: Arbeitskonto
+Suchverlauf auf diesem Gerät
+Suchhighlights anzeigen
+Updateverlauf
+Auf diesem Computer installierte Updates
+Erweiterte Optionen
+Nutzungszeit, Benachrichtigungen, andere Produkte
+Keine Verbindung
+Getrennt
+Empfohlene Einstellungen
+Zuletzt und häufig verwendete Einstellungen
+Einstellungen zur Barrierefreiheit
+Einstellungen für ein besseres Erlebnis anpassen
+Bildschirmtastatur
+Bluetooth-Geräte
+Geräte verwalten, hinzufügen und entfernen
+Kein Adapter gefunden
+Gerät personalisieren
+Farbmodus
+Weitere Hintergründe, Farben und Designs
+Geräteinformationen
+Prozessor
+Installierter RAM
+Edition
+Betriebssystembuild
+Weitere Informationen zum Gerät
+Bis zu 15 Buchstaben, Ziffern und Bindestriche. Der neue Name gilt nach einem Neustart.
+Computer umbenennen
+Ungültiger Name. Verwenden Sie Buchstaben ohne Akzente, Ziffern und Bindestriche.
+Windows hat diesen Namen nicht akzeptiert.
+Fertig. Der Computer heißt künftig
+nach dem Neustart.
+Helligkeit und Farbe
+Helligkeit wird gelesen...
+Die Helligkeit dieses Monitors lässt sich nicht über Windows anpassen
+Helligkeit des integrierten Bildschirms anpassen
+Nachtmodus
+Wärmere Farben gegen blaues Licht verwenden
+Videos, Spiele und Apps mit mehr Farbe
+Skalierung und Anordnung
+(empfohlen)
+Skalierung
+Größe von Text, Apps und anderen Elementen ändern
+Bildschirmauflösung
+Auflösung an den angeschlossenen Monitor anpassen
+Bildschirmausrichtung
+Querformat
+Hochformat
+Querformat (gedreht)
+Hochformat (gedreht)
+Aktualisierungsrate
+Je höher, desto flüssiger die Bewegung
+Verwandte Einstellungen
+Mehrere Bildschirme
+Präsentationsmodus der Bildschirme auswählen
+Grafik
+Grafikkarte pro App
+Rückkehr zur vorherigen Einstellung in 15 Sekunden.
+Rückkehr zur vorherigen Einstellung in
+Sekunden.
+Diese Anzeigeeinstellungen beibehalten?
+Änderungen beibehalten
+Rückgängig
+Lautstärke jeder geöffneten App
+Derzeit verwendet keine App Ton
+Weitere Soundeinstellungen
+Klassische Soundsteuerung
+Ausgabe
+Eingabe
+Kein Zugriff auf Audio möglich:
+Kein Ausgabegerät gefunden.
+Kein Mikrofon gefunden.
+Wiedergabeort für Sound auswählen
+Gerät zum Sprechen oder Aufnehmen auswählen
+Lautstärke
+Kein Ton
+Soundausgabe stummschalten
+Mikrofon stummschalten
+Benachrichtigungen von Apps und anderen Absendern erhalten
+Benachrichtigungen dürfen Sounds wiedergeben
+Benachrichtigungen auf dem Sperrbildschirm anzeigen
+Nicht stören
+Zeiten und Prioritäten
+Benachrichtigungen von Apps und anderen Absendern
+Apps werden aufgelistet...
+Noch keine App hat Benachrichtigungen gesendet.
+Zusätzliche Einstellungen
+Willkommensseite nach Updates anzeigen
+Tipps und Vorschläge bei der Nutzung von Windows erhalten
+Möglichkeiten zur optimalen Nutzung von Windows vorschlagen
+Nie
+Minute
+Minuten
+Stunden
+Netzbetrieb
+Verbleibend: ca.
+Akkubetrieb
+Energie
+Energiemodus
+Gerät nach Verbrauch und Leistung optimieren
+Beste Energieeffizienz
+Ausbalanciert
+Beste Leistung
+Zeitlimits für Bildschirm, Standby und Ruhezustand
+Netzbetrieb
+Akkubetrieb
+Bildschirm ausschalten nach
+Gerät in den Standby versetzen nach
+Ruhezustand nach
+Tasten und Deckel
+Aktion beim Drücken der Taste oder Schließen des Deckels
+Nichts unternehmen
+Ruhezustand
+Beim Drücken des Netzschalters
+Beim Schließen des Deckels
+Energieplan
+Klassische Windows-Energiepläne
+Automatisch aktivieren bei Akkustand von
+Immer
+Akkunutzung
+Verbrauch pro App
+Lokaler Datenträger
+frei
+belegt
+Speicherverwaltung
+Speicheroptimierung
+Gibt Speicherplatz frei und löscht temporäre Dateien automatisch
+Temporäre Dateien werden berechnet...
+Bereinigen
+Temporäre Dateien entfernen?
+Dateien in den temporären Ordnern werden endgültig gelöscht. Verwendete Dateien bleiben.
+Entfernen
+freigegeben.
+Temporäre Dateien
+Alles im Papierkorb endgültig löschen
+Erweiterte Einstellungen
+Nutzung nach Kategorie
+Apps, Dokumente, System
+Datenträger und Volumes
+Laufwerksoptimierung
+Defragmentieren und optimieren
+Datenträgerbereinigung
+Mit Geräten in der Nähe über Bluetooth und WLAN teilen
+Nur meine Geräte
+Alle in der Nähe
+Speicherort empfangener Dateien
+Fenster andocken
+Fenster andocken, um Größe und Anordnung automatisch anzupassen
+Beim Andocken vorschlagen, was daneben angedockt werden kann
+Layouts beim Zeigen auf die Maximieren-Schaltfläche anzeigen
+Layouts beim Ziehen eines Fensters an den oberen Rand anzeigen
+Angedockte Fenster in Taskleiste und Alt+Tab anzeigen
+App-Tabs beim Andocken oder bei Alt+Tab anzeigen
+20 neueste Tabs
+5 neueste Tabs
+3 neueste Tabs
+Keine Tabs anzeigen
+Desktops
+Offene Fenster in der Taskleiste anzeigen
+Fenster bei Alt+Tab anzeigen
+Auf allen Desktops
+Nur auf dem verwendeten Desktop
+Fenster per Titelleiste schütteln
+Beim Schütteln eines Fensters alle anderen minimieren
+Dateiendungen anzeigen
+Versteckte Dateien anzeigen
+Geschützte Systemdateien anzeigen
+Vollständigen Pfad in der Titelleiste anzeigen
+Für Entwickler
+Entwicklermodus
+Apps aus beliebigen Quellen installieren, auch lose Dateien
+„Task beenden“ per Rechtsklick in der Taskleiste anzeigen
+Lange Pfade aktivieren
+Hebt die Pfadgrenze von 260 Zeichen auf
+sudo aktivieren
+Befehle mit erhöhten Rechten in normaler Konsole ausführen
+In neuem Fenster
+Mit deaktivierter Eingabe
+Inline
+Weitere erweiterte Optionen
+Systemprogramme
+Umgebungsvariablen
+Leistungsoptionen
+Dienste
+Aktivierung wird geprüft...
+Aktivierungsstatus
+Kein Produktschlüssel installiert
+Windows ist aktiviert
+Windows ist nicht aktiviert
+Windows muss aktiviert werden
+Aktiv
+Inaktiv
+Produktschlüssel
+Endet auf
+Testzeitraum
+Verbleibende Zeit
+Verbleibend:
+Tage
+Dies ist eine Testversion. Nach Ablauf fährt Windows von Zeit zu Zeit von selbst herunter.
+Product Key ändern
+Bei Problemen mit dem Computer können diese Optionen helfen.
+Diesen PC zurücksetzen
+Dateien behalten oder entfernen und Windows neu installieren
+Probleme mit Windows Update beheben
+Aktuelle Version neu installieren, Dateien und Apps behalten
+Erweiterter Start
+Neu starten, um Starteinstellungen zu ändern oder von USB zu starten
+Jetzt neu starten
+Jetzt neu starten?
+Speichern Sie zuerst Ihre Arbeit. Der Computer startet im Menü der erweiterten Optionen neu.
+Wiederherstellungspunkte
+Systemwiederherstellung
+Windows auf einen früheren Zeitpunkt zurücksetzen
+Computerschutz
+Wiederherstellungspunkte erstellen oder konfigurieren
+Wiederherstellungslaufwerk
+USB-Stick zur Wiederherstellung erstellen
+Von einem anderen Gerät auf diesen Computer zugreifen
+Authentifizierung auf Netzwerkebene erfordern
+Empfohlen: Kennwortabfrage vor Sitzungsbeginn
+Computername
+Diesen Namen zum Verbinden verwenden
+Remotedesktopbenutzer
+Zugriffsberechtigte auswählen
+Zwischenablageverlauf
+Speichert mehrere Elemente zum späteren Einfügen. Windows + V zeigt sie an.
+Daten in der Zwischenablage löschen
+Löscht alles außer angehefteten Elementen
+Zwischenablage gelöscht.
+Aktuelles Element gelöscht. Der Verlauf konnte hier nicht gelöscht werden.
+Geräteübergreifend synchronisieren
+Optionales Feature hinzufügen
+Schriftarten, Tools und Sprachen
+Windows-Features
+Das Ein- oder Ausschalten kann einige Minuten dauern und einen Neustart erfordern.
+Features werden aufgelistet...
+Starten Sie den Computer zum Abschließen neu.
+Windows konnte dieses Feature nicht ändern (Code
+Gerätename
+Geräte-ID
+Produkt-ID
+Systemtyp
+64-Bit-Betriebssystem, x64-basierter Prozessor
+32-Bit-Betriebssystem
+Version
+Installiert am
+Gerätespezifikationen
+Windows-Spezifikationen
+Verwandt
+Drucker und andere Treiber, Hardwareeigenschaften
+Kopiert.
+Kein Bluetooth-Adapter auf diesem Computer gefunden
+Sichtbar als "
+Gerät hinzufügen
+Gerät in den Kopplungsmodus versetzen
+Suchen
+Ihre Geräte
+Um dieses Gerät wieder zu verwenden, müssen Sie es erneut koppeln.
+Geräteeinstellungen
+Anderen Geräten erlauben, diesen Computer zu finden
+Dateien über Bluetooth senden oder empfangen
+Klassische Ansicht
+Suche nach Geräten in der Nähe, etwa 10 Sekunden...
+In der Nähe gefunden
+Koppeln
+wurde gekoppelt.
+Nichts Neues gefunden. Bluetooth LE-Mäuse und -Tastaturen erscheinen nur im Windows-Assistenten.
+Windows-Assistent
+Für Bluetooth LE-Geräte, Fernseher und Funkadapter
+Gerät koppeln
+Wird derselbe Code auf dem Gerät angezeigt?
+Geben Sie diesen Code auf dem Gerät ein:
+Ja, verbinden
+Drucker oder Scanner hinzufügen
+Drucker werden aufgelistet...
+Standard
+Als Standard festlegen
+Festlegen
+Windows hat den Standarddrucker nicht geändert.
+Druckerwarteschlange
+Testseite
+Drucken
+Testseite gesendet.
+Der Drucker wird von diesem Computer entfernt. Sie können ihn später wieder hinzufügen.
+Keine Drucker installiert.
+Einstellungen
+Windows verwaltet Standarddrucker
+Standard wird der zuletzt verwendete Drucker
+Suche nach Kameras...
+Mit Problem
+Keine Kameras angeschlossen.
+Primäre Maustaste
+Links
+Rechts
+Mauszeigergeschwindigkeit
+Zeigerbeschleunigung verbessern
+Passt die Geschwindigkeit an die Mausbewegung an
+Mit dem Mausrad scrollen
+Mehrere Zeilen gleichzeitig
+Eine Bildschirmseite gleichzeitig
+Zeilen pro Scrollvorgang
+Inaktive Fenster beim Daraufzeigen scrollen
+Zusätzliche Mauseinstellungen
+Zeigersymbole, Doppelklick
+Zeichenwiederholungsverzögerung
+Höher: Wiederholung beginnt später
+Zeichenwiederholrate
+Sie sind mit keinem Netzwerk verbunden
+WLAN wird geprüft...
+Kein WLAN-Adapter auf diesem Computer gefunden.
+Bekannte Netzwerke verwalten
+Kennwort anzeigen oder Netzwerk entfernen
+Ausgeblendetes Netzwerk hinzufügen
+Hinzufügen
+Eigenschaften von
+Signal
+Keine IP-Details
+Verfügbare Netzwerke
+Verbunden,
+gesichert
+offen
+, gespeichert
+Nicht mehr speichern
+Firmennetzwerk: Melden Sie sich in Windows mit Benutzername und Kennwort an.
+Sicherheitsschlüssel
+Andere können möglicherweise sehen, was Sie über dieses Netzwerk senden.
+Das gespeicherte Kennwort wird gelöscht. Sie benötigen es für eine erneute Verbindung.
+Kennwort anzeigen
+Kennwort für
+Für dieses Netzwerk ist kein Kennwort gespeichert.
+Netzwerkname
+Sicherheitstyp
+Geben Sie den Netzwerknamen ein.
+Verbindung mit
+IP-Zuweisung
+Automatisch (DHCP)
+Manuell
+Bearbeiten
+DNS-Serverzuweisung
+IPv4-Adresse
+Maske
+Standardgateway
+DNS-Server
+IPv6-Adresse
+Geschwindigkeit
+Beschreibung
+Physische Adresse (MAC)
+IP-Adresse
+Gateway (optional)
+IP bearbeiten:
+Speichern
+Prüfen Sie die Adressen. Beispiel: 192.168.0.10
+Änderung gespeichert.
+Bevorzugter DNS
+Alternativer DNS (optional)
+DNS bearbeiten:
+Prüfen Sie die DNS-Adressen.
+Kein Ethernet-Adapter gefunden.
+VPN-Verbindungen
+Neue Verbindung hinzufügen
+VPN hinzufügen
+Verbindungen werden aufgelistet...
+· Verbunden
+Kein VPN konfiguriert.
+Hotspot wird geprüft...
+Internetverbindung mit anderen Geräten teilen
+Netzwerkkennwort
+Hotspot-Kennwort
+Name, Kennwort und Band bearbeiten
+Funkmodule werden geprüft...
+Alle Drahtlosverbindungen ausschalten
+Schaltet WLAN und Bluetooth gleichzeitig aus oder ein
+Windows-Flugzeugmodus
+Zeigt auch das Flugzeugsymbol in der Taskleiste
+Automatische Proxyeinrichtung
+Setupskript
+Skriptadresse. Leer lassen, um keines zu verwenden.
+Gespeichert.
+Manuelle Proxyeinrichtung
+Proxyserver verwenden
+Server
+Beispiel: 192.168.0.1:8080
+Proxy nicht verwenden für
+Adressen mit Semikolon trennen
+Server speichern
+Einstellungen automatisch erkennen
+Netzwerkadapter
+Adapter werden aufgelistet...
+Windows hat den Adapter nicht geändert.
+Deaktiviert
+Adapter deaktiviert
+Weitere Einstellungen
+DNS-Cache leeren
+Hilft, wenn eine Website nicht öffnet
+DNS-Cache geleert.
+Datennutzung
+Erweiterte Freigabe
+Netzwerkerkennung, Dateien und Drucker
+Klassische Adapteransicht
+Netzwerk zurücksetzen
+Entfernt und installiert die Adapter neu und setzt alles auf Standard zurück
+Jetzt zurücksetzen
+Netzwerk zurücksetzen?
+Gespeicherte WLANs, feste IPs, VPNs und virtuelle Adapter werden gelöscht. Das gilt auch für die feste IP für ENET-Kabel oder VCI. Der Computer muss neu gestartet werden.
+Zurücksetzen
+Windows hat das Zurücksetzen nicht abgeschlossen (Code
+Netzwerk zurückgesetzt. Starten Sie den Computer neu.
+Hell
+Dunkel
+Benutzerdefiniert
+Keine Designs gefunden.
+Design zum Anwenden auswählen
+Windows hat dieses Bild nicht akzeptiert.
+Foto auswählen
+Fotos durchsuchen
+Anpassung für das Bild auswählen
+Ausfüllen
+Anpassen
+Dehnen
+Nebeneinander
+Strecken
+Einfarbig verwenden
+Diashow und Windows-Blickpunkt
+Modus auswählen
+Farben in Windows und Ihren Apps ändern
+Standard-Windows-Modus
+Taskleiste und Startmenü
+Standard-App-Modus
+Transparenzeffekte
+Fenster und Oberflächen erscheinen durchscheinend
+Akzentfarbe
+Automatisch
+Windows wählt die Farbe anhand des Hintergrundbilds.
+Benutzerdefinierte Farben
+Hexadezimaler Farbcode
+Übernehmen
+Ungültiger Code. Beispiel: #0078D4
+Akzentfarbe auf Start und Taskleiste anzeigen
+Funktioniert im dunklen Windows-Modus
+Akzentfarbe auf Titelleisten und Fensterrahmen anzeigen
+Installierte Designs
+Sounds
+Mauszeiger
+Desktopsymbole
+Was im Startmenü mehr Platz einnimmt
+Mehr angeheftete Elemente
+Mehr Empfehlungen
+Zuletzt hinzugefügte Apps anzeigen
+Meistverwendete Apps anzeigen
+Empfohlene Dateien und zuletzt verwendete Elemente anzeigen
+Gilt auch für Sprunglisten und den Datei-Explorer
+Empfehlungen für Tipps, Verknüpfungen und neue Apps anzeigen
+Kontobezogene Benachrichtigungen anzeigen
+Ordner neben der Ein/Aus-Taste
+Die folgenden Optionen gelten für die originale Taskleiste und Start von Windows.
+Taskleistenelemente
+Ausblenden
+Nur Suchsymbol
+Suchsymbol und -bezeichnung
+Verhalten der Taskleiste
+Taskleistenausrichtung
+Taskleiste automatisch ausblenden
+Badges auf Taskleisten-Apps anzeigen
+Blinken bei Taskleisten-Apps anzeigen
+Taskleiste auf allen Bildschirmen anzeigen
+Zum Anzeigen des Desktops auf die Ecke der Taskleiste klicken
+Sekunden in der Uhr anzeigen
+Verbraucht mehr Energie
+Schaltflächen gruppieren und Beschriftungen ausblenden
+Wenn die Taskleiste voll ist
+Infobereichssymbole
+Auswählen, was neben der Uhr erscheint
+Schriftarten installieren
+Dateien auswählen
+Diese Schriftarten waren bereits installiert.
+1 Schriftart installiert.
+Schriftarten installiert.
+Schriftartenordner
+Schriftarten anzeigen oder entfernen
+Verfügbare Schriftarten
+Schriftarten filtern
+Tippen, um weitere Schriftarten zu sehen.
+Zwölf Boxkämpfer 123
+Store-App
+Die App und zugehörige Daten werden entfernt.
+Ungültiges Paket.
+Deinstallation abgebrochen.
+Das Deinstallationsprogramm endete mit Code
+. Versuchen Sie „Entfernen erzwingen“ im Universal Store.
+Apps suchen
+Name (A bis Z)
+Größe (größte zuerst)
+1 App gefunden
+Apps gefunden
+Apps können beim Anmelden starten. Die Änderung gilt ab der nächsten Anmeldung.
+Autostart wird gelesen...
+Autostart-Ordner
+Keine Apps starten mit Windows.
+Store-Apps im Autostart
+Administrator
+Standardbenutzer
+Mit Microsoft-Konto anmelden
+Verknüpft diesen Computer mit Ihrem Konto
+Benutzer werden aufgelistet...
+Sie
+Konto hinzufügen oder entfernen
+Lokale Benutzer und Gruppen
+Erweiterte Verwaltung
+Zeitzone
+Region:
+Datum und Uhrzeit ändern
+Ändern
+Verwenden Sie das Format Tag/Monat/Jahr und Stunde:Minute.
+Uhrzeit automatisch festlegen
+Datum und Uhrzeit manuell festlegen
+Jetzt synchronisieren
+Server:
+Synchronisierung nicht möglich. Prüfen Sie die Internetverbindung.
+Uhr synchronisiert.
+Zeitzone automatisch festlegen
+Verwendet den Gerätestandort
+Uhrzeit und Datum im Infobereich anzeigen
+Windows-Anzeigesprache
+Bevorzugte Sprachen
+Sprache hinzufügen
+Sprach-, Tastatur- und Spracherkennungspakete
+Region
+Land oder Region
+Regionales Format
+Datums-, Uhrzeit- und Zahlenformate ändern
+Klassische Regionseinstellungen
+Sehen
+Hören
+Interaktion
+Vorschau der Textgröße
+Ziehen, bis die Vorschau gut lesbar ist, dann übernehmen
+Gespeichert. Manche Apps ändern sich erst nach erneuter Anmeldung.
+Bildlaufleisten immer anzeigen
+Einige Fensterhintergründe transparent machen
+Animationseffekte
+Benachrichtigungen nach dieser Zeit schließen
+5 Sekunden
+7 Sekunden
+15 Sekunden
+30 Sekunden
+1 Minute
+5 Minuten
+Textcursorbreite
+Textcursoranzeige
+Farbe und Größe der Anzeige
+Windows + Pluszeichen zum Einschalten, Windows + Esc zum Ausschalten
+Zoomschritt
+Angedockt
+Vollbild
+Lupe
+Farben umkehren
+Mono-Audio
+Führt linken und rechten Kanal zusammen. Gilt für danach geöffnete Apps.
+Bildschirm bei Audiobenachrichtigungen blinken lassen
+Titelleiste des aktiven Fensters
+Aktives Fenster
+Windows hat das Lesen abgelehnt.
+Einrastfunktion
+Bei Tastenkombinationen eine Taste nach der anderen drücken
+Tastenkürzel: fünfmal Umschalt drücken
+Anschlagverzögerung
+Wiederholte Tastenanschläge ignorieren
+Tastenkürzel: rechte Umschalttaste 8 Sekunden halten
+Umschalttasten
+Ton bei Feststell-, Num- und Rollen-Taste ausgeben
+Tastenkürzel: Num-Taste 5 Sekunden halten
+Bildschirmtastatur und Tastenkürzel
+Zugriffstasten unterstreichen
+Auch ohne Drücken von Alt anzeigen
+Druck-Taste zum Öffnen der Bildschirmaufnahme verwenden
+Ziffernblock zum Bewegen des Mauszeigers verwenden
+Standort
+Wer Ihren Standort kennen darf
+Kamera
+Welche Apps die Kamera verwenden dürfen
+Mikrofon
+Welche Apps das Mikrofon verwenden dürfen
+Sprachaktivierung
+Apps, die auf Schlüsselwörter hören
+Benachrichtigungszugriff
+Wer Ihre Benachrichtigungen lesen darf
+Kontoinformationen
+Name, Bild und weitere Kontodaten
+Kontakte
+Kalender
+Telefonanrufe
+Anrufliste
+E-Mail
+Aufgaben
+Messaging
+Funktechnik
+WLAN und Bluetooth ein- und ausschalten
+Weitere Geräte
+Nicht gekoppelte Drahtlosgeräte
+App-Diagnose
+Downloadordner
+Musikbibliothek
+Dateisystem
+Zugriff auf alle Ihre Dateien
+Bildschirmfotorahmen
+Screenshots und Bildschirmaufzeichnung
+Text- und Bilderzeugung
+Sicherheit
+Windows-Berechtigungen
+App-Berechtigungen
+Diese Berechtigung lässt sich nur auf der Windows-Seite ändern
+Gilt für alle, die diesen Computer verwenden
+Apps dürfen dieses Feature verwenden
+Apps unten einzeln auswählen
+Keine Store-App hat diese Berechtigung angefordert.
+Desktop-Apps dürfen dieses Feature verwenden
+Noch von keiner App verwendet
+Apps dürfen mir personalisierte Werbung zeigen
+Verwendet Ihre Werbe-ID
+Websites dürfen auf meine Sprachliste zugreifen
+Um lokale Inhalte anzuzeigen
+Windows darf App-Starts nachverfolgen
+Verbessert Startmenü und Suche
+Vorgeschlagene Inhalte in Einstellungen anzeigen
+Benachrichtigungen in Einstellungen anzeigen
+Optionale Diagnosedaten senden
+Wenn aus, sendet Windows nur erforderliche Daten
+Individuelle Benutzererfahrung
+Diagnosedaten für Tipps, Werbung und Empfehlungen verwenden
+Feedbackhäufigkeit
+Windows soll nach meinem Feedback fragen
+Automatisch
+Diagnosedaten löschen
+Sicherheit und Integrität des Geräts anzeigen
+Windows-Sicherheit öffnen
+Schutzbereiche
+Virenschutz wird geprüft...
+Virenschutz:
+Aktiv und aktuell
+Aktiv, Definitionen veraltet
+Auf diesem Computer ist kein Virenschutz registriert.
+Virenschutz konnte nicht abgefragt werden.
+Viren- und Bedrohungsschutz
+Firewall- und Netzwerkschutz
+App- und Browsersteuerung
+Gerätesicherheit
+Dienst deaktiviert
+Angehalten
+Neustart erforderlich
+Updates anzeigen
+Der Windows Update-Dienst ist auf diesem Computer deaktiviert.
+Windows Update-Server nicht erreichbar. Prüfen Sie die Internetverbindung.
+Windows Update fehlgeschlagen (0x
+von
+Wird heruntergeladen
+Es konnten keine Updates installiert werden.
+Updates fehlgeschlagen. Siehe Verlauf.
+Wird ausgeführt...
+Sie können den Computer weiter verwenden
+Windows Update ist deaktiviert
+Der Updatedienst wurde auf diesem Computer ausgeschaltet
+Dienst aktivieren
+Updates angehalten
+Updates werden fortgesetzt am
+Updates fortsetzen
+Der Computer muss zum Abschließen der Updates neu starten
+Speichern Sie Ihre Arbeit, bevor Sie fortfahren.
+Nach Updates suchen
+Sie sind auf dem neuesten Stand
+Updates verfügbar
+Gerade geprüft
+Alle herunterladen und installieren
+Nach Updates suchen
+Suche nach Updates...
+Optional
+Empfohlen
+· bis zu
+Weitere Optionen
+Neueste Updates erhalten, sobald sie verfügbar sind
+Updates aussetzen
+Nicht aussetzen
+1 Woche
+2 Wochen
+3 Wochen
+4 Wochen
+5 Wochen
+Windows-Insider-Programm
+Vorabversionen von Windows erhalten
+Wird vorbereitet...
+Updates installiert. Zum Abschließen neu starten.
+Updates installiert.
+Verlauf wird gelesen...
+Erfolgreich installiert am
+In Bearbeitung seit
+Fehlgeschlagen am
+Keine Updates verzeichnet.
+Updates deinstallieren
+Updates für andere Microsoft-Produkte erhalten
+Zusammen mit Windows-Updates
+Auf den neuesten Stand bringen
+So bald wie möglich neu starten, auch während der Nutzungszeit
+Updates über getaktete Verbindungen herunterladen
+Es können Datengebühren anfallen
+Benachrichtigen, wenn ein Neustart erforderlich ist
+Die Nutzungszeit kann 1 bis 18 Stunden betragen.
+Nutzungszeit
+In dieser Zeit startet der Computer nicht von selbst neu
+Ende
+Optionale Updates
+Treiber und Features
+Übermittlungsoptimierung
+Von anderen Computern herunterladen
+Minimieren
+Maximieren
+Adresse
+Elemente
+Einstellung suchen
+Ihr Konto
+Taskleiste, Start, Dateien, Transluzenz und Start mit Windows
+Jetzt aktualisieren
+Downloads
+Deinstallieren?
+Terminal
+Internet
+Signatur
+Der Signatur dieser Programme vertrauen
+Fügt das Zertifikat des Erstellers den vertrauenswürdigen Stellen dieses Computers hinzu. Sein Name erscheint dann in der Administratorabfrage
+Universal Store aktualisieren
+Universal Store installieren
+Apps aus Winget, Chocolatey, Scoop und anderen an einem Ort suchen, installieren, aktualisieren und entfernen.
+Desktopverknüpfung
+KShell UI aktualisieren
+KShell UI installieren
+Immer als Administrator öffnen
+Entfernt Universal Store von diesem Computer. Die damit installierten Apps bleiben erhalten.
+Universal Store entfernen
+KShell UI-Einstellungen

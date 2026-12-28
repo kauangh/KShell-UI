@@ -1,0 +1,36 @@
+# KShell UI
+
+<div dir="rtl">
+
+[English](../README.md) · [Português](README.pt.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [हिन्दी](README.hi.md) · **العربية** · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+يستبدل KShell UI واجهة Windows بشريط مهام وقائمة ابدأ وسطح مكتب ومستكشف ملفات وإعدادات خاصة به، على نمط Windows 11. ويتضمن Universal Store للبحث عن التطبيقات وتثبيتها وتحديثها وإزالتها من Winget وChocolatey وScoop وغيرها.
+
+**يحل محل Explorer.** في الوضع الكامل لا يبقى شريط المهام وابدأ والبحث الأصلية قيد التشغيل، ليصبح الكمبيوتر أسرع ويستهلك ذاكرة أقل. يعتمد الفرق على جهازك، ولا توجد قياسات منشورة بعد.
+
+**تم الاختبار على:**
+- KShell UI: فقط على Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: على Windows 10 وعلى Windows 11 نفسه
+
+## تنزيل
+
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): كل شيء
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): المتجر فقط
+
+## مهم
+
+في الوضع الكامل تتوقف تطبيقات Microsoft Store والإعدادات الأصلية وإشعارات الشاشة وWindows + V عن العمل.
+
+## العودة
+
+للعودة، انقر بزر الماوس الأيمن على مساحة فارغة من الشريط أو استخدم اختصار العودة إلى Windows الأصلي. لا يُحذف أي شيء من Windows. إذا بقيت الشاشة فارغة، اضغط Ctrl+Shift+Esc وشغّل `explorer.exe`.
+
+## التوقيع والمسؤول
+
+تحمل البرامج توقيعًا أنشأه المؤلف بنفسه، لذلك قد يعرض SmartScreen تحذيرًا. يضيف المثبّت هذه الشهادة (لتوقيع البرامج فقط) إلى الجهات الموثوقة في الكمبيوتر، وتزيلها إزالة التثبيت. تعمل البرامج كمسؤول.
+
+## الترخيص
+
+MIT. استخدمه وعدّله وبعه وشاركه بحرية. فقط احتفظ بنسبة العمل إلى @kauan_prog ونص الترخيص.
+
+</div>

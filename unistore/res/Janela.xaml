@@ -1,0 +1,126 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  Title="Universal Store" FlowDirection="[[dir]]" Width="1200" Height="820" MinWidth="620" MinHeight="480" WindowStartupLocation="CenterScreen" Background="{DynamicResource Janela}"
+  FontFamily="[[fonte]]" FontSize="14" Foreground="{DynamicResource Tinta}" UseLayoutRounding="True" TextOptions.TextFormattingMode="Ideal">
+  <WindowChrome.WindowChrome><WindowChrome CaptionHeight="48" GlassFrameThickness="-1" CornerRadius="0" UseAeroCaptionButtons="False" ResizeBorderThickness="6"/></WindowChrome.WindowChrome>
+  <Window.Resources>
+    <DataTemplate x:Key="Fileira">
+      <Border Background="{DynamicResource Cartao}" CornerRadius="4" BorderBrush="{DynamicResource Borda}" BorderThickness="1" Padding="16,12">
+        <DockPanel>
+          <Border DockPanel.Dock="Left" Width="40" Height="40" CornerRadius="6" Background="{Binding Cor}"><TextBlock Text="{Binding Inicial}" Foreground="White" FontSize="17" FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+          <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0">
+            <TextBlock Text="{Binding Estado}" Foreground="{Binding CorEstado}" VerticalAlignment="Center" Margin="0,0,12,0" FontSize="12"/>
+            <Button Tag="principal" Content="{Binding Acao}" Visibility="{Binding VerAcao}" IsEnabled="{Binding Livre}" Style="{StaticResource BotaoAzul}" MinWidth="96"/>
+            <Button Tag="remover" Content="{Binding TextoRemover}" Visibility="{Binding VerRemover}" IsEnabled="{Binding Livre}" Margin="8,0,0,0"/>
+          </StackPanel>
+          <StackPanel Margin="14,0,0,0" VerticalAlignment="Center">
+            <TextBlock Text="{Binding Nome}" FontWeight="SemiBold" FontSize="14" TextTrimming="CharacterEllipsis"/>
+            <DockPanel Margin="0,4,0,0" LastChildFill="True">
+              <Border DockPanel.Dock="Left" Background="{DynamicResource AzulClaro}" CornerRadius="4" Padding="7,1"><TextBlock Text="{Binding Metodo}" Foreground="{DynamicResource TextoEtiqueta}" FontSize="12" FontWeight="SemiBold"/></Border>
+              <TextBlock Text="{Binding Detalhe}" Foreground="{DynamicResource Tinta2}" FontSize="12" Margin="8,0,0,0" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" ToolTip="{Binding Detalhe}" FlowDirection="LeftToRight" HorizontalAlignment="Left"/>
+            </DockPanel>
+          </StackPanel>
+        </DockPanel>
+      </Border>
+    </DataTemplate>
+    <DataTemplate x:Key="Quadro">
+      <Border Background="{DynamicResource Cartao}" CornerRadius="4" BorderBrush="{DynamicResource Borda}" BorderThickness="1" Width="262" Height="132" Margin="0,0,8,8" Padding="16">
+        <Grid><Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+          <DockPanel>
+            <Border DockPanel.Dock="Left" Width="40" Height="40" CornerRadius="6" Background="{Binding Cor}" VerticalAlignment="Top"><TextBlock Text="{Binding Inicial}" Foreground="White" FontSize="17" FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
+            <StackPanel Margin="12,0,0,0"><TextBlock Text="{Binding Nome}" FontWeight="SemiBold" FontSize="14" TextTrimming="CharacterEllipsis"/><TextBlock Text="{Binding Descricao}" Foreground="{DynamicResource Tinta2}" FontSize="12" TextTrimming="CharacterEllipsis" Margin="0,2,0,0"/></StackPanel>
+          </DockPanel>
+          <DockPanel Grid.Row="1">
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+              <Button Tag="remover" Content="{Binding TextoRemover}" Visibility="{Binding VerRemover}" IsEnabled="{Binding Livre}" Padding="12,5" FontSize="12"/>
+              <Button Tag="principal" Content="{Binding Acao}" Visibility="{Binding VerAcao}" IsEnabled="{Binding Livre}" Style="{StaticResource BotaoAzul}" Padding="14,5" FontSize="12" Margin="8,0,0,0"/>
+            </StackPanel>
+            <TextBlock Text="{Binding Estado}" Foreground="{Binding CorEstado}" FontSize="12" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+          </DockPanel>
+        </Grid>
+      </Border>
+    </DataTemplate>
+  </Window.Resources>
+  <Grid x:Name="Raiz">
+    <Grid.RowDefinitions><RowDefinition Height="48"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <Grid.ColumnDefinitions><ColumnDefinition x:Name="ColNav" Width="312"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+    <Grid Grid.ColumnSpan="2">
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Left"><Image x:Name="LogoBarra" Width="16" Height="16" Margin="18,0,12,0"/><TextBlock x:Name="NomeJanela" Text="Universal Store" FontSize="12" VerticalAlignment="Center"/></StackPanel>
+      <TextBox x:Name="BuscaInicio" Style="{StaticResource Caixa}" Tag="[[search_all]]" Height="32" MaxWidth="516" Margin="190,0,160,0" WindowChrome.IsHitTestVisibleInChrome="True"/>
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Height="32" VerticalAlignment="Top" WindowChrome.IsHitTestVisibleInChrome="True">
+        <Button x:Name="Min" Style="{StaticResource Titulo}" Content="&#xE921;" VerticalAlignment="Stretch"/><Button x:Name="Max" Style="{StaticResource Titulo}" Content="&#xE922;" VerticalAlignment="Stretch"/><Button x:Name="Fecha" Style="{StaticResource Fechar}" Content="&#xE8BB;" VerticalAlignment="Stretch"/>
+      </StackPanel>
+    </Grid>
+    <DockPanel x:Name="Lateral" Grid.Row="1" Grid.RowSpan="2" Margin="16,8,16,16">
+      <StackPanel x:Name="Perfil" DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,24"><Image x:Name="Logo" Width="60" Height="60"/><StackPanel Margin="12,0,0,0" VerticalAlignment="Center"><TextBlock Text="Universal Store" FontWeight="SemiBold"/><TextBlock x:Name="Pc" FontSize="12" MaxWidth="195" TextWrapping="Wrap"/></StackPanel></StackPanel>
+      <StackPanel>
+          <RadioButton x:Name="mInicio" Style="{StaticResource Menu}" Tag="{DynamicResource nav_inicio}" Content="[[nav_home]]" GroupName="m"/>
+          <RadioButton x:Name="mPesquisa" Style="{StaticResource Menu}" Tag="{DynamicResource nav_pesquisa}" Content="[[nav_search]]" GroupName="m"/>
+          <RadioButton x:Name="mInstalados" Style="{StaticResource Menu}" Tag="{DynamicResource nav_apps}" Content="[[nav_installed]]" GroupName="m"/>
+          <RadioButton x:Name="mUpdates" Style="{StaticResource Menu}" Tag="{DynamicResource nav_update}" Content="[[nav_updates]]" GroupName="m"/>
+          <RadioButton x:Name="mGer" Style="{StaticResource Menu}" Tag="{DynamicResource nav_ger}" Content="[[nav_managers]]" GroupName="m"/>
+          <RadioButton x:Name="mOpcoes" Style="{StaticResource Menu}" Tag="{DynamicResource nav_opcoes}" Content="[[nav_options]]" GroupName="m"/>
+      </StackPanel>
+    </DockPanel>
+
+    <Grid Grid.Column="1" Grid.Row="1" Margin="40,8,24,0" MaxWidth="1064">
+      <DockPanel x:Name="pInicio" Visibility="Collapsed">
+        <TextBlock DockPanel.Dock="Top" Text="[[nav_home]]" FontSize="28" FontWeight="SemiBold" FontFamily="Segoe UI Variable Display, Segoe UI" Margin="0,0,0,20"/>
+        <Border x:Name="Aviso" DockPanel.Dock="Top" Background="{DynamicResource Aviso}" CornerRadius="4" Padding="16,12" Margin="0,0,12,16" Visibility="Collapsed"><DockPanel><Button x:Name="AvisoBotao" DockPanel.Dock="Right" Content="[[btn_install]]" Style="{StaticResource BotaoAzul}" Margin="12,0,0,0"/><TextBlock Text="[[no_winget]]" VerticalAlignment="Center" TextWrapping="Wrap"/></DockPanel></Border>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False" FocusVisualStyle="{x:Null}"><StackPanel x:Name="Grupos"/></ScrollViewer>
+      </DockPanel>
+
+      <DockPanel x:Name="pPesquisa" Visibility="Collapsed">
+        <TextBlock DockPanel.Dock="Top" Text="[[nav_search]]" FontSize="28" FontWeight="SemiBold" FontFamily="Segoe UI Variable Display, Segoe UI" Margin="0,0,0,20"/>
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,12,12"><Button x:Name="BotaoBusca" DockPanel.Dock="Right" Content="[[nav_search]]" Style="{StaticResource BotaoAzul}" Margin="8,0,0,0" VerticalAlignment="Top"/><TextBox x:Name="Busca" Style="{StaticResource Caixa}" Tag="[[search_hint]]"/></DockPanel>
+        <WrapPanel x:Name="Fontes" DockPanel.Dock="Top"/>
+        <TextBlock x:Name="StatusBusca" DockPanel.Dock="Top" Foreground="{DynamicResource Tinta2}" FontSize="12" Margin="0,2,12,10" TextWrapping="Wrap"/>
+        <ListBox x:Name="ListaBusca" Style="{StaticResource Lista}" ItemTemplate="{StaticResource Fileira}"/>
+      </DockPanel>
+
+      <DockPanel x:Name="pInstalados" Visibility="Collapsed">
+        <TextBlock DockPanel.Dock="Top" Text="[[nav_installed]]" FontSize="28" FontWeight="SemiBold" FontFamily="Segoe UI Variable Display, Segoe UI" Margin="0,0,0,20"/>
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,12,12"><Button x:Name="RecInst" DockPanel.Dock="Right" Content="[[btn_reload]]" Margin="8,0,0,0" VerticalAlignment="Top"/><TextBox x:Name="Filtro" Style="{StaticResource Caixa}" Tag="[[filter_hint]]"/></DockPanel>
+        <WrapPanel x:Name="FontesInst" DockPanel.Dock="Top"/>
+        <TextBlock x:Name="StatusInst" DockPanel.Dock="Top" Foreground="{DynamicResource Tinta2}" FontSize="12" Margin="0,2,12,10" TextWrapping="Wrap"/>
+        <ListBox x:Name="ListaInst" Style="{StaticResource Lista}" ItemTemplate="{StaticResource Fileira}"/>
+      </DockPanel>
+
+      <DockPanel x:Name="pUpdates" Visibility="Collapsed">
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,12,10"><Button x:Name="TudoUp" DockPanel.Dock="Right" Content="[[btn_update_all]]" Style="{StaticResource BotaoAzul}" Margin="10,0,0,0" IsEnabled="False"/><Button x:Name="RecUp" DockPanel.Dock="Right" Content="[[btn_check]]"/><TextBlock Text="[[nav_updates]]" FontSize="28" FontWeight="SemiBold" FontFamily="Segoe UI Variable Display, Segoe UI"/></DockPanel>
+        <TextBlock x:Name="StatusUp" DockPanel.Dock="Top" Foreground="{DynamicResource Tinta2}" FontSize="12" Margin="0,2,12,10" TextWrapping="Wrap"/>
+        <ListBox x:Name="ListaUp" Style="{StaticResource Lista}" ItemTemplate="{StaticResource Fileira}"/>
+      </DockPanel>
+
+      <DockPanel x:Name="pGer" Visibility="Collapsed">
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,12,10"><Button x:Name="Arquivo" DockPanel.Dock="Right" Content="[[btn_file]]"/><TextBlock Text="[[nav_managers]]" FontSize="28" FontWeight="SemiBold" FontFamily="Segoe UI Variable Display, Segoe UI"/></DockPanel>
+        <TextBlock DockPanel.Dock="Top" Text="[[managers_info]]" Foreground="{DynamicResource Tinta2}" FontSize="12" Margin="0,2,12,10" TextWrapping="Wrap"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False" FocusVisualStyle="{x:Null}"><StackPanel x:Name="ListaGer"/></ScrollViewer>
+      </DockPanel>
+
+      <DockPanel x:Name="pOpcoes" Visibility="Collapsed">
+        <TextBlock DockPanel.Dock="Top" Text="[[nav_options]]" FontSize="28" FontWeight="SemiBold" FontFamily="Segoe UI Variable Display, Segoe UI" Margin="0,0,0,20"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False"><StackPanel x:Name="ListaOpcoes"/></ScrollViewer>
+      </DockPanel>
+    </Grid>
+
+    <Border x:Name="Barra" Grid.Row="2" Grid.Column="1" Background="{DynamicResource Flutuante}" CornerRadius="8" BorderBrush="{DynamicResource BordaFlut}" BorderThickness="1" Margin="40,8,36,16" MaxWidth="1048" Padding="16,12" Visibility="Collapsed">
+      <StackPanel>
+        <DockPanel>
+          <Button x:Name="FecharBarra" DockPanel.Dock="Right" Content="[[btn_close]]" Padding="12,4" FontSize="12" Margin="8,0,0,0"/>
+          <Button x:Name="VerLog" DockPanel.Dock="Right" Content="[[btn_details]]" Padding="12,4" FontSize="12" Margin="8,0,0,0"/>
+          <Button x:Name="LimparFila" DockPanel.Dock="Right" Content="[[btn_queue]]" Padding="12,4" FontSize="12" Margin="8,0,0,0" Visibility="Collapsed"/>
+          <StackPanel><TextBlock x:Name="OpTitulo" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/><TextBlock x:Name="OpLinha" Foreground="{DynamicResource Tinta2}" FontSize="12" TextWrapping="Wrap" MaxHeight="54"/></StackPanel>
+        </DockPanel>
+        <Border x:Name="Trilho" Height="3" CornerRadius="1.5" Background="{DynamicResource AzulClaro}" Margin="0,8,0,0" ClipToBounds="True"/>
+        <TextBox x:Name="Log" Height="170" Margin="0,10,0,0" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" FontFamily="Cascadia Mono, Consolas" FontSize="12" Background="{DynamicResource FundoLog}" Foreground="{DynamicResource Tinta}" FlowDirection="LeftToRight" BorderThickness="0" Padding="8" Visibility="Collapsed"/>
+      </StackPanel>
+    </Border>
+
+    <Grid x:Name="Veu" Grid.ColumnSpan="2" Grid.RowSpan="3" Background="#73000000" Visibility="Collapsed" WindowChrome.IsHitTestVisibleInChrome="True">
+      <Border Background="{DynamicResource Dialogo}" CornerRadius="8" BorderBrush="{DynamicResource BordaFlut}" BorderThickness="1" Width="440" HorizontalAlignment="Center" VerticalAlignment="Center"><StackPanel>
+        <StackPanel Margin="24,22,24,24"><TextBlock x:Name="PgTitulo" FontSize="20" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock x:Name="PgTexto" TextWrapping="Wrap" Margin="0,12,0,0"/></StackPanel>
+        <Border Background="{DynamicResource Janela}" CornerRadius="0,0,8,8" Padding="24"><Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="8"/><ColumnDefinition/></Grid.ColumnDefinitions><Button x:Name="PgSim" Style="{StaticResource BotaoAzul}"/><Button x:Name="PgNao" Grid.Column="2" Content="[[btn_cancel]]"/></Grid></Border>
+      </StackPanel></Border>
+    </Grid>
+  </Grid>
+</Window>

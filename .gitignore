@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.exe
+*.pfx
+*.p12
+*.key
+assinatura/chave.pem

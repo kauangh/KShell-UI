@@ -1,0 +1,184 @@
+Beranda
+Cari
+Terpasang
+Pembaruan
+Penginstal
+Opsi
+Cari aplikasi di semua penginstal
+Nama atau ID aplikasi
+Saring menurut nama atau ID
+Muat ulang
+Periksa sekarang
+Perbarui semua
+Perbarui
+Pasang
+Copot
+Hapus paksa
+Batal
+Tutup
+Detail
+Batalkan antrean ({0})
+Situs web
+Pasang dari file
+Winget tidak ada di PC ini. Aplikasi di layar ini membutuhkannya.
+Penginstal yang sudah ada di PC otomatis masuk ke pencarian. Jika ada yang membutuhkan Winget, Winget dipasang lebih dulu.
+Terpasang
+Belum terpasang
+Dalam antrean
+Sedang berjalan
+Memeriksa…
+Toko Microsoft
+Peramban
+Terminal dan pengembangan
+Utilitas
+Media, game, dan obrolan
+Komponen yang dibutuhkan program
+Program umum, resmi dari Microsoft
+Aplikasi Microsoft Store, dipasang lewat Winget
+Program, driver, dan otomatisasi
+Alat portabel dan pengembangan
+Antarmuka grafis untuk berbagai penginstal
+Beberapa program umum sekaligus. Versi gratis hanya berfungsi di situs web dan untuk penggunaan rumahan
+Modul PowerShell
+Pengelolaan modern modul PowerShell
+Paket JavaScript (memasang Node.js LTS)
+Paket Python (memasang Python 3.13)
+Paket dan lingkungan Python, lebih cepat
+Pustaka .NET
+Alat baris perintah .NET (memasang SDK 10)
+Pilih tempat mencari lalu tekan Enter. Yang redup belum terpasang.
+Ketik minimal 2 huruf.
+Mencari…
+Tidak ada penginstal yang dipilih.
+Tidak ada hasil untuk "{0}".
+tidak ada respons
+Membaca program terpasang…
+Program: {0}
+Tidak ada program yang cocok dengan saringan ini.
+Semua
+Tidak dapat memeriksa: {0}
+Mencari pembaruan di semua penginstal…
+Semua sudah terbaru.
+Pembaruan tersedia: {0}
+Memasang {0}
+Memperbarui {0}
+Mencopot {0}
+{0} terpasang
+{0} diperbarui
+{0} dicopot
+Memulai…
+Menyegarkan daftar…
+Selesai.
+Tidak berhasil
+Selesai: {0}. Gagal: {1}.
+Kesalahan tak terduga: {0}
+Mulai ulang PC untuk menyelesaikan.
+Sudah terpasang sebelumnya.
+Sudah versi terbaru.
+Memeriksa daftar program Windows…
+Penginstal selesai tanpa kesalahan, tetapi aplikasi belum ada di daftar Windows.
+Pencopotan selesai, tetapi aplikasi masih ada di daftar. Beberapa baru hilang setelah PC dimulai ulang.
+Pustaka disimpan di {0}.
+Pembaruan besar Windows dapat mengembalikan Edge. Jika terjadi, hapus saja lagi.
+Gunakan "{0}" di samping aplikasi.
+Ikuti layar penginstal yang terbuka.
+{0} belum terpasang. Tambahkan di halaman Penginstal.
+{0} berakhir dengan kode {1}.
+Program pencopot menolak (kode {0}).
+Tidak ada penginstal aplikasi ini untuk Windows Anda.
+File yang diunduh tidak cocok dengan yang terdaftar. Pemasangan diblokir demi keamanan.
+Paket tidak ditemukan.
+Paket ini membutuhkan izin administrator.
+Penginstal ini tidak berjalan sebagai administrator. Buka Universal Store secara biasa.
+Program sedang terbuka. Tutup lalu coba lagi.
+Pemasangan lain sedang berjalan. Tunggu sampai selesai.
+Mulai ulang PC sebelum memasang.
+Pemasangan dibatalkan.
+Aplikasi ini tidak kompatibel dengan Windows Anda.
+Izin administrator ditolak.
+Terlalu lama.
+Nama paket tidak valid: {0}
+Winget memendekkan ID aplikasi ini. Cari dengan nama lengkapnya.
+Copot {0}?
+Program akan dihapus dari PC ini lewat {0}.
+Hapus paksa {0}?
+Program akan ditutup dan pencopotnya dijalankan langsung. Jika gagal, folder dan entri registri program dihapus. Ini tidak dapat dibatalkan: pengaturan dan data di folder itu akan hilang.
+Windows memblokir penghapusan Edge secara biasa, jadi Edge akan dihapus paksa. WebView2 tetap ada karena dipakai program lain. Favorit dan kata sandi Anda tidak dihapus.
+Perhatian: tidak ada peramban lain di PC ini. Pasang satu dulu di layar Beranda.
+Aplikasi dari toko tetap ada, tetapi tidak lagi diperbarui lewat toko. Anda dapat memasangnya lagi di sini.
+HATI-HATI: Windows atau program lain bergantung pada item ini. Menghapusnya dapat membuat menu Start, pencarian, atau aplikasi lain tidak bisa dibuka.
+Toko akan mencoba membuat titik pemulihan lebih dulu.
+Pasang {0}?
+File ini bukan dari salah satu katalog. Lanjutkan hanya jika Anda memercayai pembuatnya.
+Tutup sekarang?
+Masih ada tugas berjalan. Jika ditutup, tugas itu berlanjut tanpa diperiksa dan sisa antrean dibatalkan.
+Bahasa
+Tema
+Sama seperti Windows
+Terang
+Gelap
+Perilaku
+Penghapusan
+Tanya sebelum mencopot
+Tampilkan peringatan risiko
+Buat titik pemulihan sebelum menghapus paksa komponen Windows
+Hapus paksa otomatis jika pencopotan gagal (dapat menghapus folder program)
+Periksa pembaruan saat toko dibuka
+Selalu tampilkan detail tugas
+Minta pembaru Microsoft agar tidak memasang ulang Edge
+Buka log
+Kembalikan ke bawaan
+Tunggu tugas saat ini selesai sebelum mengganti bahasa.
+Pilih bahasa Anda
+Lanjutkan
+Siapkan Universal Store
+Pilih penginstal yang Anda inginkan di PC ini. Yang lain dapat ditambahkan nanti.
+Pilih semua
+Kosongkan
+Pintasan desktop
+Akan dipasang: {0}.
+{0} ditambahkan karena yang lain bergantung padanya.
+Windows akan meminta izin administrator.
+Ruang kosong
+terhubung
+tidak ada koneksi
+terlalu lama untuk Winget
+Sudah terpasang
+Butuh {0}
+Termasuk
+Semua terpasang
+Universal Store ada di menu Start.
+Universal Store tidak terpasang
+Toko terpasang. Item dengan kesalahan: {0}
+Anda dapat mencoba lagi di halaman Penginstal di dalam toko.
+Buka Universal Store
+Universal Store sedang terbuka. Tutup lalu coba lagi.
+Pemasangan belum selesai. Tetap tutup?
+Copot Universal Store?\n\nProgram dan penginstal yang ditambahkannya tetap ada di PC.
+Universal Store telah dicopot.
+Bergantung pada {0}, yang tidak terpasang.
+Mengunduh {0}…
+Memasang {0}…
+Menghapus {0}…
+Dependensi: {0}
+Diperiksa: {0}
+{0} tidak terpasang.
+Windows tidak mengizinkan {0} dihapus.
+Menutup {0}
+Metode {0}…
+Kode keluar: {0}
+Meminta Microsoft Store ke Windows. Bisa sampai 6 menit…
+Windows tidak memberikan Microsoft Store. Periksa internet dan apakah Windows Update dimatikan.
+Windows ini terlalu lama untuk {0}.
+{0} terpasang, tetapi perintahnya belum tersedia. Keluar dari akun Windows lalu coba lagi.
+Membuat titik pemulihan…
+Tidak dapat membuat titik pemulihan.
+Pencopot program akan terbuka. Ikuti layarnya.
+Program masih terdaftar di Windows. Menghapus paksa…
+Sebagian {0} sedang digunakan. Mulai ulang PC lalu hapus paksa lagi.
+{0} sudah hilang dari daftar, tetapi filenya mungkin masih ada di disk.
+Pencopot {0} tidak ditemukan.
+Ketiga metode gagal. Mulai ulang PC dan coba lagi sebelum membuka Edge.
+Meminta pembaru Microsoft agar tidak memasang ulang Edge…
+Dependensi paket ini tidak ada.
+Windows tidak memercayai tanda tangan paket ini.

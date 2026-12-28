@@ -1,0 +1,184 @@
+Accueil
+Rechercher
+Installés
+Mises à jour
+Installateurs
+Options
+Rechercher une application dans tous les installateurs
+Nom ou ID de l'application
+Filtrer par nom ou ID
+Recharger
+Vérifier maintenant
+Tout mettre à jour
+Mettre à jour
+Installer
+Désinstaller
+Forcer la suppression
+Annuler
+Fermer
+Détails
+Annuler la file ({0})
+Site web
+Installer depuis un fichier
+Winget n'est pas sur ce PC. Les applications de cet écran en ont besoin.
+Les installateurs déjà présents sur le PC rejoignent la recherche automatiquement. Si l'un d'eux a besoin de Winget, Winget est installé d'abord.
+Installé
+Non installé
+En attente
+En cours
+Vérification…
+Boutique de Microsoft
+Navigateurs
+Terminal et développement
+Utilitaires
+Multimédia, jeux et discussion
+Composants requis par les programmes
+Programmes en général, officiel de Microsoft
+Applications du Microsoft Store, installées par Winget
+Programmes, pilotes et automatisation
+Outils portables et de développement
+Interface graphique pour plusieurs installateurs
+Plusieurs programmes courants à la fois. La version gratuite ne fonctionne que sur le site et est réservée à l'usage domestique
+Modules PowerShell
+Gestion moderne des modules PowerShell
+Paquets JavaScript (installe Node.js LTS)
+Paquets Python (installe Python 3.13)
+Paquets et environnements Python, plus rapide
+Bibliothèques .NET
+Outils .NET en ligne de commande (installe le SDK 10)
+Choisissez où chercher et appuyez sur Entrée. Ceux qui sont estompés ne sont pas encore installés.
+Saisissez au moins 2 lettres.
+Recherche…
+Aucun installateur sélectionné.
+Aucun résultat pour "{0}".
+pas de réponse
+Lecture des programmes installés…
+Programmes : {0}
+Aucun programme ne correspond à ce filtre.
+Tous
+Vérification impossible : {0}
+Recherche de mises à jour dans tous les installateurs…
+Tout est à jour.
+Mises à jour disponibles : {0}
+Installation de {0}
+Mise à jour de {0}
+Désinstallation de {0}
+{0} installé
+{0} mis à jour
+{0} désinstallé
+Démarrage…
+Actualisation de la liste…
+Terminé.
+Échec
+Terminées : {0}. En erreur : {1}.
+Erreur inattendue : {0}
+Redémarrez le PC pour terminer.
+Déjà installé.
+C'est déjà la dernière version.
+Vérification dans la liste des programmes de Windows…
+L'installateur s'est terminé sans erreur, mais l'application n'est pas encore dans la liste de Windows.
+Le désinstalleur a terminé, mais l'application est toujours dans la liste. Certaines ne disparaissent qu'après un redémarrage.
+Bibliothèque enregistrée dans {0}.
+Une mise à jour majeure de Windows peut ramener Edge. Dans ce cas, supprimez-le de nouveau.
+Utilisez "{0}" à côté de l'application.
+Suivez les écrans de l'installateur qui s'est ouvert.
+{0} n'est pas installé. Ajoutez-le sur la page Installateurs.
+{0} s'est terminé avec le code {1}.
+Le désinstalleur du programme a refusé (code {0}).
+Il n'existe pas d'installateur de cette application pour votre Windows.
+Le fichier téléchargé ne correspond pas à celui enregistré. L'installation a été bloquée par sécurité.
+Le paquet est introuvable.
+Ce paquet nécessite une autorisation d'administrateur.
+Cet installateur ne fonctionne pas en tant qu'administrateur. Ouvrez Universal Store normalement.
+Le programme est ouvert. Fermez-le et réessayez.
+Une autre installation est en cours. Attendez qu'elle se termine.
+Redémarrez le PC avant d'installer.
+L'installation a été annulée.
+Cette application n'est pas compatible avec votre Windows.
+L'autorisation d'administrateur a été refusée.
+Délai dépassé.
+Nom de paquet non valide : {0}
+Winget a tronqué l'ID de cette application. Recherchez son nom complet.
+Désinstaller {0} ?
+Le programme sera supprimé de ce PC par {0}.
+Forcer la suppression de {0} ?
+Le programme sera fermé et son désinstalleur appelé directement. En cas d'échec, le dossier et l'entrée de registre du programme sont supprimés. C'est irréversible : les réglages et données de ce dossier sont perdus.
+Windows bloque la suppression normale d'Edge, il sera donc supprimé de force. WebView2 reste, car d'autres programmes l'utilisent. Vos favoris et mots de passe ne sont pas effacés.
+Attention : aucun autre navigateur trouvé sur ce PC. Installez-en un d'abord, sur l'écran Accueil.
+Les applications venues du Store restent, mais ne se mettent plus à jour par lui. Vous pouvez le réinstaller ici.
+ATTENTION : Windows ou d'autres programmes dépendent de cet élément. Sa suppression peut empêcher le menu Démarrer, la recherche ou d'autres applications de s'ouvrir.
+Un point de restauration sera d'abord créé, si possible.
+Installer {0} ?
+Ce fichier ne vient pas d'un des catalogues. Continuez seulement si vous faites confiance à son auteur.
+Fermer maintenant ?
+Une tâche est encore en cours. Si vous fermez, elle continue sans vérification et le reste de la file est annulé.
+Langue
+Thème
+Comme Windows
+Clair
+Sombre
+Comportement
+Suppression
+Demander avant de désinstaller
+Afficher les avertissements de risque
+Créer un point de restauration avant de forcer la suppression de composants de Windows
+Forcer la suppression automatiquement si un désinstalleur échoue (peut supprimer le dossier du programme)
+Rechercher les mises à jour à l'ouverture
+Toujours afficher les détails des tâches
+Demander au programme de mise à jour de Microsoft de ne pas réinstaller Edge
+Ouvrir le journal
+Rétablir les valeurs par défaut
+Attendez la fin de la tâche en cours avant de changer la langue.
+Choisissez votre langue
+Continuer
+Installer Universal Store
+Choisissez les installateurs voulus sur ce PC. Vous pourrez en ajouter d'autres plus tard.
+Tout cocher
+Effacer
+Raccourci sur le bureau
+Seront installés : {0}.
+{0} a été ajouté car d'autres en dépendent.
+Windows demandera une autorisation d'administrateur.
+Espace libre
+connecté
+pas de connexion
+trop ancien pour Winget
+Déjà installé
+Nécessite {0}
+Inclus
+Tout est installé
+Universal Store est dans le menu Démarrer.
+Universal Store n'a pas été installé
+Boutique installée. Éléments en erreur : {0}
+Vous pouvez réessayer sur la page Installateurs, dans la boutique.
+Ouvrir Universal Store
+Universal Store est ouvert. Fermez-le et réessayez.
+L'installation n'est pas terminée. Fermer quand même ?
+Désinstaller Universal Store ?\n\nLes programmes et installateurs ajoutés restent sur le PC.
+Universal Store a été désinstallé.
+Dépend de {0}, qui n'a pas été installé.
+Téléchargement de {0}…
+Installation de {0}…
+Suppression de {0}…
+Dépendance : {0}
+Vérifié : {0}
+{0} n'a pas été installé.
+Windows n'a pas permis de supprimer {0}.
+Fermeture de {0}
+Méthode {0}…
+Code de sortie : {0}
+Demande du Microsoft Store à Windows. Cela peut prendre jusqu'à 6 minutes…
+Windows n'a pas fourni le Microsoft Store. Vérifiez internet et si Windows Update est désactivé.
+Ce Windows est trop ancien pour {0}.
+{0} a été installé, mais la commande n'est pas encore disponible. Fermez la session Windows et réessayez.
+Création d'un point de restauration…
+Impossible de créer le point de restauration.
+Le désinstalleur du programme va s'ouvrir. Suivez ses écrans.
+Le programme figure toujours dans Windows. Suppression forcée…
+Une partie de {0} est utilisée. Redémarrez le PC et forcez de nouveau.
+{0} a quitté la liste, mais ses fichiers peuvent rester sur le disque.
+Désinstalleur de {0} introuvable.
+Les trois méthodes ont échoué. Redémarrez le PC et réessayez avant d'ouvrir Edge.
+Demande au programme de mise à jour de Microsoft de ne pas réinstaller Edge…
+Une dépendance de ce paquet est manquante.
+Windows ne fait pas confiance à la signature de ce paquet.

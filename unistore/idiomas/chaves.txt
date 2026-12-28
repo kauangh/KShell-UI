@@ -1,0 +1,13 @@
+nav_home nav_search nav_installed nav_updates nav_managers nav_options
+search_all search_hint filter_hint btn_reload btn_check btn_update_all btn_update btn_install btn_uninstall btn_force btn_cancel btn_close btn_details btn_queue btn_site btn_file
+no_winget managers_info st_installed st_missing st_queue st_running st_checking
+g_store g_browsers g_dev g_tools g_media g_runtime
+m_winget m_msstore m_choco m_scoop m_unigetui m_ninite m_psget m_psresource m_npm m_pip m_uv m_nuget m_dotnet
+s_intro s_min s_searching s_nosel s_nothing s_noresp i_reading i_count i_nofilter all couldnt u_looking u_none u_count
+op_install op_update op_remove ok_install ok_update ok_remove starting refreshing done failed tasks unexpected
+a_restart a_already a_latest a_verify a_notlisted a_stilllisted a_nuget a_edgeback a_tryforce a_follow
+e_needmgr e_code e_refused e_noinst e_hash e_notfound e_admin e_noelev e_open e_busy e_restartfirst e_cancelled e_incompat e_uac e_timeout e_badname e_truncated
+q_remove q_remove_t q_force q_force_t q_edge_t q_edge_only q_store_t q_risk q_restorept q_file q_file_t q_exit q_exit_t
+o_language o_theme o_system o_light o_dark o_behavior o_removal o_confirm o_risk o_restore o_autoforce o_updates o_details o_edge o_log o_reset o_wait
+su_lang su_next su_title su_sub su_mark su_clear su_shortcut su_will su_dep su_uac su_free su_on su_off su_old su_has su_needs su_included su_finished su_start su_fail su_partial su_retry su_open su_running su_quit su_un_q su_un_ok su_depfail
+p_download p_install p_remove p_dep p_ok p_fail p_failrem p_closing p_method p_code p_storewait p_storefail p_oldwin p_relogin p_restore p_norestore p_uninst p_force p_inuse p_files p_nounins p_edgefail p_noblock p_msixdep p_msixsig

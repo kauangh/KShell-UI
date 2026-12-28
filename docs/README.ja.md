@@ -1,0 +1,32 @@
+# KShell UI
+
+[English](../README.md) · [Português](README.pt.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · **日本語** · [한국어](README.ko.md)
+
+KShell UI は、Windows の画面を Windows 11 風の独自のタスク バー、スタート メニュー、デスクトップ、ファイル エクスプローラー、設定に置き換えます。Winget、Chocolatey、Scoop などのアプリを検索、インストール、更新、削除できる Universal Store も含まれます。
+
+**Explorer の代わりに動作します。** 完全モードでは元のタスク バー、スタート、検索が動き続けないため、パソコンを速くし、メモリの使用量を減らすことを目指しています。効果は PC によって異なり、公開された測定値はまだありません。
+
+**動作確認:**
+- KShell UI: Windows 11 IoT Enterprise LTSC (24H2, build 26100) のみ
+- Universal Store: Windows 10 と上記の Windows 11
+
+## ダウンロード
+
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): すべて
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): ストアのみ
+
+## 重要
+
+完全モードでは、Microsoft Store アプリ、元の設定、画面上の通知、Windows + V が使えなくなります。
+
+## 元に戻す
+
+元に戻すには、タスク バーの空いている場所を右クリックするか、元の Windows に戻すショートカットを使います。Windows のものは何も削除されません。画面に何も出ない場合は Ctrl+Shift+Esc を押して `explorer.exe` を実行してください。
+
+## 署名と管理者
+
+プログラムの署名は作者自身が作成したものなので、SmartScreen の警告が出ることがあります。インストーラーはこの証明書（コード署名専用）をコンピューターの信頼された機関に追加し、アンインストール時に削除します。プログラムは管理者として動作します。
+
+## ライセンス
+
+MIT。自由に使用、変更、販売、共有できます。@kauan_prog のクレジットとライセンス文だけ残してください。

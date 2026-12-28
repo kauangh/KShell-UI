@@ -1,0 +1,1330 @@
+El archivo
+está en uso. Cierra el programa e inténtalo de nuevo.
+Elige el idioma
+Siguiente
+Cancelar
+Actualizar la Interfaz
+Instalar la Interfaz
+Barra de tareas, menú Inicio, explorador de archivos, Configuración y Universal Store. No se borra nada de Windows.
+Qué instalar
+Barra de tareas, Inicio y Archivos
+Ocupan el lugar de los originales
+Nuevo aspecto, se abre como administrador
+Configuración
+Siempre se incluye, con las opciones de la interfaz
+Al iniciar sesión en Windows
+Abrir en lugar de la barra y el Inicio de Windows
+Se inicia sola en cada inicio de sesión
+Usar en lugar de todo el Explorador
+Dejan de funcionar: aplicaciones de Microsoft Store, la Configuración original, avisos en pantalla y Windows + V
+Impedir que se abran el Inicio y la Búsqueda originales
+Vuelven si regresas al original o desinstalas
+Abrir carpetas en el nuevo explorador
+Cuando otros programas abren una carpeta o unidad
+Accesos directos
+Accesos directos en el escritorio
+Configuración, Universal Store y Volver al Windows original
+Actualizar
+Instalar
+Cierra Configuración y Universal Store si están abiertas.
+En espera
+En curso
+No funcionó
+Reintentar
+Cerrar
+Cerrar las versiones abiertas
+Copiar los programas
+Crear los accesos directos
+Ajustar el inicio de sesión
+Abrir la interfaz
+Instalando
+Todo listo
+Cierra sesión y vuelve a entrar para que sustituya a todo el Explorador.
+La interfaz ya está abierta. Para volver al original, haz clic derecho en un espacio vacío de la barra o usa el acceso directo Volver al Windows original.
+Los programas están en el menú Inicio.
+Abrir Configuración
+Quita la interfaz, Configuración y Universal Store de este equipo y devuelve la barra, el Inicio y la Búsqueda de Windows. Los programas que instalaste desde la tienda se conservan.
+Desinstalar
+Desinstalando
+Devolver el Windows original y quitar los programas
+Eliminado
+Si el Inicio original no se abre de inmediato, cierra sesión y vuelve a entrar.
+Archivos
+Configuración de la Interfaz
+Volver al Windows original
+Accesibilidad
+Automoción
+Juegos
+Creatividad y multimedia
+Desarrollo
+Productividad
+Utilidades y herramientas
+Otros
+Cerrar pestaña
+Nueva pestaña
+Inicio
+Este equipo
+Papelera de reciclaje
+Red
+Unidad USB
+Unidad de DVD
+Disco local
+Windows no encontró "
+Buscar en
+Cargando...
+La papelera está vacía.
+Esta carpeta está vacía.
+No tienes permiso para abrir esta carpeta.
+Buscando...
+La búsqueda no funciona en esta ubicación.
+Ningún elemento coincide con la búsqueda.
+elementos, buscando...
+Atrás
+Subir
+Carpetas anteriores
+Subcarpetas de
+No hay subcarpetas
+Escritorio
+Documentos
+Imágenes
+Música
+Vídeos
+Abrir en una pestaña nueva
+Desanclar de Acceso rápido
+Vaciar papelera
+Propiedades
+Acceso rápido
+Recientes
+Abrir
+Abrir ubicación del archivo
+Los archivos que abras aparecen aquí.
+Dispositivos y unidades
+libres de
+Expulsar
+Nombre
+Carpeta
+Fecha de modificación
+Tipo
+Tamaño
+Iconos grandes
+Detalles
+Nuevo
+Cortar
+Copiar
+Pegar
+Cambiar nombre
+Eliminar
+Ordenar
+Ver
+Extraer todo
+Restaurar
+elemento
+elementos
+seleccionado
+seleccionados
+Selecciona un elemento para ver los detalles.
+elementos seleccionados
+Modificado el
+Ubicación
+Abre una carpeta del equipo para hacer esto.
+¿Vaciar la papelera?
+Todos los elementos de la papelera se eliminarán para siempre.
+Vaciar
+Papelera vaciada.
+La papelera ya estaba vacía.
+Nueva carpeta
+No tienes permiso para crear elementos en esta carpeta.
+elementos?
+Todos los elementos seleccionados se abrirán a la vez.
+Documento de texto
+Carpeta comprimida (ZIP)
+Ascendente
+Descendente
+Extensiones de nombre de archivo
+Elementos ocultos
+Ordenar por
+Abrir en Terminal
+Copiar ruta de la carpeta
+Abrir en una ventana nueva
+Eliminar para siempre
+Abrir con...
+Ejecutar como administrador
+Anclar a Acceso rápido
+Comprimir en archivo ZIP
+Copiar como ruta
+Mostrar más opciones
+Mosaicos
+Iconos muy grandes
+Notificaciones
+Borrar todo
+No hay notificaciones nuevas
+notificación
+notificaciones
+No se pudieron leer las notificaciones.
+Mostrar u ocultar el calendario
+Mes siguiente
+Mes anterior
+Barra de tareas
+Inicio
+Buscar
+Vista de tareas
+Mostrar iconos ocultos
+Red, volumen y batería
+Reloj y notificaciones
+Mostrar escritorio
+Ocultar de la barra
+Mostrar siempre en la barra
+No hay iconos ocultos
+Aplicación
+Desanclar de la barra de tareas
+Anclar a la barra de tareas
+Finalizar tarea
+Windows no permitió finalizar este programa.
+Cerrar ventana
+Cerrar todas las ventanas
+Aplicaciones instaladas
+Opciones de energía
+Sistema
+Administrador de dispositivos
+Conexiones de red
+Administración de discos
+Terminal (Admin)
+Administrador de tareas
+Explorador de archivos
+Ejecutar
+Apagar o cerrar sesión
+Configuración de la barra de tareas
+Apariencia
+Iconos en el centro
+Iconos a la izquierda
+Cuadro de búsqueda
+Volver a la barra de Windows
+El programa tardó demasiado en responder.
+Buscar aplicaciones, configuración y documentos
+Cambiar configuración de la cuenta
+Bloquear
+Cerrar sesión
+Cuenta de
+Inicio/Apagado
+Desanclar de Inicio
+Anclar a Inicio
+Anclado
+Recomendaciones
+Mostrar todo
+Vista:
+Todas
+Cargando aplicaciones...
+Ver todo en
+Agregada recientemente
+Ahora
+min atrás
+h atrás
+d atrás
+Aplicaciones
+Más
+Ejecutar comando
+Buscar en la Web
+Archivos y carpetas
+Categoría
+Cuadrícula
+Lista
+Estos elementos no se pueden copiar desde aquí.
+Débil
+La carpeta de destino está dentro de la carpeta de origen.
+Estos elementos no se pueden eliminar desde aquí.
+Comprimiendo...
+Carpeta comprimida creada.
+Extrayendo...
+Este archivo comprimido tiene rutas no seguras y no se extrajo por completo.
+Archivos extraídos.
+Configuración de pantalla
+Personalizar
+No se pudo abrir esta ubicación.
+Windows no abrió esta ubicación.
+Carpeta de archivos
+Archivo
+Acceso denegado.
+No se encontró el archivo o el acceso directo.
+Windows no abrió este elemento.
+Windows no permitió esta acción.
+Windows no completó esta acción.
+Tu interfaz está activa
+Haz clic derecho en un espacio vacío de la barra para cambiar su aspecto o volver a la barra de Windows.
+Algo salió mal:
+¿Volver a la interfaz de Windows?
+El Explorador original vuelve ahora y también las próximas veces que inicies sesión.
+Suspender
+Apagar
+Reiniciar
+Configuración rápida
+Ver
+No se encontró ningún adaptador Wi-Fi.
+Modo avión
+Ahorro de energía
+Ahorra energía siempre que el equipo use la batería
+Subtítulos en vivo
+Toda la configuración
+Batería
+Sin Wi-Fi
+Disponible
+Sin Bluetooth
+No conectado
+Brillo
+Silenciar
+Salida de sonido
+Más opciones de Wi-Fi
+Buscando redes...
+El Wi-Fi está desactivado.
+No hay redes cercanas.
+Abrir Ubicación
+Conectada
+Segura
+Abierta
+Desconectar
+Abrir en Configuración
+Escribe la clave de seguridad de la red
+Conectar automáticamente
+Conectar
+La contraseña debe tener al menos 8 caracteres.
+Más opciones de Bluetooth
+Cargando dispositivos...
+Conectado
+Emparejado
+No hay dispositivos emparejados.
+Más opciones de volumen
+Mezclador de volumen
+Error desconocido.
+Activado
+Desactivado
+La interfaz aún no está instalada. Usa el instalador para añadir la barra, el Inicio y el explorador a este equipo.
+La interfaz está activa
+La interfaz está cerrada
+Barra, Inicio y paneles propios en lugar de los originales
+Windows está usando la barra y el Inicio originales
+Reabrir
+Abrir ahora
+Idioma
+Idioma de la interfaz
+Se aplica a la barra, Inicio, Archivos, Configuración y Universal Store
+Alineación
+Centro
+Izquierda
+Efecto de translucidez
+En la barra, el Inicio y los paneles. También depende de los efectos de transparencia en Colores
+Botón Vista de tareas
+Segundos en el reloj
+Finalizar tarea con el botón derecho
+Cierra a la fuerza un programa bloqueado
+Menú Inicio
+Vista de Todas
+Aplicaciones nuevas y archivos abiertos hace poco
+Abrir carpetas en el explorador de la interfaz
+Al abrir una carpeta o unidad desde el escritorio u otros programas
+Vista de las carpetas
+Comprobando
+Abrir la interfaz junto con Windows
+Como administrador, sin preguntar. La barra original queda oculta desde el inicio de sesión
+Los dos siguen cargados en segundo plano, sin uso
+Vuelve a aplicarse cuando se abra la interfaz
+El bloqueo está activado, pero Windows aún mantiene alguno abierto
+Bloqueados: ninguno de los dos está en ejecución
+Windows no permitió cambiar el bloqueo.
+También cambia el escritorio. Algunas funciones de Windows dejan de funcionar
+Cierra la interfaz y libera el Inicio y la Búsqueda originales
+Volver al Explorador
+Listo. El Explorador vuelve en el próximo inicio de sesión.
+Usar al iniciar sesión
+¿Usar en lugar del Explorador?
+Listo. Cierra sesión y vuelve a entrar para usarla.
+Windows no permitió guardar esta opción.
+Windows protege esta opción contra cambios de otros programas.
+El comando tardó demasiado.
+El comando terminó con el código
+No se pudo abrir:
+Windows rechazó el cambio.
+Este Windows no ofrece esta función.
+Windows tardó demasiado en responder.
+No se encontró ningún adaptador.
+Conecta el equipo a Internet antes de usar la zona con cobertura.
+No se pudo cambiar la zona con cobertura a
+activada
+desactivada
+(código
+Windows no pudo quitar el dispositivo.
+Cuenta local
+Abrir esta página en Windows
+No se pudo cargar esta página:
+Abrir en Windows
+Sin resultados
+Seguridad de Windows
+Panel de control
+Abrir en Archivos
+Windows solo muestra las redes Wi-Fi cuando la Ubicación está activada.
+El servicio Wi-Fi de Windows (WlanSvc) está detenido.
+No se pudo conectar. Revisa la contraseña.
+Windows no aceptó los datos de esta red. Revisa la contraseña.
+No se pudo conectar a "
+Revisa la contraseña.
+Dispositivo sin nombre
+Activa primero el Bluetooth.
+No se pudo quitar (código
+Emparejamiento cancelado.
+No se pudo iniciar el emparejamiento (código
+No se completó el emparejamiento. Pon el aparato en modo de emparejamiento e inténtalo de nuevo (código
+Equipo
+Teléfono
+Audio
+Teclado o ratón
+Imagen
+Otro dispositivo
+Dispositivo de audio
+Windows rechazó el cambio de dispositivo.
+Sonidos del sistema
+El monitor no acepta este modo de vídeo.
+Windows no aplicó el cambio (código
+Monitor no encontrado.
+Windows no aplicó la escala.
+Windows no cambió el plan.
+Windows rechazó el cambio (código
+El modo de energía solo se puede cambiar con el plan Equilibrado.
+Pantalla
+Monitores, brillo, resolución, escala
+Sonido
+Niveles de volumen, salida, entrada, dispositivos de sonido
+Alertas de aplicaciones y del sistema
+Concentración
+Reduce las distracciones
+Energía y batería
+Pantalla y suspensión, modo de energía, ahorro de energía
+Almacenamiento
+Espacio de almacenamiento, unidades, limpieza
+Uso compartido en proximidad
+Quién puede enviar contenido a este equipo
+Multitarea
+Acoplar ventanas, escritorios, cambio de tareas
+Avanzado
+Explorador de archivos, funciones de desarrollador
+Activación
+Estado de activación, clave de producto
+Solucionar problemas
+Solucionadores recomendados, historial
+Recuperación
+Restablecer, inicio avanzado, restauración
+Proyectar en este equipo
+Permisos, PIN de emparejamiento, detectabilidad
+Escritorio remoto
+Permisos de conexión
+Portapapeles
+Historial de cortar y copiar, borrar
+Componentes del sistema
+Componentes preinstalados en Windows
+Componentes de IA
+Componentes de IA instalados en el equipo
+Características opcionales
+Funcionalidad adicional para tu dispositivo
+Acerca de
+Especificaciones del dispositivo, cambiar nombre del equipo
+Bluetooth y dispositivos
+Dispositivos
+Dispositivos Bluetooth, agregar y quitar
+Impresoras y escáneres
+Impresora predeterminada, cola, quitar
+Dispositivos móviles
+Accede a tus dispositivos móviles desde el equipo
+Cámaras
+Cámaras conectadas
+Botones, velocidad del puntero, desplazamiento
+Teclado
+Repetición de caracteres
+Toques, gestos, desplazamiento, zoom
+Reproducción automática
+Valores predeterminados para unidades extraíbles y tarjetas de memoria
+Usar Reproducción automática para todos los medios y dispositivos
+Notificaciones de conexión y cargador
+Notificaciones de conexión
+Avisar si hay problemas al conectar dispositivos USB
+Mostrar una notificación si el equipo se carga lentamente por USB
+Red e Internet
+Conectar, administrar redes conocidas
+Dirección IP, DNS, propiedades
+Agregar, conectar, administrar
+Zona con cobertura inalámbrica móvil
+Comparte tu conexión a Internet
+Detener la comunicación inalámbrica
+Servidor proxy para conexiones Wi-Fi y Ethernet
+Acceso telefónico
+Configurar una conexión de acceso telefónico
+Configuración de red avanzada
+Adaptadores de red, DNS, restablecer la red
+Personalización
+Barra de tareas, Inicio, archivos e inicio con Windows
+Fondo
+Imagen de fondo, color, ajuste
+Colores
+Color de énfasis, efectos de transparencia, tema de color
+Temas
+Aplicar temas instalados
+Iluminación dinámica
+Dispositivos conectados, efectos
+Pantalla de bloqueo
+Imágenes de la pantalla de bloqueo, aplicaciones
+Entrada de texto
+Teclado táctil, dictado por voz, emojis
+Elementos y aplicaciones recientes, diseño
+Barra de tareas
+Comportamientos de la barra, anclajes del sistema
+Fuentes
+Instalar, ver
+Desinstalar y administrar aplicaciones del equipo
+Configuración avanzada de aplicaciones
+Dónde obtener aplicaciones, archivar aplicaciones
+Aplicaciones predeterminadas
+Valores predeterminados de tipos de archivo y vínculo
+Acciones
+Windows puede recomendar acciones de estas aplicaciones
+Mapas sin conexión
+Descargas, ubicación de almacenamiento
+Aplicaciones para sitios web
+Sitios que se pueden abrir en una aplicación
+Reproducción de vídeo
+Ajustes de vídeo, streaming HDR
+Inicio
+Aplicaciones que se inician al iniciar sesión
+Cuentas
+Tu información
+Foto de perfil
+Tus cuentas
+Agregar o administrar cuentas usadas en Windows
+Opciones de inicio de sesión
+Windows Hello, clave de seguridad, contraseña
+Familia
+Administra tu grupo familiar
+Otros usuarios
+Cuentas con acceso a este dispositivo
+Copia de seguridad de Windows
+Haz copia de archivos, aplicaciones y preferencias
+Obtener acceso a trabajo o escuela
+Recursos de la organización
+Claves de acceso
+Inicia sesión en aplicaciones y sitios con rostro, huella o PIN
+hora
+Hora e idioma
+Fecha y hora
+Zona horaria, reloj automático
+Idioma y región
+Idioma para mostrar, idiomas preferidos, formatos regionales
+Escritura
+Teclado táctil, sugerencias de texto
+Mostrar sugerencias de texto al escribir en el teclado físico
+Sugerencias de texto multilingües
+Corregir automáticamente las palabras mal escritas
+Resaltar las palabras mal escritas
+Más opciones de escritura
+Voz
+Idioma de voz, micrófono, voces
+Modo Xbox
+Experiencia a pantalla completa para jugar con mando
+Atajos de teclado y mando
+Permitir que el mando abra la Game Bar
+El botón Xbox del mando abre la Game Bar
+Capturas
+Grabación de juegos en segundo plano
+Grabación de juegos
+Permitir capturas con la Game Bar
+Grabar lo que ocurrió
+Mantiene los últimos momentos del juego en segundo plano. Usa más el procesador.
+Capturar audio al grabar un juego
+Capturar el cursor del ratón
+Modo de juego
+Optimiza tu equipo para jugar
+Desactiva tareas en segundo plano mientras juegas
+Programación de GPU acelerada por hardware
+Reinicia el equipo para aplicar. Solo funciona si la tarjeta gráfica lo admite.
+Configuración de gráficos
+Elegir la tarjeta gráfica de cada aplicación
+Tamaño del texto
+Tamaño del texto en Windows y las aplicaciones
+Efectos visuales
+Barras de desplazamiento, transparencia, animaciones, tiempo de notificaciones
+Puntero del ratón y entrada táctil
+Color y tamaño del puntero
+Cursor de texto
+Grosor del cursor
+Lupa
+Lectura de la lupa, incremento de zoom
+Filtros de color
+Filtros para daltonismo, escala de grises, invertido
+Tinte de pantalla
+Capa de color sutil para la pantalla
+Temas de contraste
+Temas de color para baja visión
+Narrador
+Voz, nivel de detalle, teclado, braille
+Audio mono, avisos visuales
+Dispositivos auditivos
+Preajustes, control del sonido ambiental
+Subtítulos
+Estilos, subtítulos en vivo
+Acceso por voz, dictado por voz
+Teclas especiales, de alternancia y de filtro
+Teclas de ratón
+Control ocular
+Seguidor ocular, texto a voz
+Privacidad y seguridad
+Antivirus, navegador, firewall y protección de red
+Encontrar mi dispositivo
+Localiza tu dispositivo si crees que lo perdiste
+Cifrado de dispositivo
+Recomendaciones y ofertas
+Id. de publicidad, inicios de aplicaciones, sugerencias
+Voz
+Reconocimiento de voz en línea
+Usar la tecnología de reconocimiento de voz en línea de Microsoft
+Personalización de entrada manuscrita y escritura
+Diccionario personalizado
+Diccionario personalizado de entrada manuscrita y escritura
+Usa tu historial de escritura para crear un diccionario
+Diagnóstico y comentarios
+Datos de diagnóstico, frecuencia de comentarios
+Historial de búsqueda, contenido en la nube
+Filtrar contenido para adultos en las vistas previas web
+Moderado
+Estricto
+Buscar contenido en la nube: cuenta Microsoft
+Buscar contenido en la nube: cuenta de trabajo
+Historial de búsqueda en este dispositivo
+Mostrar lo más destacado de la búsqueda
+Historial de actualizaciones
+Actualizaciones instaladas en este equipo
+Opciones avanzadas
+Horas activas, notificaciones, otros productos
+Sin conexión
+Desconectado
+Configuración recomendada
+Configuración reciente y de uso habitual
+Preferencias de accesibilidad
+Ajusta la configuración para una mejor experiencia
+Teclado táctil
+Dispositivos Bluetooth
+Administrar, agregar y quitar dispositivos
+No se encontró ningún adaptador
+Personaliza tu dispositivo
+Modo de color
+Ver más fondos, colores y temas
+Información de tu dispositivo
+Procesador
+RAM instalada
+Edición
+Compilación del SO
+Más información sobre el dispositivo
+Usa hasta 15 letras, números y guiones. El nuevo nombre se aplica tras reiniciar.
+Cambiar el nombre del equipo
+Nombre no válido. Usa letras sin acentos, números y guiones.
+Windows no aceptó este nombre.
+Listo. El equipo pasará a llamarse
+después de reiniciar.
+Brillo y color
+Leyendo el brillo...
+Este monitor no permite ajustar el brillo desde Windows
+Ajustar el brillo de la pantalla integrada
+Luz nocturna
+Usa colores más cálidos para bloquear la luz azul
+Vídeo, juegos y aplicaciones con más color
+Escala y diseño
+(recomendado)
+Escala
+Cambiar el tamaño del texto, las aplicaciones y otros elementos
+Resolución de pantalla
+Ajusta la resolución al monitor conectado
+Orientación de la pantalla
+Horizontal
+Vertical
+Horizontal (volteado)
+Vertical (volteado)
+Frecuencia de actualización
+Cuanto mayor, más fluido es el movimiento
+Configuración relacionada
+Varias pantallas
+Elige el modo de presentación de tus pantallas
+Gráficos
+Tarjeta gráfica por aplicación
+Volviendo a la configuración anterior en 15 segundos.
+Volviendo a la configuración anterior en
+segundos.
+¿Conservar esta configuración de pantalla?
+Conservar cambios
+Revertir
+Volumen de cada aplicación abierta
+Ninguna aplicación está usando el sonido ahora
+Más opciones de sonido
+Panel clásico de sonido
+Salida
+Entrada
+No se pudo acceder al audio:
+No se encontró ningún dispositivo de salida.
+No se encontró ningún micrófono.
+Elige dónde reproducir el sonido
+Elige un dispositivo para hablar o grabar
+Volumen
+Sin audio
+Silenciar la salida de sonido
+Silenciar el micrófono
+Recibir notificaciones de aplicaciones y otros remitentes
+Permitir que las notificaciones reproduzcan sonidos
+Mostrar notificaciones en la pantalla de bloqueo
+No molestar
+Horarios y prioridades
+Notificaciones de aplicaciones y otros remitentes
+Listando aplicaciones...
+Ninguna aplicación ha enviado notificaciones todavía.
+Configuración adicional
+Mostrar la experiencia de bienvenida después de las actualizaciones
+Obtener consejos y sugerencias al usar Windows
+Sugerir formas de aprovechar al máximo Windows
+Nunca
+minuto
+minutos
+horas
+Conectado a la corriente
+Quedan unas
+Usando la batería
+Energía
+Modo de energía
+Optimiza tu dispositivo según el consumo y el rendimiento
+Mejor eficiencia energética
+Equilibrado
+Mejor rendimiento
+Tiempos de espera de pantalla, suspensión e hibernación
+Conectado
+Con batería
+Apagar la pantalla después de
+Suspender el dispositivo después de
+Hibernar después de
+Botones y tapa
+Qué ocurre al pulsar el botón o cerrar la tapa
+No hacer nada
+Hibernar
+Al pulsar el botón de encendido
+Al cerrar la tapa
+Plan de energía
+Planes clásicos de Windows
+Activar automáticamente cuando la batería esté al
+Siempre
+Uso de la batería
+Consumo por aplicación
+Disco local
+libres
+usados
+Administración de almacenamiento
+Sensor de almacenamiento
+Libera espacio y elimina archivos temporales automáticamente
+Calculando archivos temporales...
+Limpiar
+¿Quitar los archivos temporales?
+Los archivos de las carpetas temporales se eliminarán para siempre. Los que estén en uso se conservan.
+Quitar
+liberados.
+Archivos temporales
+Eliminar para siempre todo lo que hay en la papelera
+Configuración avanzada
+Uso por categoría
+Aplicaciones, documentos, sistema
+Discos y volúmenes
+Optimización de unidades
+Desfragmentar y optimizar
+Liberador de espacio en disco
+Compartir con dispositivos cercanos por Bluetooth y Wi-Fi
+Solo mis dispositivos
+Todas las personas cercanas
+Ubicación de los archivos recibidos
+Acoplar ventanas
+Acopla ventanas para redimensionarlas y organizarlas automáticamente
+Al acoplar una ventana, sugerir qué acoplar a su lado
+Mostrar diseños al pasar el ratón sobre el botón maximizar
+Mostrar diseños al arrastrar una ventana a la parte superior
+Mostrar mis ventanas acopladas en la barra de tareas y Alt+Tab
+Mostrar pestañas de aplicaciones al acoplar o pulsar Alt+Tab
+20 pestañas más recientes
+5 pestañas más recientes
+3 pestañas más recientes
+No mostrar pestañas
+Escritorios
+En la barra de tareas, mostrar ventanas abiertas
+Mostrar ventanas al pulsar Alt+Tab
+En todos los escritorios
+Solo en el escritorio que uso
+Sacudir la barra de título
+Al sacudir una ventana, minimizar todas las demás
+Mostrar extensiones de archivo
+Mostrar archivos ocultos
+Mostrar archivos protegidos del sistema
+Mostrar la ruta completa en la barra de título
+Para desarrolladores
+Modo de desarrollador
+Instalar aplicaciones de cualquier origen, incluidos archivos sueltos
+Mostrar "Finalizar tarea" al hacer clic derecho en la barra
+Habilitar rutas largas
+Quita el límite de 260 caracteres en las rutas
+Habilitar sudo
+Ejecutar comandos elevados desde una consola sin privilegios
+En una ventana nueva
+Con entrada deshabilitada
+En línea
+Más opciones avanzadas
+Herramientas del sistema
+Variables de entorno
+Opciones de rendimiento
+Servicios
+Consultando la activación...
+Estado de activación
+No hay clave de producto instalada
+Windows está activado
+Windows no está activado
+Es necesario activar Windows
+Activo
+Inactivo
+Clave de producto
+Termina en
+Período de evaluación
+Período restante
+Quedan
+días
+Esta es una edición de evaluación. Cuando venza el plazo, Windows empezará a apagarse solo de vez en cuando.
+Cambiar la clave de producto
+Si tienes problemas con el equipo, estas opciones pueden ayudarte.
+Restablecer este PC
+Elige conservar o quitar tus archivos y reinstala Windows
+Corregir problemas con Windows Update
+Reinstalar la versión actual y conservar archivos y aplicaciones
+Inicio avanzado
+Reiniciar para cambiar la configuración de inicio o arrancar desde USB
+Reiniciar ahora
+¿Reiniciar ahora?
+Guarda tu trabajo antes. El equipo se reiniciará en el menú de opciones avanzadas.
+Puntos de restauración
+Restaurar sistema
+Devolver Windows a un punto anterior
+Protección del sistema
+Crear o configurar puntos de restauración
+Unidad de recuperación
+Crear una memoria USB de recuperación
+Conectarse a este equipo desde otro dispositivo
+Requerir autenticación a nivel de red
+Recomendado: pide la contraseña antes de abrir la sesión
+Nombre del equipo
+Usa este nombre para conectarte
+Usuarios de Escritorio remoto
+Elegir quién puede acceder
+Historial del portapapeles
+Guarda varios elementos para pegarlos después. Pulsa Windows + V para verlos.
+Borrar datos del portapapeles
+Quita todo excepto los elementos anclados
+Portapapeles borrado.
+Elemento actual borrado. El historial no se pudo borrar desde aquí.
+Sincronizar entre dispositivos
+Agregar una característica opcional
+Fuentes, herramientas e idiomas
+Características de Windows
+Activar o desactivar puede tardar unos minutos y pedir reiniciar.
+Listando características...
+Reinicia el equipo para terminar.
+Windows no pudo cambiar esta característica (código
+Nombre del dispositivo
+Id. del dispositivo
+Id. del producto
+Tipo de sistema
+Sistema operativo de 64 bits, procesador x64
+Sistema operativo de 32 bits
+Versión
+Instalado el
+Especificaciones del dispositivo
+Especificaciones de Windows
+Relacionado
+Impresoras y otros controladores, propiedades de hardware
+Copiado.
+No se encontró ningún adaptador Bluetooth en este equipo
+Visible como "
+Agregar dispositivo
+Pon el aparato en modo de emparejamiento
+Buscar
+Tus dispositivos
+Para volver a usar este dispositivo, tendrás que emparejarlo de nuevo.
+Configuración del dispositivo
+Permitir que otros dispositivos encuentren este equipo
+Enviar o recibir archivos por Bluetooth
+Panel clásico
+Buscando dispositivos cercanos, unos 10 segundos...
+Encontrados cerca
+Emparejar
+se emparejó.
+No se encontró nada nuevo. Los ratones y teclados Bluetooth LE solo aparecen en el asistente de Windows.
+Asistente de Windows
+Para aparatos Bluetooth LE, televisores y adaptadores inalámbricos
+Emparejar dispositivo
+¿Aparece este mismo código en el aparato?
+Escribe este código en el aparato:
+Sí, conectar
+Agregar una impresora o escáner
+Listando impresoras...
+Predeterminada
+Establecer como predeterminada
+Establecer
+Windows no cambió la impresora predeterminada.
+Cola de impresión
+Página de prueba
+Imprimir
+Página de prueba enviada.
+La impresora se quitará de este equipo. Puedes volver a agregarla después.
+No hay impresoras instaladas.
+Preferencias
+Permitir que Windows administre mi impresora predeterminada
+La predeterminada pasa a ser la última que usaste
+Buscando cámaras...
+Con problemas
+No hay cámaras conectadas.
+Botón principal del ratón
+Izquierdo
+Derecho
+Velocidad del puntero del ratón
+Mejorar la precisión del puntero
+Cambia la velocidad según mueves el ratón
+Desplazarse con la rueda del ratón
+Varias líneas a la vez
+Una pantalla a la vez
+Líneas para desplazar a la vez
+Desplazar ventanas inactivas al pasar el ratón sobre ellas
+Configuración adicional del ratón
+Iconos del puntero, doble clic
+Retraso de repetición de caracteres
+Mayor: tarda más en repetir
+Velocidad de repetición de caracteres
+No estás conectado a ninguna red
+Comprobando el Wi-Fi...
+No se encontró ningún adaptador Wi-Fi en este equipo.
+Administrar redes conocidas
+Ver la contraseña u olvidar una red
+Agregar red oculta
+Agregar
+Propiedades de
+Señal
+Sin detalles de IP
+Redes disponibles
+Conectada,
+segura
+abierta
+, guardada
+Olvidar
+Red corporativa: inicia sesión con usuario y contraseña desde Windows.
+Clave de seguridad
+Otras personas pueden ver lo que envías por esta red.
+La contraseña guardada se borrará. La necesitarás para volver a conectarte.
+Ver contraseña
+Contraseña de
+Esta red no tiene contraseña guardada.
+Nombre de la red
+Tipo de seguridad
+Escribe el nombre de la red.
+Conectando a
+Asignación de IP
+Automática (DHCP)
+Manual
+Editar
+Asignación de servidor DNS
+Dirección IPv4
+Máscara
+Puerta de enlace predeterminada
+Servidores DNS
+Dirección IPv6
+Velocidad
+Descripción
+Dirección física (MAC)
+Dirección IP
+Puerta de enlace (opcional)
+Editar IP de
+Guardar
+Revisa las direcciones. Ejemplo: 192.168.0.10
+Cambio guardado.
+DNS preferido
+DNS alternativo (opcional)
+Editar DNS de
+Revisa las direcciones de DNS.
+No se encontró ningún adaptador Ethernet.
+Conexiones VPN
+Agregar una nueva conexión
+Agregar VPN
+Listando conexiones...
+· Conectada
+No hay ninguna VPN configurada.
+Comprobando la zona con cobertura...
+Comparte tu conexión a Internet con otros dispositivos
+Contraseña de la red
+Contraseña de la zona con cobertura
+Editar nombre, contraseña y banda
+Comprobando las radios...
+Desactivar todas las conexiones inalámbricas
+Apaga o enciende el Wi-Fi y el Bluetooth a la vez
+Modo avión de Windows
+También muestra el icono de avión en la barra de tareas
+Configuración automática del proxy
+Script de instalación
+Dirección del script. Déjala vacía para no usarlo.
+Guardado.
+Configuración manual del proxy
+Usar un servidor proxy
+Servidor
+Ejemplo: 192.168.0.1:8080
+No usar el proxy para
+Separa las direcciones con punto y coma
+Guardar servidor
+Detectar la configuración automáticamente
+Adaptadores de red
+Listando adaptadores...
+Windows no cambió el adaptador.
+Deshabilitado
+Adaptador deshabilitado
+Más opciones
+Borrar la caché de DNS
+Ayuda cuando un sitio no se abre
+Caché de DNS borrada.
+Uso de datos
+Uso compartido avanzado
+Detección de redes, archivos e impresoras
+Panel clásico de adaptadores
+Restablecimiento de red
+Quita y reinstala los adaptadores y devuelve todo a sus valores predeterminados
+Restablecer ahora
+¿Restablecer la red?
+Se borrarán las redes Wi-Fi guardadas, las IP fijas, las VPN y los adaptadores virtuales. Esto incluye la IP fija usada con cable ENET o VCI. Hay que reiniciar el equipo.
+Restablecer
+Windows no completó el restablecimiento (código
+Red restablecida. Reinicia el equipo.
+Claro
+Oscuro
+Personalizado
+No se encontraron temas.
+Selecciona un tema para aplicar
+Windows no aceptó esta imagen.
+Elige una foto
+Buscar fotos
+Elige un ajuste para la imagen
+Rellenar
+Ajustar
+Expandir
+Mosaico
+Distribuir
+Usar un color sólido
+Presentación y Contenido destacado de Windows
+Elige tu modo
+Cambia los colores de Windows y tus aplicaciones
+Modo predeterminado de Windows
+Barra de tareas y menú Inicio
+Modo predeterminado de aplicaciones
+Efectos de transparencia
+Las ventanas y superficies se ven translúcidas
+Color de énfasis
+Automático
+Windows elige el color según el fondo.
+Colores personalizados
+Código de color hexadecimal
+Aplicar
+Código no válido. Ejemplo: #0078D4
+Mostrar el color de énfasis en Inicio y la barra de tareas
+Funciona con el modo oscuro de Windows
+Mostrar el color de énfasis en barras de título y bordes
+Temas instalados
+Sonidos
+Cursor del ratón
+Iconos del escritorio
+Qué ocupa más espacio en el menú Inicio
+Más anclados
+Más recomendaciones
+Mostrar aplicaciones agregadas recientemente
+Mostrar aplicaciones más usadas
+Mostrar archivos recomendados y elementos recientes
+También se aplica a las listas de accesos y al Explorador de archivos
+Mostrar recomendaciones de consejos, atajos y aplicaciones nuevas
+Mostrar notificaciones relacionadas con la cuenta
+Carpetas junto al botón Inicio/Apagado
+Las opciones siguientes se aplican a la barra y el Inicio originales de Windows.
+Elementos de la barra de tareas
+Ocultar
+Solo icono de búsqueda
+Icono y etiqueta de búsqueda
+Comportamientos de la barra de tareas
+Alineación de la barra de tareas
+Ocultar automáticamente la barra de tareas
+Mostrar distintivos en las aplicaciones de la barra
+Mostrar parpadeo en las aplicaciones de la barra
+Mostrar la barra de tareas en todas las pantallas
+Haz clic en la esquina de la barra para mostrar el escritorio
+Mostrar segundos en el reloj
+Usa más energía
+Combinar botones de la barra y ocultar etiquetas
+Cuando la barra esté llena
+Iconos de la bandeja del sistema
+Elegir lo que aparece junto al reloj
+Instalar fuentes
+Elegir archivos
+Estas fuentes ya estaban instaladas.
+1 fuente instalada.
+fuentes instaladas.
+Carpeta de fuentes
+Ver o quitar fuentes
+Fuentes disponibles
+Filtrar fuentes
+Escribe para ver otras fuentes.
+El veloz murciélago 123
+Aplicación de la Store
+Se quitarán la aplicación y su información relacionada.
+Paquete no válido.
+Desinstalación cancelada.
+El desinstalador terminó con el código
+. Prueba "Forzar eliminación" en Universal Store.
+Buscar aplicaciones
+Nombre (A a Z)
+Tamaño (mayor primero)
+1 aplicación encontrada
+aplicaciones encontradas
+Las aplicaciones pueden iniciarse al iniciar sesión. El cambio se aplica en el próximo inicio de sesión.
+Leyendo el inicio...
+Carpeta Inicio
+Ninguna aplicación se inicia con Windows.
+Aplicaciones de la Store en el inicio
+Administrador
+Usuario estándar
+Iniciar sesión con una cuenta Microsoft
+Vincula este equipo a tu cuenta
+Listando usuarios...
+Tú
+Agregar o quitar una cuenta
+Usuarios y grupos locales
+Administración avanzada
+Zona horaria
+Región:
+Cambiar fecha y hora
+Cambiar
+Usa el formato día/mes/año y hora:minuto.
+Establecer la hora automáticamente
+Establecer la fecha y hora manualmente
+Sincronizar ahora
+Servidor:
+No se pudo sincronizar. Revisa Internet.
+Reloj sincronizado.
+Establecer la zona horaria automáticamente
+Usa la ubicación del dispositivo
+Mostrar hora y fecha en la bandeja del sistema
+Idioma para mostrar de Windows
+Idiomas preferidos
+Agregar un idioma
+Paquetes de idioma, teclado y voz
+Región
+País o región
+Formato regional
+Cambiar formatos de fecha, hora y número
+Panel clásico de Región
+Visión
+Audición
+Interacción
+Vista previa del tamaño del texto
+Arrastra hasta que la vista previa se lea bien y aplica
+Guardado. Algunas aplicaciones solo cambian tras cerrar sesión y volver a entrar.
+Mostrar siempre las barras de desplazamiento
+Hacer transparentes algunos fondos de ventana
+Efectos de animación
+Descartar notificaciones después de este tiempo
+5 segundos
+7 segundos
+15 segundos
+30 segundos
+1 minuto
+5 minutos
+Grosor del cursor de texto
+Indicador de cursor de texto
+Color y tamaño del indicador
+Windows + signo más para activar, Windows + Esc para desactivar
+Incremento de zoom
+Acoplado
+Pantalla completa
+Lente
+Invertir colores
+Audio mono
+Une los canales izquierdo y derecho. Se aplica a las aplicaciones abiertas después.
+Parpadear la pantalla durante las notificaciones de audio
+Barra de título de la ventana activa
+Ventana activa
+Windows rechazó la lectura.
+Teclas especiales
+Pulsa una tecla cada vez en los atajos
+Atajo: pulsar Mayús cinco veces
+Teclas de filtro
+Ignorar pulsaciones repetidas
+Atajo: mantener Mayús derecha 8 segundos
+Teclas de alternancia
+Reproducir un sonido al pulsar Bloq Mayús, Bloq Num y Bloq Despl
+Atajo: mantener Bloq Num 5 segundos
+Teclado en pantalla y atajos
+Subrayar las teclas de acceso
+Mostrar aunque no se pulse Alt
+Usar Impr Pant para abrir la captura de pantalla
+Usar el teclado numérico para mover el puntero
+Ubicación
+Quién puede saber dónde estás
+Cámara
+Qué aplicaciones pueden usar la cámara
+Micrófono
+Qué aplicaciones pueden usar el micrófono
+Activación por voz
+Aplicaciones que escuchan palabras clave
+Acceso a notificaciones
+Quién puede leer tus notificaciones
+Información de cuenta
+Nombre, foto y otros datos de la cuenta
+Contactos
+Calendario
+Llamadas telefónicas
+Historial de llamadas
+Correo electrónico
+Tareas
+Mensajería
+Señales de radio
+Activar y desactivar Wi-Fi y Bluetooth
+Otros dispositivos
+Dispositivos inalámbricos no emparejados
+Diagnóstico de aplicaciones
+Carpeta Descargas
+Biblioteca de música
+Sistema de archivos
+Acceso a todos tus archivos
+Bordes de captura de pantalla
+Capturas y grabación de pantalla
+Generación de texto e imágenes
+Seguridad
+Permisos de Windows
+Permisos de la aplicación
+Este Windows controla este permiso solo desde su propia página
+Se aplica a todas las personas que usan este equipo
+Permitir que las aplicaciones usen esta función
+Elige cada aplicación abajo
+Ninguna aplicación de la Store pidió este permiso.
+Permitir que las aplicaciones de escritorio usen esta función
+Ninguna aplicación la ha usado todavía
+Permitir que las aplicaciones me muestren anuncios personalizados
+Usa tu id. de publicidad
+Permitir que los sitios web accedan a mi lista de idiomas
+Para mostrar contenido local
+Permitir que Windows registre los inicios de aplicaciones
+Mejora el menú Inicio y la búsqueda
+Mostrar contenido sugerido en la aplicación Configuración
+Mostrar notificaciones en la aplicación Configuración
+Enviar datos de diagnóstico opcionales
+Si está desactivado, Windows envía solo los datos obligatorios
+Experiencias personalizadas
+Usar los datos de diagnóstico para consejos, anuncios y recomendaciones
+Frecuencia de los comentarios
+Windows debe pedir mis comentarios
+Automáticamente
+Eliminar datos de diagnóstico
+Ver la seguridad y el estado del dispositivo
+Abrir Seguridad de Windows
+Áreas de protección
+Comprobando el antivirus...
+Antivirus:
+Activo y actualizado
+Activo, con definiciones desactualizadas
+No hay ningún antivirus registrado en este equipo.
+No se pudo consultar el antivirus.
+Protección antivirus y contra amenazas
+Firewall y protección de red
+Control de aplicaciones y navegador
+Seguridad del dispositivo
+Servicio desactivado
+Pausado
+Es necesario reiniciar
+Ver actualizaciones
+El servicio de Windows Update está desactivado en este equipo.
+Sin acceso a los servidores de Windows Update. Revisa Internet.
+Windows Update falló (0x
+de
+Descargando
+No se pudo instalar ninguna actualización.
+actualizaciones fallaron. Consulta el historial.
+Trabajando...
+Puedes seguir usando el equipo
+Windows Update está desactivado
+El servicio de actualización se desactivó en este equipo
+Activar el servicio
+Actualizaciones en pausa
+Las actualizaciones se reanudan el
+Reanudar actualizaciones
+El equipo debe reiniciarse para completar las actualizaciones
+Guarda tu trabajo antes de continuar.
+Busca actualizaciones
+Está actualizado
+Actualizaciones disponibles
+Comprobado hace un momento
+Descargar e instalar todo
+Buscar actualizaciones
+Buscando actualizaciones...
+Opcional
+Recomendada
+· hasta
+Más opciones
+Obtener las últimas actualizaciones en cuanto estén disponibles
+Pausar actualizaciones
+No pausar
+1 semana
+2 semanas
+3 semanas
+4 semanas
+5 semanas
+Programa Windows Insider
+Recibir versiones de prueba de Windows
+Preparando...
+Actualizaciones instaladas. Reinicia para terminar.
+Actualizaciones instaladas.
+Leyendo el historial...
+Instalada correctamente el
+En curso desde
+Error el
+No hay actualizaciones registradas.
+Desinstalar actualizaciones
+Recibir actualizaciones de otros productos de Microsoft
+Junto con las actualizaciones de Windows
+Ponerme al día
+Reiniciar lo antes posible, incluso durante las horas activas
+Descargar actualizaciones en conexiones de uso medido
+Puede generar cargos por datos
+Avisarme cuando sea necesario reiniciar
+Las horas activas pueden durar de 1 a 18 horas.
+Horas activas
+El equipo no se reinicia solo en este período
+Fin
+Actualizaciones opcionales
+Controladores y características
+Optimización de distribución
+Descargar desde otros equipos
+Minimizar
+Maximizar
+Dirección
+Elementos
+Buscar una configuración
+Tu cuenta
+Barra de tareas, Inicio, archivos, translucidez e inicio con Windows
+Actualizar ahora
+Descargas
+¿Desinstalar?
+Terminal
+Internet
+Firma
+Confiar en la firma de estos programas
+Añade el certificado del creador a las autoridades de confianza de este equipo. Su nombre aparecerá en la solicitud de administrador
+Actualizar Universal Store
+Instalar Universal Store
+Busca, instala, actualiza y quita aplicaciones de Winget, Chocolatey, Scoop y otros en un solo lugar.
+Acceso directo en el escritorio
+Actualizar KShell UI
+Instalar KShell UI
+Abrir siempre como administrador
+Quita Universal Store de este equipo. Las aplicaciones que instalaste con ella se conservan.
+Quitar Universal Store
+Configuración de KShell UI

@@ -1,0 +1,32 @@
+# KShell UI
+
+[English](../README.md) · [Português](README.pt.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · **한국어**
+
+KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 표시줄, 시작 메뉴, 바탕 화면, 파일 탐색기, 설정으로 바꿉니다. Winget, Chocolatey, Scoop 등의 앱을 검색, 설치, 업데이트, 제거하는 Universal Store도 포함됩니다.
+
+**Explorer를 대신합니다.** 전체 모드에서는 원래 작업 표시줄, 시작, 검색이 계속 실행되지 않아 컴퓨터를 더 빠르게 하고 RAM을 덜 쓰도록 만들었습니다. 효과는 PC에 따라 다르며 아직 공개된 측정값은 없습니다.
+
+**테스트 환경:**
+- KShell UI: Windows 11 IoT Enterprise LTSC (24H2, build 26100)에서만
+- Universal Store: Windows 10과 위의 Windows 11
+
+## 다운로드
+
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): 전체
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): 스토어만
+
+## 중요
+
+전체 모드에서는 Microsoft Store 앱, 원래 설정, 화면 알림, Windows + V가 작동하지 않습니다.
+
+## 되돌리기
+
+되돌리려면 작업 표시줄의 빈 곳을 마우스 오른쪽 버튼으로 클릭하거나 원래 Windows로 돌아가는 바로 가기를 사용하세요. Windows의 어떤 것도 삭제되지 않습니다. 화면이 비어 있으면 Ctrl+Shift+Esc를 누르고 `explorer.exe`를 실행하세요.
+
+## 서명과 관리자
+
+프로그램 서명은 제작자가 직접 만든 것이라 SmartScreen 경고가 나타날 수 있습니다. 설치 프로그램은 이 인증서(코드 서명 전용)를 컴퓨터의 신뢰할 수 있는 기관에 추가하고, 제거하면 삭제합니다. 프로그램은 관리자 권한으로 실행됩니다.
+
+## 라이선스
+
+MIT. 자유롭게 사용, 수정, 판매, 공유할 수 있습니다. @kauan_prog 저작자 표시와 라이선스 문구만 유지하세요.

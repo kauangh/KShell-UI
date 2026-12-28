@@ -1,0 +1,32 @@
+# KShell UI
+
+[English](../README.md) · [Português](README.pt.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+KShell UI sustituye la interfaz de Windows por su propia barra de tareas, menú Inicio, escritorio, explorador de archivos y Configuración, al estilo de Windows 11. Incluye Universal Store, que busca, instala, actualiza y quita aplicaciones de Winget, Chocolatey, Scoop y otros.
+
+**Ocupa el lugar del Explorador.** En modo completo, la barra, Inicio y Búsqueda originales no quedan abiertos, para que el equipo vaya más rápido y use menos RAM. La mejora depende de tu PC; aún no hay mediciones publicadas.
+
+**Probado en:**
+- KShell UI: solo en Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: en Windows 10 y en ese mismo Windows 11
+
+## Descargar
+
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): todo
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): solo la tienda
+
+## Importante
+
+En modo completo dejan de funcionar las aplicaciones de Microsoft Store, la Configuración original, los avisos en pantalla y Windows + V.
+
+## Cómo volver
+
+Para volver, haz clic derecho en un espacio vacío de la barra o usa el acceso directo para volver al Windows original. No se borra nada de Windows. Si la pantalla queda vacía, pulsa Ctrl+Shift+Esc y ejecuta `explorer.exe`.
+
+## Firma y administrador
+
+Los programas llevan una firma creada por el propio autor, así que SmartScreen puede mostrar un aviso. El instalador añade ese certificado (solo para firmar programas) a las autoridades de confianza del equipo, y al desinstalar se quita. Los programas se ejecutan como administrador.
+
+## Licencia
+
+MIT. Úsalo, cámbialo, véndelo y compártelo libremente. Solo conserva los créditos a @kauan_prog y el texto de la licencia.

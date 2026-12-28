@@ -1,0 +1,1 @@
+Instalar-PeloWinget 'Devolutions.UniGetUI'

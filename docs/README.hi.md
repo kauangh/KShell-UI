@@ -1,0 +1,32 @@
+# KShell UI
+
+[English](../README.md) · [Português](README.pt.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · **हिन्दी** · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+KShell UI, Windows के इंटरफ़ेस की जगह अपना टास्कबार, स्टार्ट मेनू, डेस्कटॉप, फ़ाइल एक्सप्लोरर और सेटिंग्स लाता है, Windows 11 की शैली में। इसमें Universal Store भी है, जो Winget, Chocolatey, Scoop और अन्य से ऐप खोजता, इंस्टॉल, अपडेट और हटाता है।
+
+**यह Explorer की जगह लेता है।** पूरे मोड में मूल टास्कबार, स्टार्ट और खोज चलते नहीं रहते, ताकि कंप्यूटर तेज़ हो और कम RAM ले। फ़ायदा आपके PC पर निर्भर है; अभी कोई माप प्रकाशित नहीं है।
+
+**परीक्षण:**
+- KShell UI: केवल Windows 11 IoT Enterprise LTSC (24H2, build 26100) पर
+- Universal Store: Windows 10 और उसी Windows 11 पर
+
+## डाउनलोड
+
+- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/KShell-UI-Setup.exe): सब कुछ
+- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/releases/latest/download/Universal-Store-Setup.exe): केवल स्टोर
+
+## ज़रूरी
+
+पूरे मोड में Microsoft Store के ऐप, मूल सेटिंग्स, स्क्रीन की सूचनाएँ और Windows + V काम नहीं करते।
+
+## वापस जाना
+
+वापस जाने के लिए टास्कबार की खाली जगह पर राइट-क्लिक करें या मूल Windows पर लौटने का शॉर्टकट इस्तेमाल करें। Windows का कुछ भी हटाया नहीं जाता। स्क्रीन खाली रहे तो Ctrl+Shift+Esc दबाकर `explorer.exe` चलाएँ।
+
+## हस्ताक्षर और व्यवस्थापक
+
+प्रोग्रामों पर लेखक का अपना बनाया हस्ताक्षर है, इसलिए SmartScreen चेतावनी दिखा सकता है। इंस्टॉलर यह प्रमाणपत्र (केवल कोड साइनिंग) कंप्यूटर की विश्वसनीय अथॉरिटी में जोड़ता है और अनइंस्टॉल करने पर हट जाता है। प्रोग्राम व्यवस्थापक के रूप में चलते हैं।
+
+## लाइसेंस
+
+MIT. इसे खुलकर इस्तेमाल करें, बदलें, बेचें और साझा करें। बस @kauan_prog का श्रेय और लाइसेंस का पाठ बनाए रखें।

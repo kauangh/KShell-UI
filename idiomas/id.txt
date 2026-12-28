@@ -1,0 +1,1330 @@
+File
+sedang digunakan. Tutup program lalu coba lagi.
+Pilih bahasa
+Berikutnya
+Batal
+Perbarui Antarmuka
+Instal Antarmuka
+Bilah tugas, menu Mulai, penjelajah file, Pengaturan, dan Universal Store. Tidak ada bagian Windows yang dihapus.
+Yang akan diinstal
+Bilah tugas, Mulai, dan File
+Menggantikan yang asli
+Tampilan baru, dibuka sebagai administrator
+Pengaturan
+Selalu disertakan, dengan opsi antarmuka
+Saat masuk ke Windows
+Buka sebagai pengganti bilah tugas dan Mulai Windows
+Dimulai sendiri setiap kali masuk
+Gunakan sebagai pengganti seluruh Explorer
+Yang berhenti berfungsi: aplikasi Microsoft Store, Pengaturan asli, pemberitahuan layar, dan Windows + V
+Cegah Mulai dan Pencarian asli terbuka
+Kembali jika Anda memulihkan yang asli atau menghapus instalan
+Buka folder di penjelajah baru
+Saat program lain membuka folder atau drive
+Pintasan
+Pintasan desktop
+Pengaturan, Universal Store, dan Kembali ke Windows asli
+Segarkan
+Instal
+Tutup Pengaturan dan Universal Store jika terbuka.
+Menunggu
+Sedang berlangsung
+Tidak berhasil
+Coba lagi
+Tutup
+Tutup versi yang terbuka
+Salin program
+Buat pintasan
+Atur proses masuk Windows
+Buka antarmuka
+Menginstal
+Semua siap
+Keluar lalu masuk lagi agar menggantikan seluruh Explorer.
+Antarmuka sudah terbuka. Untuk kembali ke yang asli, klik kanan area kosong bilah atau gunakan pintasan Kembali ke Windows asli.
+Program ada di menu Mulai.
+Buka Pengaturan
+Menghapus antarmuka, Pengaturan, dan Universal Store dari komputer ini serta mengembalikan bilah, Mulai, dan Pencarian Windows. Program yang diinstal lewat toko tetap ada.
+Hapus instalan
+Menghapus instalan
+Pulihkan Windows asli dan hapus program
+Dihapus
+Jika Mulai asli tidak langsung terbuka, keluar lalu masuk lagi.
+File
+Pengaturan Antarmuka
+Kembali ke Windows asli
+Aksesibilitas
+Otomotif
+Game
+Kreativitas dan media
+Pengembangan
+Produktivitas
+Utilitas dan alat
+Lainnya
+Tutup tab
+Tab baru
+Beranda
+PC ini
+Keranjang Sampah
+Jaringan
+Drive USB
+Drive DVD
+Disk Lokal
+Windows tidak dapat menemukan "
+Cari di
+Memuat...
+Keranjang Sampah kosong.
+Folder ini kosong.
+Anda tidak memiliki izin untuk membuka folder ini.
+Mencari...
+Pencarian tidak berfungsi di lokasi ini.
+Tidak ada item yang cocok dengan pencarian.
+item, mencari...
+Kembali
+Naik
+Folder sebelumnya
+Subfolder dari
+Tidak ada subfolder
+Desktop
+Dokumen
+Gambar
+Musik
+Video
+Buka di tab baru
+Lepas dari Akses cepat
+Kosongkan Keranjang Sampah
+Properti
+Akses cepat
+Terbaru
+Buka
+Buka lokasi file
+File yang Anda buka muncul di sini.
+Perangkat dan drive
+kosong dari
+Keluarkan
+Nama
+Folder
+Tanggal diubah
+Tipe
+Ukuran
+Ikon besar
+Detail
+Baru
+Potong
+Salin
+Tempel
+Ganti nama
+Hapus
+Urutkan
+Lihat
+Ekstrak semua
+Pulihkan
+item
+item
+dipilih
+dipilih
+Pilih item untuk melihat detailnya.
+item dipilih
+Diubah pada
+Lokasi
+Buka folder di komputer untuk melakukan ini.
+Kosongkan Keranjang Sampah?
+Semua item di Keranjang Sampah akan dihapus permanen.
+Kosongkan
+Keranjang Sampah dikosongkan.
+Keranjang Sampah sudah kosong.
+Folder baru
+Anda tidak memiliki izin untuk membuat item di folder ini.
+item?
+Semua item yang dipilih akan dibuka sekaligus.
+Dokumen Teks
+Folder terkompresi (ZIP)
+Naik
+Turun
+Ekstensi nama file
+Item tersembunyi
+Urutkan menurut
+Buka di Terminal
+Salin jalur folder
+Buka di jendela baru
+Hapus permanen
+Buka dengan...
+Jalankan sebagai administrator
+Sematkan ke Akses cepat
+Kompres ke file ZIP
+Salin sebagai jalur
+Tampilkan opsi lainnya
+Petak
+Ikon ekstra besar
+Pemberitahuan
+Hapus semua
+Tidak ada pemberitahuan baru
+pemberitahuan
+pemberitahuan
+Tidak dapat membaca pemberitahuan.
+Tampilkan atau sembunyikan kalender
+Bulan berikutnya
+Bulan sebelumnya
+Bilah tugas
+Mulai
+Cari
+Tampilan tugas
+Tampilkan ikon tersembunyi
+Jaringan, volume, dan baterai
+Jam dan pemberitahuan
+Tampilkan desktop
+Sembunyikan dari bilah
+Selalu tampilkan di bilah
+Tidak ada ikon tersembunyi
+Aplikasi
+Lepas dari bilah tugas
+Sematkan ke bilah tugas
+Akhiri tugas
+Windows tidak mengizinkan program ini diakhiri.
+Tutup jendela
+Tutup semua jendela
+Aplikasi terinstal
+Opsi daya
+Sistem
+Pengelola Perangkat
+Koneksi Jaringan
+Manajemen Disk
+Terminal (Admin)
+Pengelola Tugas
+File Explorer
+Jalankan
+Matikan atau keluar
+Pengaturan bilah tugas
+Tampilan
+Ikon di tengah
+Ikon di kiri
+Kotak pencarian
+Kembali ke bilah tugas Windows
+Program terlalu lama merespons.
+Cari aplikasi, pengaturan, dan dokumen
+Ubah pengaturan akun
+Kunci
+Keluar
+Akun
+Daya
+Lepas dari Mulai
+Sematkan ke Mulai
+Disematkan
+Rekomendasi
+Tampilkan semua
+Tampilan:
+Semua
+Memuat aplikasi...
+Lihat semua di
+Baru ditambahkan
+Sekarang
+mnt lalu
+jam lalu
+hr lalu
+Aplikasi
+Lainnya
+Jalankan perintah
+Cari di web
+File dan folder
+Kategori
+Kisi
+Daftar
+Item ini tidak dapat disalin dari sini.
+Lemah
+Folder tujuan berada di dalam folder sumber.
+Item ini tidak dapat dihapus dari sini.
+Mengompresi...
+Folder terkompresi dibuat.
+Mengekstrak...
+Arsip ini berisi jalur tidak aman dan tidak diekstrak sepenuhnya.
+File diekstrak.
+Pengaturan tampilan
+Personalisasi
+Tidak dapat membuka lokasi ini.
+Windows tidak membuka lokasi ini.
+Folder file
+File
+Akses ditolak.
+File atau pintasan tidak ditemukan.
+Windows tidak membuka item ini.
+Windows tidak mengizinkan tindakan ini.
+Windows tidak menyelesaikan tindakan ini.
+Antarmuka Anda aktif
+Klik kanan area kosong bilah untuk mengubah tampilan atau kembali ke bilah Windows.
+Terjadi kesalahan:
+Kembali ke antarmuka Windows?
+Explorer asli kembali sekarang dan setiap kali Anda masuk.
+Tidur
+Matikan
+Mulai ulang
+Pengaturan cepat
+Lihat
+Adaptor Wi-Fi tidak ditemukan.
+Mode pesawat
+Penghemat energi
+Menghemat energi setiap kali komputer memakai baterai
+Teks langsung
+Semua pengaturan
+Baterai
+Tanpa Wi-Fi
+Tersedia
+Tanpa Bluetooth
+Tidak tersambung
+Kecerahan
+Bisukan
+Output suara
+Pengaturan Wi-Fi lainnya
+Mencari jaringan...
+Wi-Fi mati.
+Tidak ada jaringan di sekitar.
+Buka Lokasi
+Tersambung
+Aman
+Terbuka
+Putuskan
+Buka di Pengaturan
+Masukkan kunci keamanan jaringan
+Sambungkan otomatis
+Sambungkan
+Kata sandi harus minimal 8 karakter.
+Pengaturan Bluetooth lainnya
+Memuat perangkat...
+Tersambung
+Dipasangkan
+Tidak ada perangkat yang dipasangkan.
+Pengaturan volume lainnya
+Pencampur volume
+Kesalahan tidak dikenal.
+Aktif
+Nonaktif
+Antarmuka belum diinstal. Gunakan penginstal untuk menambahkan bilah, Mulai, dan penjelajah ke komputer ini.
+Antarmuka aktif
+Antarmuka tertutup
+Bilah, Mulai, dan panel sendiri menggantikan yang asli
+Windows memakai bilah dan Mulai asli
+Buka ulang
+Buka sekarang
+Bahasa
+Bahasa antarmuka
+Berlaku untuk bilah, Mulai, File, Pengaturan, dan Universal Store
+Perataan
+Tengah
+Kiri
+Efek tembus cahaya
+Di bilah, Mulai, dan panel. Juga bergantung pada efek transparansi di Warna
+Tombol Tampilan tugas
+Detik pada jam
+Akhiri tugas lewat klik kanan
+Menutup paksa program yang macet
+Menu Mulai
+Tampilan Semua
+Aplikasi baru dan file yang baru dibuka
+Buka folder di penjelajah antarmuka
+Saat folder atau drive dibuka dari desktop atau program lain
+Tampilan folder
+Memeriksa
+Buka antarmuka bersama Windows
+Sebagai administrator, tanpa bertanya. Bilah asli tersembunyi sejak masuk
+Keduanya tetap dimuat di latar belakang, tanpa dipakai
+Berlaku lagi saat antarmuka dibuka
+Pemblokiran aktif, tetapi Windows masih membuka salah satunya
+Diblokir: keduanya tidak berjalan
+Windows tidak mengizinkan perubahan pemblokiran.
+Juga mengganti desktop. Beberapa fitur Windows berhenti
+Menutup antarmuka dan melepas Mulai serta Pencarian asli
+Kembali ke Explorer
+Selesai. Explorer kembali saat masuk berikutnya.
+Gunakan saat masuk
+Gunakan sebagai pengganti Explorer?
+Selesai. Keluar lalu masuk lagi untuk memakainya.
+Windows tidak mengizinkan opsi ini disimpan.
+Windows melindungi opsi ini dari perubahan program lain.
+Perintah terlalu lama.
+Perintah berakhir dengan kode
+Tidak dapat membuka:
+Windows menolak perubahan.
+Windows ini tidak menyediakan fitur ini.
+Windows terlalu lama merespons.
+Adaptor tidak ditemukan.
+Sambungkan komputer ke internet sebelum memakai hotspot.
+Hotspot tidak dapat diubah menjadi
+aktif
+nonaktif
+(kode
+Windows tidak dapat menghapus perangkat.
+Akun lokal
+Buka halaman ini di Windows
+Tidak dapat memuat halaman ini:
+Buka di Windows
+Tidak ada hasil
+Keamanan Windows
+Panel Kontrol
+Buka di File
+Windows hanya menampilkan jaringan Wi-Fi saat Lokasi aktif.
+Layanan Wi-Fi Windows (WlanSvc) berhenti.
+Tidak dapat tersambung. Periksa kata sandi.
+Windows tidak menerima data jaringan ini. Periksa kata sandi.
+Tidak dapat tersambung ke "
+Periksa kata sandi.
+Perangkat tanpa nama
+Nyalakan Bluetooth dulu.
+Tidak dapat menghapus (kode
+Pemasangan dibatalkan.
+Tidak dapat memulai pemasangan (kode
+Pemasangan tidak selesai. Aktifkan mode pemasangan pada perangkat lalu coba lagi (kode
+Komputer
+Telepon
+Audio
+Keyboard atau mouse
+Gambar
+Perangkat lain
+Perangkat audio
+Windows menolak pergantian perangkat.
+Suara sistem
+Monitor tidak menerima mode video ini.
+Windows tidak menerapkan perubahan (kode
+Monitor tidak ditemukan.
+Windows tidak menerapkan skala.
+Windows tidak mengganti rencana daya.
+Windows menolak perubahan (kode
+Mode daya hanya bisa diubah dengan rencana Seimbang.
+Tampilan
+Monitor, kecerahan, resolusi, skala
+Suara
+Level volume, output, input, perangkat suara
+Peringatan dari aplikasi dan sistem
+Fokus
+Kurangi gangguan
+Daya & baterai
+Layar dan tidur, mode daya, penghemat energi
+Penyimpanan
+Ruang penyimpanan, drive, pembersihan
+Berbagi dekat
+Siapa yang bisa mengirim konten ke komputer ini
+Multitugas
+Snap jendela, desktop, pergantian tugas
+Lanjutan
+File Explorer, fitur pengembang
+Aktivasi
+Status aktivasi, kunci produk
+Pemecahan Masalah
+Pemecah masalah yang disarankan, riwayat
+Pemulihan
+Reset, startup lanjutan, pemulihan
+Memproyeksikan ke PC ini
+Izin, PIN pemasangan, kemampuan ditemukan
+Desktop Jarak Jauh
+Izin koneksi
+Clipboard
+Riwayat potong dan salin, hapus
+Komponen sistem
+Komponen bawaan Windows
+Komponen AI
+Komponen AI yang terinstal di komputer
+Fitur opsional
+Fungsi tambahan untuk perangkat Anda
+Tentang
+Spesifikasi perangkat, ganti nama komputer
+Bluetooth & perangkat
+Perangkat
+Perangkat Bluetooth, tambah dan hapus
+Printer & pemindai
+Printer default, antrean, hapus
+Perangkat seluler
+Akses perangkat seluler dari komputer
+Kamera
+Kamera yang tersambung
+Tombol, kecepatan penunjuk, gulir
+Keyboard
+Pengulangan karakter
+Ketukan, gerakan, gulir, zoom
+Putar Otomatis
+Default untuk drive lepasan dan kartu memori
+Gunakan Putar Otomatis untuk semua media dan perangkat
+Pemberitahuan koneksi dan pengisi daya
+Pemberitahuan koneksi
+Beri tahu jika ada masalah saat menyambungkan perangkat USB
+Tampilkan pemberitahuan jika komputer mengisi daya lambat lewat USB
+Jaringan & internet
+Sambungkan, kelola jaringan yang dikenal
+Alamat IP, DNS, properti
+Tambah, sambungkan, kelola
+Hotspot seluler
+Bagikan koneksi internet Anda
+Hentikan komunikasi nirkabel
+Server proxy untuk koneksi Wi-Fi dan Ethernet
+Dial-up
+Siapkan koneksi internet dial-up
+Pengaturan jaringan lanjutan
+Adaptor jaringan, DNS, reset jaringan
+Personalisasi
+Bilah tugas, Mulai, file, dan mulai bersama Windows
+Latar belakang
+Gambar latar, warna, penyesuaian
+Warna
+Warna aksen, efek transparansi, tema warna
+Tema
+Terapkan tema terinstal
+Pencahayaan Dinamis
+Perangkat tersambung, efek
+Layar kunci
+Gambar layar kunci, aplikasi
+Input teks
+Keyboard sentuh, pengetikan suara, emoji
+Item dan aplikasi terbaru, tata letak
+Bilah tugas
+Perilaku bilah tugas, pin sistem
+Font
+Instal, lihat
+Hapus dan kelola aplikasi di komputer
+Pengaturan aplikasi lanjutan
+Tempat mendapatkan dan mengarsipkan aplikasi
+Aplikasi default
+Default untuk jenis file dan tautan
+Tindakan
+Windows dapat menyarankan tindakan dari aplikasi ini
+Peta offline
+Unduhan, lokasi penyimpanan
+Aplikasi untuk situs web
+Situs yang bisa dibuka di aplikasi
+Pemutaran video
+Penyesuaian video, streaming HDR
+Startup
+Aplikasi yang dimulai otomatis saat masuk
+Akun
+Info Anda
+Foto profil
+Akun Anda
+Tambah atau kelola akun yang dipakai di Windows
+Opsi masuk
+Windows Hello, kunci keamanan, kata sandi
+Keluarga
+Kelola grup keluarga Anda
+Pengguna lain
+Akun yang punya akses ke perangkat ini
+Cadangan Windows
+Cadangkan file, aplikasi, preferensi
+Akses kantor atau sekolah
+Sumber daya organisasi
+Kunci sandi
+Masuk ke aplikasi dan situs dengan wajah, sidik jari, atau PIN
+jam
+Waktu & bahasa
+Tanggal & waktu
+Zona waktu, jam otomatis
+Bahasa & wilayah
+Bahasa tampilan, bahasa pilihan, format regional
+Pengetikan
+Keyboard sentuh, saran teks
+Tampilkan saran teks saat mengetik di keyboard fisik
+Saran teks multibahasa
+Koreksi otomatis kata yang salah eja
+Sorot kata yang salah eja
+Opsi pengetikan lainnya
+Ucapan
+Bahasa ucapan, mikrofon, suara
+Mode Xbox
+Pengalaman layar penuh untuk bermain dengan kontroler
+Pintasan keyboard dan kontroler
+Izinkan kontroler membuka Game Bar
+Tombol Xbox pada kontroler membuka Game Bar
+Tangkapan
+Perekaman game di latar belakang
+Perekaman game
+Izinkan tangkapan dengan Game Bar
+Rekam yang telah terjadi
+Menyimpan momen terakhir game di latar belakang. Lebih membebani prosesor.
+Tangkap audio saat merekam game
+Tangkap kursor mouse
+Mode Game
+Optimalkan komputer untuk bermain
+Menonaktifkan tugas latar belakang saat bermain
+Penjadwalan GPU yang dipercepat perangkat keras
+Mulai ulang untuk menerapkan. Hanya berfungsi jika kartu grafis mendukung.
+Pengaturan grafis
+Pilih kartu grafis untuk tiap aplikasi
+Ukuran teks
+Ukuran teks di Windows dan aplikasi
+Efek visual
+Bilah gulir, transparansi, animasi, waktu pemberitahuan
+Penunjuk mouse dan sentuhan
+Warna dan ukuran penunjuk mouse
+Kursor teks
+Ketebalan kursor
+Kaca Pembesar
+Pembacaan kaca pembesar, kenaikan zoom
+Filter warna
+Filter buta warna, skala abu-abu, terbalik
+Rona layar
+Lapisan warna halus untuk layar
+Tema kontras
+Tema warna untuk penglihatan rendah
+Narator
+Suara, tingkat detail, keyboard, braille
+Audio mono, peringatan visual
+Perangkat pendengaran
+Prasetel, kontrol suara sekitar
+Teks
+Gaya, teks langsung
+Akses suara, pengetikan suara
+Tombol Lekat, Alih, dan Filter
+Tombol mouse
+Kontrol mata
+Pelacak mata, teks ke ucapan
+Privasi & keamanan
+Antivirus, browser, firewall, dan perlindungan jaringan
+Temukan perangkat saya
+Lacak perangkat jika Anda merasa kehilangannya
+Enkripsi perangkat
+Rekomendasi & penawaran
+ID iklan, peluncuran aplikasi, saran
+Ucapan
+Pengenalan ucapan online
+Gunakan teknologi pengenalan ucapan online Microsoft
+Personalisasi tinta & pengetikan
+Kamus kustom
+Kamus kustom tinta dan pengetikan
+Memakai riwayat pengetikan untuk membuat kamus
+Diagnostik & umpan balik
+Data diagnostik, frekuensi umpan balik
+Riwayat pencarian, konten cloud
+Filter konten dewasa di pratinjau web
+Sedang
+Ketat
+Cari konten cloud: akun Microsoft
+Cari konten cloud: akun kerja
+Riwayat pencarian di perangkat ini
+Tampilkan sorotan pencarian
+Riwayat pembaruan
+Pembaruan yang terinstal di komputer ini
+Opsi lanjutan
+Jam aktif, pemberitahuan, produk lain
+Tidak ada koneksi
+Terputus
+Pengaturan yang disarankan
+Pengaturan terbaru dan sering dipakai
+Preferensi aksesibilitas
+Sesuaikan pengaturan untuk pengalaman lebih baik
+Keyboard sentuh
+Perangkat Bluetooth
+Kelola, tambah, dan hapus perangkat
+Adaptor tidak ditemukan
+Personalisasi perangkat Anda
+Mode warna
+Jelajahi latar, warna, dan tema lainnya
+Info perangkat Anda
+Prosesor
+RAM terinstal
+Edisi
+Build OS
+Info lainnya tentang perangkat
+Gunakan hingga 15 huruf, angka, dan tanda hubung. Nama baru berlaku setelah dimulai ulang.
+Ganti nama komputer Anda
+Nama tidak valid. Gunakan huruf tanpa aksen, angka, dan tanda hubung.
+Windows tidak menerima nama ini.
+Selesai. Nama komputer menjadi
+setelah dimulai ulang.
+Kecerahan & warna
+Membaca kecerahan...
+Kecerahan monitor ini tidak dapat diatur dari Windows
+Sesuaikan kecerahan layar bawaan
+Cahaya malam
+Gunakan warna lebih hangat untuk memblokir cahaya biru
+Video, game, dan aplikasi dengan warna lebih kaya
+Skala & tata letak
+(Disarankan)
+Skala
+Ubah ukuran teks, aplikasi, dan item lain
+Resolusi layar
+Sesuaikan resolusi dengan monitor yang tersambung
+Orientasi layar
+Lanskap
+Potret
+Lanskap (dibalik)
+Potret (dibalik)
+Laju refresh
+Makin tinggi, makin halus gerakannya
+Pengaturan terkait
+Beberapa layar
+Pilih mode presentasi untuk layar Anda
+Grafis
+Kartu grafis per aplikasi
+Kembali ke pengaturan sebelumnya dalam 15 detik.
+Kembali ke pengaturan sebelumnya dalam
+detik.
+Pertahankan pengaturan tampilan ini?
+Pertahankan perubahan
+Kembalikan
+Volume tiap aplikasi yang terbuka
+Tidak ada aplikasi yang memakai suara saat ini
+Pengaturan suara lainnya
+Panel suara klasik
+Output
+Input
+Tidak dapat mengakses audio:
+Perangkat output tidak ditemukan.
+Mikrofon tidak ditemukan.
+Pilih tempat memutar suara
+Pilih perangkat untuk berbicara atau merekam
+Volume
+Tanpa audio
+Bisukan output suara
+Bisukan mikrofon
+Dapatkan pemberitahuan dari aplikasi dan pengirim lain
+Izinkan pemberitahuan memutar suara
+Tampilkan pemberitahuan di layar kunci
+Jangan ganggu
+Waktu dan prioritas
+Pemberitahuan dari aplikasi dan pengirim lain
+Mendaftar aplikasi...
+Belum ada aplikasi yang mengirim pemberitahuan.
+Pengaturan tambahan
+Tampilkan sambutan setelah pembaruan
+Dapatkan tips dan saran saat memakai Windows
+Sarankan cara memaksimalkan Windows
+Jangan pernah
+menit
+menit
+jam
+Tersambung ke listrik
+Sisa sekitar
+Memakai baterai
+Daya
+Mode daya
+Optimalkan perangkat berdasarkan pemakaian dan performa
+Efisiensi daya terbaik
+Seimbang
+Performa terbaik
+Batas waktu layar, tidur, dan hibernasi
+Listrik
+Baterai
+Matikan layar setelah
+Tidurkan perangkat setelah
+Hibernasi setelah
+Tombol dan penutup
+Yang terjadi saat menekan tombol atau menutup penutup
+Jangan lakukan apa pun
+Hibernasi
+Saat menekan tombol daya
+Saat menutup penutup
+Rencana daya
+Rencana klasik Windows
+Aktifkan otomatis saat baterai pada
+Selalu
+Pemakaian baterai
+Konsumsi per aplikasi
+Disk lokal
+kosong
+terpakai
+Manajemen penyimpanan
+Sensor Penyimpanan
+Mengosongkan ruang dan menghapus file sementara otomatis
+Menghitung file sementara...
+Bersihkan
+Hapus file sementara?
+File di folder sementara akan dihapus permanen. File yang sedang dipakai tetap ada.
+Hapus
+dibebaskan.
+File sementara
+Hapus permanen semua isi Keranjang Sampah
+Pengaturan lanjutan
+Pemakaian menurut kategori
+Aplikasi, dokumen, sistem
+Disk & volume
+Pengoptimalan drive
+Defragmentasi dan optimalkan
+Pembersihan Disk
+Bagikan ke perangkat sekitar lewat Bluetooth dan Wi-Fi
+Hanya perangkat saya
+Semua orang di sekitar
+Lokasi file yang diterima
+Snap jendela
+Snap jendela untuk mengubah ukuran dan menatanya otomatis
+Saat snap jendela, sarankan apa yang ditaruh di sebelahnya
+Tampilkan tata letak saat mengarahkan ke tombol maksimalkan
+Tampilkan tata letak saat menyeret jendela ke atas layar
+Tampilkan jendela snap di bilah tugas dan Alt+Tab
+Tampilkan tab aplikasi saat snap atau menekan Alt+Tab
+20 tab terbaru
+5 tab terbaru
+3 tab terbaru
+Jangan tampilkan tab
+Desktop
+Di bilah tugas, tampilkan jendela terbuka
+Tampilkan jendela saat menekan Alt+Tab
+Di semua desktop
+Hanya di desktop yang dipakai
+Goyangkan bilah judul
+Saat menggoyangkan jendela, minimalkan yang lain
+Tampilkan ekstensi file
+Tampilkan file tersembunyi
+Tampilkan file sistem yang dilindungi
+Tampilkan jalur lengkap di bilah judul
+Untuk pengembang
+Mode Pengembang
+Instal aplikasi dari sumber mana pun, termasuk file lepas
+Tampilkan "Akhiri tugas" saat klik kanan bilah tugas
+Aktifkan jalur panjang
+Menghapus batas 260 karakter pada jalur
+Aktifkan sudo
+Jalankan perintah tertinggi dari konsol biasa
+Di jendela baru
+Dengan input dinonaktifkan
+Sebaris
+Opsi lanjutan lainnya
+Alat sistem
+Variabel lingkungan
+Opsi performa
+Layanan
+Memeriksa aktivasi...
+Status aktivasi
+Tidak ada kunci produk terinstal
+Windows sudah diaktifkan
+Windows belum diaktifkan
+Windows perlu diaktifkan
+Aktif
+Tidak aktif
+Kunci produk
+Berakhiran
+Masa evaluasi
+Sisa waktu
+Tersisa
+hari
+Ini edisi evaluasi. Setelah masa berakhir, Windows akan mati sendiri dari waktu ke waktu.
+Ubah kunci produk
+Jika komputer bermasalah, opsi ini mungkin membantu.
+Reset PC ini
+Pilih menyimpan atau menghapus file, lalu instal ulang Windows
+Perbaiki masalah dengan Windows Update
+Instal ulang versi saat ini dan simpan file serta aplikasi
+Startup lanjutan
+Mulai ulang untuk mengubah pengaturan startup atau memulai dari USB
+Mulai ulang sekarang
+Mulai ulang sekarang?
+Simpan pekerjaan Anda dulu. Komputer akan dimulai ulang ke menu opsi lanjutan.
+Titik pemulihan
+Pemulihan Sistem
+Kembalikan Windows ke titik sebelumnya
+Perlindungan Sistem
+Buat atau atur titik pemulihan
+Drive pemulihan
+Buat USB pemulihan
+Sambungkan ke komputer ini dari perangkat lain
+Wajibkan Autentikasi Tingkat Jaringan
+Disarankan: meminta kata sandi sebelum membuka sesi
+Nama komputer
+Gunakan nama ini untuk tersambung
+Pengguna Desktop Jarak Jauh
+Pilih siapa yang bisa mengakses
+Riwayat clipboard
+Menyimpan beberapa item untuk ditempel nanti. Tekan Windows + V untuk melihat.
+Hapus data clipboard
+Menghapus semua kecuali item yang disematkan
+Clipboard dihapus.
+Item saat ini dihapus. Riwayat tidak dapat dihapus dari sini.
+Sinkronkan antar perangkat
+Tambah fitur opsional
+Font, alat, dan bahasa
+Fitur Windows
+Mengaktifkan atau menonaktifkan bisa memakan beberapa menit dan perlu mulai ulang.
+Mendaftar fitur...
+Mulai ulang komputer untuk menyelesaikan.
+Windows tidak dapat mengubah fitur ini (kode
+Nama perangkat
+ID Perangkat
+ID Produk
+Tipe sistem
+Sistem operasi 64-bit, prosesor berbasis x64
+Sistem operasi 32-bit
+Versi
+Diinstal pada
+Spesifikasi perangkat
+Spesifikasi Windows
+Terkait
+Printer dan driver lain, properti perangkat keras
+Disalin.
+Adaptor Bluetooth tidak ditemukan di komputer ini
+Dapat ditemukan sebagai "
+Tambah perangkat
+Aktifkan mode pemasangan pada perangkat
+Cari
+Perangkat Anda
+Untuk memakainya lagi, Anda harus memasangkannya kembali.
+Pengaturan perangkat
+Izinkan perangkat lain menemukan komputer ini
+Kirim atau terima file lewat Bluetooth
+Panel klasik
+Mencari perangkat sekitar, sekitar 10 detik...
+Ditemukan di sekitar
+Pasangkan
+telah dipasangkan.
+Tidak ada yang baru. Mouse dan keyboard Bluetooth LE hanya muncul di wizard Windows.
+Wizard Windows
+Untuk perangkat Bluetooth LE, TV, dan adaptor nirkabel
+Pasangkan perangkat
+Apakah kode yang sama muncul di perangkat?
+Masukkan kode ini di perangkat:
+Ya, sambungkan
+Tambah printer atau pemindai
+Mendaftar printer...
+Default
+Jadikan default
+Atur
+Windows tidak mengubah printer default.
+Antrean cetak
+Halaman uji
+Cetak
+Halaman uji dikirim.
+Printer akan dihapus dari komputer ini. Anda bisa menambahkannya lagi nanti.
+Tidak ada printer terinstal.
+Preferensi
+Biarkan Windows mengelola printer default saya
+Default menjadi yang terakhir Anda pakai
+Mencari kamera...
+Bermasalah
+Tidak ada kamera tersambung.
+Tombol mouse utama
+Kiri
+Kanan
+Kecepatan penunjuk mouse
+Tingkatkan presisi penunjuk
+Mengubah kecepatan sesuai gerakan mouse
+Gulir dengan roda mouse
+Beberapa baris sekaligus
+Satu layar sekaligus
+Baris yang digulir sekaligus
+Gulir jendela tidak aktif saat diarahkan
+Pengaturan mouse tambahan
+Ikon penunjuk, klik ganda
+Jeda pengulangan karakter
+Lebih tinggi: lebih lama mulai mengulang
+Laju pengulangan karakter
+Anda tidak tersambung ke jaringan mana pun
+Memeriksa Wi-Fi...
+Adaptor Wi-Fi tidak ditemukan di komputer ini.
+Kelola jaringan yang dikenal
+Lihat kata sandi atau lupakan jaringan
+Tambah jaringan tersembunyi
+Tambah
+Properti
+Sinyal
+Tidak ada detail IP
+Jaringan yang tersedia
+Tersambung,
+aman
+terbuka
+, tersimpan
+Lupakan
+Jaringan perusahaan: masuk dengan nama pengguna dan kata sandi lewat Windows.
+Kunci keamanan
+Orang lain mungkin bisa melihat yang Anda kirim lewat jaringan ini.
+Kata sandi tersimpan akan dihapus. Anda memerlukannya untuk tersambung lagi.
+Lihat kata sandi
+Kata sandi
+Jaringan ini tidak punya kata sandi tersimpan.
+Nama jaringan
+Jenis keamanan
+Masukkan nama jaringan.
+Menyambungkan ke
+Penetapan IP
+Otomatis (DHCP)
+Manual
+Edit
+Penetapan server DNS
+Alamat IPv4
+Mask
+Gateway default
+Server DNS
+Alamat IPv6
+Kecepatan
+Deskripsi
+Alamat fisik (MAC)
+Alamat IP
+Gateway (opsional)
+Edit IP
+Simpan
+Periksa alamatnya. Contoh: 192.168.0.10
+Perubahan disimpan.
+DNS pilihan
+DNS alternatif (opsional)
+Edit DNS
+Periksa alamat DNS.
+Adaptor Ethernet tidak ditemukan.
+Koneksi VPN
+Tambah koneksi baru
+Tambah VPN
+Mendaftar koneksi...
+· Tersambung
+Tidak ada VPN yang diatur.
+Memeriksa hotspot...
+Bagikan koneksi internet ke perangkat lain
+Kata sandi jaringan
+Kata sandi hotspot
+Edit nama, kata sandi, dan pita
+Memeriksa radio...
+Matikan semua koneksi nirkabel
+Mematikan atau menyalakan Wi-Fi dan Bluetooth sekaligus
+Mode pesawat Windows
+Juga menampilkan ikon pesawat di bilah tugas
+Penyiapan proxy otomatis
+Skrip penyiapan
+Alamat skrip. Kosongkan jika tidak dipakai.
+Disimpan.
+Penyiapan proxy manual
+Gunakan server proxy
+Server
+Contoh: 192.168.0.1:8080
+Jangan gunakan proxy untuk
+Pisahkan alamat dengan titik koma
+Simpan server
+Deteksi pengaturan otomatis
+Adaptor jaringan
+Mendaftar adaptor...
+Windows tidak mengubah adaptor.
+Dinonaktifkan
+Adaptor dinonaktifkan
+Pengaturan lainnya
+Bersihkan cache DNS
+Membantu saat situs tidak terbuka
+Cache DNS dibersihkan.
+Penggunaan data
+Berbagi lanjutan
+Penemuan jaringan, file, dan printer
+Panel adaptor klasik
+Reset jaringan
+Menghapus dan menginstal ulang adaptor serta mengembalikan semuanya ke default
+Reset sekarang
+Reset jaringan?
+Jaringan Wi-Fi tersimpan, IP statis, VPN, dan adaptor virtual akan dihapus, termasuk IP statis untuk kabel ENET atau VCI. Komputer harus dimulai ulang.
+Reset
+Windows tidak menyelesaikan reset (kode
+Jaringan direset. Mulai ulang komputer.
+Terang
+Gelap
+Kustom
+Tema tidak ditemukan.
+Pilih tema untuk diterapkan
+Windows tidak menerima gambar ini.
+Pilih foto
+Telusuri foto
+Pilih penyesuaian gambar
+Isi
+Paskan
+Regangkan
+Petak
+Rentang
+Gunakan warna solid
+Peragaan slide dan sorotan Windows
+Pilih mode Anda
+Ubah warna yang muncul di Windows dan aplikasi
+Mode Windows default
+Bilah tugas dan menu Mulai
+Mode aplikasi default
+Efek transparansi
+Jendela dan permukaan tampak tembus cahaya
+Warna aksen
+Otomatis
+Windows memilih warna dari wallpaper.
+Warna kustom
+Kode warna heksadesimal
+Terapkan
+Kode tidak valid. Contoh: #0078D4
+Tampilkan warna aksen di Mulai dan bilah tugas
+Berfungsi dengan mode gelap Windows
+Tampilkan warna aksen di bilah judul dan batas jendela
+Tema terinstal
+Suara
+Kursor mouse
+Ikon desktop
+Yang memakai lebih banyak ruang di menu Mulai
+Lebih banyak pin
+Lebih banyak rekomendasi
+Tampilkan aplikasi yang baru ditambahkan
+Tampilkan aplikasi yang paling sering dipakai
+Tampilkan file yang disarankan dan item terbaru
+Berlaku juga untuk daftar pintas dan File Explorer
+Tampilkan rekomendasi tips, pintasan, dan aplikasi baru
+Tampilkan pemberitahuan terkait akun
+Folder di sebelah tombol Daya
+Opsi di bawah berlaku untuk bilah tugas dan Mulai asli Windows.
+Item bilah tugas
+Sembunyikan
+Hanya ikon pencarian
+Ikon dan label pencarian
+Perilaku bilah tugas
+Perataan bilah tugas
+Sembunyikan bilah tugas otomatis
+Tampilkan lencana pada aplikasi bilah tugas
+Tampilkan kedipan pada aplikasi bilah tugas
+Tampilkan bilah tugas di semua layar
+Klik sudut bilah tugas untuk menampilkan desktop
+Tampilkan detik pada jam
+Memakai lebih banyak daya
+Gabungkan tombol bilah tugas dan sembunyikan label
+Saat bilah tugas penuh
+Ikon baki sistem
+Pilih yang muncul di dekat jam
+Instal font
+Pilih file
+Font ini sudah terinstal.
+1 font terinstal.
+font terinstal.
+Folder font
+Lihat atau hapus font
+Font yang tersedia
+Filter font
+Ketik untuk melihat font lain.
+Rubah cokelat cepat 123
+Aplikasi Store
+Aplikasi dan info terkait akan dihapus.
+Paket tidak valid.
+Penghapusan instalan dibatalkan.
+Program penghapus berakhir dengan kode
+. Coba "Hapus paksa" di Universal Store.
+Cari aplikasi
+Nama (A ke Z)
+Ukuran (terbesar dulu)
+1 aplikasi ditemukan
+aplikasi ditemukan
+Aplikasi bisa dimulai saat Anda masuk. Perubahan berlaku saat masuk berikutnya.
+Membaca startup...
+Folder Startup
+Tidak ada aplikasi yang dimulai bersama Windows.
+Aplikasi Store saat startup
+Administrator
+Pengguna standar
+Masuk dengan akun Microsoft
+Menautkan komputer ini ke akun Anda
+Mendaftar pengguna...
+Anda
+Tambah atau hapus akun
+Pengguna dan grup lokal
+Manajemen lanjutan
+Zona waktu
+Wilayah:
+Ubah tanggal dan waktu
+Ubah
+Gunakan format hari/bulan/tahun dan jam:menit.
+Atur waktu otomatis
+Atur tanggal dan waktu secara manual
+Sinkronkan sekarang
+Server:
+Tidak dapat menyinkronkan. Periksa internet.
+Jam disinkronkan.
+Atur zona waktu otomatis
+Memakai lokasi perangkat
+Tampilkan waktu dan tanggal di baki sistem
+Bahasa tampilan Windows
+Bahasa pilihan
+Tambah bahasa
+Paket bahasa, keyboard, dan ucapan
+Wilayah
+Negara atau wilayah
+Format regional
+Ubah format tanggal, waktu, dan angka
+Panel Wilayah klasik
+Penglihatan
+Pendengaran
+Interaksi
+Pratinjau ukuran teks
+Seret sampai pratinjau mudah dibaca, lalu terapkan
+Disimpan. Beberapa aplikasi baru berubah setelah keluar dan masuk lagi.
+Selalu tampilkan bilah gulir
+Jadikan beberapa latar jendela transparan
+Efek animasi
+Tutup pemberitahuan setelah jangka waktu ini
+5 detik
+7 detik
+15 detik
+30 detik
+1 menit
+5 menit
+Ketebalan kursor teks
+Indikator kursor teks
+Warna dan ukuran indikator
+Windows + tanda tambah untuk menyalakan, Windows + Esc untuk mematikan
+Kenaikan zoom
+Dipasang
+Layar penuh
+Lensa
+Balikkan warna
+Audio mono
+Menggabungkan saluran kiri dan kanan. Berlaku untuk aplikasi yang dibuka setelahnya.
+Kedipkan layar saat ada pemberitahuan audio
+Bilah judul jendela aktif
+Jendela aktif
+Windows menolak pembacaan.
+Tombol lekat
+Tekan satu tombol sekaligus untuk pintasan
+Pintasan: tekan Shift lima kali
+Tombol filter
+Abaikan penekanan berulang
+Pintasan: tahan Shift kanan 8 detik
+Tombol alih
+Putar suara saat menekan Caps Lock, Num Lock, dan Scroll Lock
+Pintasan: tahan Num Lock 5 detik
+Keyboard di layar dan pintasan
+Garis bawahi tombol akses
+Tampilkan meski tanpa menekan Alt
+Gunakan Print Screen untuk membuka tangkapan layar
+Gunakan papan angka untuk menggerakkan penunjuk
+Lokasi
+Siapa yang bisa tahu lokasi Anda
+Kamera
+Aplikasi yang bisa memakai kamera
+Mikrofon
+Aplikasi yang bisa memakai mikrofon
+Aktivasi suara
+Aplikasi yang mendengarkan kata kunci
+Akses pemberitahuan
+Siapa yang bisa membaca pemberitahuan Anda
+Info akun
+Nama, foto, dan data akun lain
+Kontak
+Kalender
+Panggilan telepon
+Riwayat panggilan
+Email
+Tugas
+Perpesanan
+Radio
+Menyalakan dan mematikan Wi-Fi dan Bluetooth
+Perangkat lain
+Perangkat nirkabel yang belum dipasangkan
+Diagnostik aplikasi
+Folder Unduhan
+Pustaka musik
+Sistem file
+Akses ke semua file Anda
+Batas tangkapan layar
+Tangkapan layar dan perekaman layar
+Pembuatan teks dan gambar
+Keamanan
+Izin Windows
+Izin aplikasi
+Windows ini hanya mengatur izin ini lewat halamannya sendiri
+Berlaku untuk semua pengguna komputer ini
+Izinkan aplikasi memakai fitur ini
+Pilih tiap aplikasi di bawah
+Tidak ada aplikasi Store yang meminta izin ini.
+Izinkan aplikasi desktop memakai fitur ini
+Belum ada aplikasi yang memakainya
+Izinkan aplikasi menampilkan iklan yang dipersonalisasi
+Memakai ID iklan Anda
+Izinkan situs web mengakses daftar bahasa saya
+Untuk menampilkan konten lokal
+Izinkan Windows melacak peluncuran aplikasi
+Meningkatkan menu Mulai dan pencarian
+Tampilkan konten yang disarankan di Pengaturan
+Tampilkan pemberitahuan di Pengaturan
+Kirim data diagnostik opsional
+Jika nonaktif, Windows hanya mengirim data wajib
+Pengalaman yang disesuaikan
+Pakai data diagnostik untuk tips, iklan, dan rekomendasi
+Frekuensi umpan balik
+Windows meminta umpan balik saya
+Otomatis
+Hapus data diagnostik
+Lihat keamanan dan kesehatan perangkat
+Buka Keamanan Windows
+Area perlindungan
+Memeriksa antivirus...
+Antivirus:
+Aktif dan terbaru
+Aktif, definisi usang
+Tidak ada antivirus terdaftar di komputer ini.
+Tidak dapat memeriksa antivirus.
+Perlindungan virus & ancaman
+Firewall & perlindungan jaringan
+Kontrol aplikasi & browser
+Keamanan perangkat
+Layanan dinonaktifkan
+Dijeda
+Perlu mulai ulang
+Lihat pembaruan
+Layanan Windows Update dinonaktifkan di komputer ini.
+Tidak dapat menjangkau server Windows Update. Periksa internet.
+Windows Update gagal (0x
+dari
+Mengunduh
+Tidak ada pembaruan yang bisa diinstal.
+pembaruan gagal. Lihat riwayat.
+Sedang bekerja...
+Anda bisa terus memakai komputer
+Windows Update dinonaktifkan
+Layanan pembaruan dimatikan di komputer ini
+Aktifkan layanan
+Pembaruan dijeda
+Pembaruan dilanjutkan pada
+Lanjutkan pembaruan
+Komputer perlu dimulai ulang untuk menyelesaikan pembaruan
+Simpan pekerjaan Anda sebelum melanjutkan.
+Periksa pembaruan
+Anda sudah menggunakan versi terbaru
+Pembaruan tersedia
+Baru saja diperiksa
+Unduh & instal semua
+Periksa pembaruan
+Memeriksa pembaruan...
+Opsional
+Disarankan
+· hingga
+Opsi lainnya
+Dapatkan pembaruan terbaru segera setelah tersedia
+Jeda pembaruan
+Jangan jeda
+1 minggu
+2 minggu
+3 minggu
+4 minggu
+5 minggu
+Program Windows Insider
+Dapatkan versi pratinjau Windows
+Menyiapkan...
+Pembaruan terinstal. Mulai ulang untuk menyelesaikan.
+Pembaruan terinstal.
+Membaca riwayat...
+Berhasil diinstal pada
+Berlangsung sejak
+Gagal pada
+Tidak ada pembaruan yang tercatat.
+Hapus instalan pembaruan
+Terima pembaruan untuk produk Microsoft lain
+Bersama pembaruan Windows
+Jadikan saya terbaru
+Mulai ulang sesegera mungkin, bahkan saat jam aktif
+Unduh pembaruan lewat koneksi terukur
+Mungkin dikenai biaya data
+Beri tahu saya saat perlu mulai ulang
+Jam aktif bisa berlangsung 1 sampai 18 jam.
+Jam aktif
+Komputer tidak akan mulai ulang sendiri pada periode ini
+Akhir
+Pembaruan opsional
+Driver dan fitur
+Pengoptimalan Pengiriman
+Unduh dari komputer lain
+Minimalkan
+Maksimalkan
+Alamat
+Item
+Cari pengaturan
+Akun Anda
+Bilah tugas, Mulai, file, tembus cahaya, dan mulai bersama Windows
+Perbarui sekarang
+Unduhan
+Hapus instalan?
+Terminal
+Internet
+Tanda tangan
+Percayai tanda tangan program ini
+Menambahkan sertifikat pembuat ke otoritas tepercaya komputer ini. Namanya akan muncul di permintaan administrator
+Perbarui Universal Store
+Instal Universal Store
+Cari, instal, perbarui, dan hapus aplikasi dari Winget, Chocolatey, Scoop, dan lainnya di satu tempat.
+Pintasan desktop
+Perbarui KShell UI
+Instal KShell UI
+Selalu buka sebagai administrator
+Menghapus Universal Store dari komputer ini. Aplikasi yang Anda instal dengannya tetap ada.
+Hapus Universal Store
+Pengaturan KShell UI
