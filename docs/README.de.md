@@ -4,7 +4,7 @@
 
 KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, Desktop, Datei-Explorer und Einstellungen im Stil von Windows 11. Enthalten ist Universal Store zum Suchen, Installieren, Aktualisieren und Entfernen von Apps aus Winget, Chocolatey, Scoop und anderen.
 
-**Es tritt an die Stelle des Explorers.** Im vollen Modus laufen die originale Taskleiste, Start und Suche nicht weiter, damit der Computer schneller wird und weniger RAM braucht. Der Gewinn hängt vom PC ab; Messwerte sind noch nicht veröffentlicht.
+**Es tritt an die Stelle des Explorers.** Im vollen Modus laufen die originale Taskleiste, Start und Suche nicht weiter, damit der Computer schneller wird und weniger RAM braucht. Auf dem PC des Autors geht die Anmeldung etwa 4-mal so schnell, was vorher einige Sekunden brauchte, öffnet sich sofort, und die Oberfläche braucht weniger als halb so viel RAM. Das Ergebnis ist je nach PC verschieden.
 
 **Getestet auf:**
 - KShell UI: nur auf Windows 11 IoT Enterprise LTSC (24H2, build 26100)

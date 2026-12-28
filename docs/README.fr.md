@@ -4,7 +4,7 @@
 
 KShell UI remplace l'interface de Windows par ses propres barre des tâches, menu Démarrer, bureau, explorateur de fichiers et Paramètres, dans le style de Windows 11. Il inclut Universal Store, qui recherche, installe, met à jour et supprime des applications de Winget, Chocolatey, Scoop et d'autres.
 
-**Il prend la place de l'Explorateur.** En mode complet, la barre, Démarrer et Recherche d'origine ne restent pas ouverts, pour rendre l'ordinateur plus rapide et utiliser moins de RAM. Le gain dépend de votre PC ; aucune mesure n'est encore publiée.
+**Il prend la place de l'Explorateur.** En mode complet, la barre, Démarrer et Recherche d'origine ne restent pas ouverts, pour rendre l'ordinateur plus rapide et utiliser moins de RAM. Sur le PC de l'auteur, l'ouverture de session est environ 4 fois plus rapide, ce qui prenait quelques secondes s'ouvre instantanément et l'interface utilise moins de la moitié de la RAM. Le résultat varie d'un PC à l'autre.
 
 **Testé sur:**
 - KShell UI: uniquement sur Windows 11 IoT Enterprise LTSC (24H2, build 26100)

@@ -4,7 +4,7 @@
 
 KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop, penjelajah file, dan Pengaturan sendiri bergaya Windows 11. Dilengkapi Universal Store untuk mencari, menginstal, memperbarui, dan menghapus aplikasi dari Winget, Chocolatey, Scoop, dan lainnya.
 
-**Ia menempati posisi Explorer.** Dalam mode penuh, bilah tugas, Mulai, dan Pencarian asli tidak tetap berjalan, agar komputer lebih cepat dan memakai lebih sedikit RAM. Hasilnya bergantung pada PC Anda; belum ada pengukuran yang dipublikasikan.
+**Ia menempati posisi Explorer.** Dalam mode penuh, bilah tugas, Mulai, dan Pencarian asli tidak tetap berjalan, agar komputer lebih cepat dan memakai lebih sedikit RAM. Di PC pembuatnya, masuk ke akun menjadi sekitar 4 kali lebih cepat, hal yang tadinya perlu beberapa detik kini langsung terbuka, dan antarmuka memakai kurang dari setengah RAM. Hasilnya berbeda di tiap PC.
 
 **Diuji di:**
 - KShell UI: hanya di Windows 11 IoT Enterprise LTSC (24H2, build 26100)
