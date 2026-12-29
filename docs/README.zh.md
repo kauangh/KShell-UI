@@ -7,13 +7,15 @@ KShell UI 用自己的任务栏、开始菜单、桌面、文件资源管理器�
 **它取代资源管理器。** 在完整模式下，原来的任务栏、开始和搜索不会继续运行，目的是让电脑更快、占用更少内存。在作者的电脑上，登录速度约为原来的 4 倍，过去需要几秒才能打开的内容现在立即打开，界面占用的内存不到原来的一半。效果因电脑而异。
 
 **测试环境:**
-- KShell UI: 仅在 Windows 11 IoT Enterprise LTSC (24H2, build 26100) 上
-- Universal Store: 在 Windows 10 和同一 Windows 11 上
+- KShell UI: 在 Windows 10 IoT Enterprise LTSC (21H2, build 19044) 和 Windows 11 IoT Enterprise LTSC (24H2, build 26100) 上
+- Universal Store: 在同样的两个版本上
 
 ## 下载
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): 全部
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): 仅商店
+
+**安装完成后，请注销 Windows 并重新登录。** 只有这样，KShell UI 才能取代原来的界面。
 
 ## 重要
 

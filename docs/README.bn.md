@@ -7,13 +7,15 @@ KShell UI উইন্ডোজের ইন্টারফেসের বদ�
 **এটি Explorer-এর জায়গা নেয়।** পূর্ণ মোডে আসল টাস্কবার, স্টার্ট ও সার্চ চালু থাকে না, যাতে কম্পিউটার দ্রুত হয় ও কম RAM লাগে। লেখকের PC-তে সাইন-ইন প্রায় ৪ গুণ দ্রুত হয়েছে, যা খুলতে কয়েক সেকেন্ড লাগত তা এখন সঙ্গে সঙ্গে খোলে, আর ইন্টারফেস অর্ধেকেরও কম RAM নেয়। ফল PC ভেদে আলাদা হয়।
 
 **পরীক্ষিত:**
-- KShell UI: শুধু Windows 11 IoT Enterprise LTSC (24H2, build 26100)-এ
-- Universal Store: Windows 10 এবং ওই একই Windows 11-এ
+- KShell UI: Windows 10 IoT Enterprise LTSC (21H2, build 19044) এবং Windows 11 IoT Enterprise LTSC (24H2, build 26100)-এ
+- Universal Store: ওই একই দুটি সংস্করণে
 
 ## ডাউনলোড
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): সবকিছু
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): শুধু স্টোর
+
+**ইনস্টল করার পর Windows থেকে সাইন আউট করে আবার সাইন ইন করুন।** মূল ইন্টারফেসের জায়গায় KShell UI আসার জন্য এটি জরুরি।
 
 ## গুরুত্বপূর্ণ
 

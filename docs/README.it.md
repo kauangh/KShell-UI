@@ -7,13 +7,15 @@ KShell UI sostituisce l'interfaccia di Windows con barra delle applicazioni, men
 **Prende il posto di Esplora risorse.** In modalità completa la barra, Start e Cerca originali non restano aperti, per rendere il computer più veloce e usare meno RAM. Sul PC dell'autore l'accesso è circa 4 volte più veloce, ciò che richiedeva alcuni secondi si apre all'istante e l'interfaccia usa meno della metà della RAM. Il risultato varia da PC a PC.
 
 **Provato su:**
-- KShell UI: solo su Windows 11 IoT Enterprise LTSC (24H2, build 26100)
-- Universal Store: su Windows 10 e su quello stesso Windows 11
+- KShell UI: su Windows 10 IoT Enterprise LTSC (21H2, build 19044) e su Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: sulle stesse due versioni
 
 ## Scarica
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): tutto
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): solo lo store
+
+**Dopo l'installazione, esci dall'account di Windows e accedi di nuovo.** È necessario perché KShell UI sostituisca l'interfaccia originale.
 
 ## Importante
 

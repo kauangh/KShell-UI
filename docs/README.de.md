@@ -7,13 +7,15 @@ KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, D
 **Es tritt an die Stelle des Explorers.** Im vollen Modus laufen die originale Taskleiste, Start und Suche nicht weiter, damit der Computer schneller wird und weniger RAM braucht. Auf dem PC des Autors geht die Anmeldung etwa 4-mal so schnell, was vorher einige Sekunden brauchte, öffnet sich sofort, und die Oberfläche braucht weniger als halb so viel RAM. Das Ergebnis ist je nach PC verschieden.
 
 **Getestet auf:**
-- KShell UI: nur auf Windows 11 IoT Enterprise LTSC (24H2, build 26100)
-- Universal Store: auf Windows 10 und demselben Windows 11
+- KShell UI: auf Windows 10 IoT Enterprise LTSC (21H2, build 19044) und auf Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: auf denselben beiden Versionen
 
 ## Herunterladen
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): alles
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): nur der Store
+
+**Nach der Installation von Windows abmelden und wieder anmelden.** Das ist nötig, damit KShell UI die ursprüngliche Oberfläche ersetzt.
 
 ## Wichtig
 

@@ -7,13 +7,15 @@ KShell UI, Windows के इंटरफ़ेस की जगह अपना
 **यह Explorer की जगह लेता है।** पूरे मोड में मूल टास्कबार, स्टार्ट और खोज चलते नहीं रहते, ताकि कंप्यूटर तेज़ हो और कम RAM ले। लेखक के PC पर साइन-इन लगभग 4 गुना तेज़ हुआ, जो चीज़ें कुछ सेकंड में खुलती थीं वे तुरंत खुलती हैं, और इंटरफ़ेस आधे से भी कम RAM लेता है। नतीजा हर PC पर अलग हो सकता है।
 
 **परीक्षण:**
-- KShell UI: केवल Windows 11 IoT Enterprise LTSC (24H2, build 26100) पर
-- Universal Store: Windows 10 और उसी Windows 11 पर
+- KShell UI: Windows 10 IoT Enterprise LTSC (21H2, build 19044) और Windows 11 IoT Enterprise LTSC (24H2, build 26100) पर
+- Universal Store: इन्हीं दो संस्करणों पर
 
 ## डाउनलोड
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): सब कुछ
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): केवल स्टोर
+
+**इंस्टॉल करने के बाद Windows से साइन आउट करें और फिर से साइन इन करें।** KShell UI को मूल इंटरफ़ेस की जगह लेने के लिए यह ज़रूरी है।
 
 ## ज़रूरी
 

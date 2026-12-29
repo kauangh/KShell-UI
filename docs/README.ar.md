@@ -9,13 +9,15 @@
 **يحل محل Explorer.** في الوضع الكامل لا يبقى شريط المهام وابدأ والبحث الأصلية قيد التشغيل، ليصبح الكمبيوتر أسرع ويستهلك ذاكرة أقل. على كمبيوتر المؤلف أصبح تسجيل الدخول أسرع بنحو 4 مرات، وما كان يستغرق ثواني صار يفتح فورًا، وتستهلك الواجهة أقل من نصف الذاكرة. تختلف النتيجة من جهاز إلى آخر.
 
 **تم الاختبار على:**
-- KShell UI: فقط على Windows 11 IoT Enterprise LTSC (24H2, build 26100)
-- Universal Store: على Windows 10 وعلى Windows 11 نفسه
+- KShell UI: على Windows 10 IoT Enterprise LTSC (21H2, build 19044) وعلى Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: على الإصدارين نفسيهما
 
 ## تنزيل
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): كل شيء
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): المتجر فقط
+
+**بعد التثبيت، سجّل الخروج من Windows ثم سجّل الدخول مرة أخرى.** هذا ضروري ليحل KShell UI محل الواجهة الأصلية.
 
 ## مهم
 

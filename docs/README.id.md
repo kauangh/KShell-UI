@@ -7,13 +7,15 @@ KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop
 **Ia menempati posisi Explorer.** Dalam mode penuh, bilah tugas, Mulai, dan Pencarian asli tidak tetap berjalan, agar komputer lebih cepat dan memakai lebih sedikit RAM. Di PC pembuatnya, masuk ke akun menjadi sekitar 4 kali lebih cepat, hal yang tadinya perlu beberapa detik kini langsung terbuka, dan antarmuka memakai kurang dari setengah RAM. Hasilnya berbeda di tiap PC.
 
 **Diuji di:**
-- KShell UI: hanya di Windows 11 IoT Enterprise LTSC (24H2, build 26100)
-- Universal Store: di Windows 10 dan Windows 11 yang sama
+- KShell UI: di Windows 10 IoT Enterprise LTSC (21H2, build 19044) dan Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: di dua versi yang sama
 
 ## Unduh
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): semuanya
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): hanya toko
+
+**Setelah menginstal, keluar dari akun Windows lalu masuk lagi.** Ini diperlukan agar KShell UI menggantikan antarmuka asli.
 
 ## Penting
 

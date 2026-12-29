@@ -7,13 +7,15 @@ KShell UI заменяет интерфейс Windows собственными �
 **Он работает вместо Проводника.** В полном режиме исходные панель, «Пуск» и «Поиск» не остаются запущенными, чтобы компьютер работал быстрее и расходовал меньше ОЗУ. На ПК автора вход в систему стал примерно в 4 раза быстрее, то, что открывалось несколько секунд, открывается мгновенно, а интерфейс занимает менее половины прежнего объёма ОЗУ. На других ПК результат может отличаться.
 
 **Проверено на:**
-- KShell UI: только на Windows 11 IoT Enterprise LTSC (24H2, build 26100)
-- Universal Store: на Windows 10 и на той же Windows 11
+- KShell UI: на Windows 10 IoT Enterprise LTSC (21H2, build 19044) и на Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: на тех же двух версиях
 
 ## Скачать
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): всё
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): только магазин
+
+**После установки выйдите из учётной записи Windows и войдите снова.** Это нужно, чтобы KShell UI заменил исходный интерфейс.
 
 ## Важно
 

@@ -7,13 +7,15 @@ KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 �
 **Explorer를 대신합니다.** 전체 모드에서는 원래 작업 표시줄, 시작, 검색이 계속 실행되지 않아 컴퓨터를 더 빠르게 하고 RAM을 덜 쓰도록 만들었습니다. 제작자의 PC에서는 로그인이 약 4배 빨라졌고, 몇 초 걸리던 것이 바로 열리며, 인터페이스의 RAM 사용량은 절반 아래로 줄었습니다. 결과는 PC마다 다릅니다.
 
 **테스트 환경:**
-- KShell UI: Windows 11 IoT Enterprise LTSC (24H2, build 26100)에서만
-- Universal Store: Windows 10과 위의 Windows 11
+- KShell UI: Windows 10 IoT Enterprise LTSC (21H2, build 19044) 및 Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: 위와 같은 두 버전
 
 ## 다운로드
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): 전체
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): 스토어만
+
+**설치 후 Windows에서 로그아웃했다가 다시 로그인하세요.** KShell UI가 원래 인터페이스를 대체하려면 필요합니다.
 
 ## 중요
 

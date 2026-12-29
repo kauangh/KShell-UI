@@ -7,14 +7,15 @@ KShell UI replaces the Windows interface with its own taskbar, Start menu, deskt
 **It takes the place of Explorer.** In full mode the original taskbar, Start and Search are not left running, to make the computer faster and use less RAM. On the author's PC, signing in became about 4 times faster, menus and windows that took a few seconds now open instantly, and the interface uses less than half the RAM. Results vary from PC to PC.
 
 **Tested on:**
-- KShell UI: only on Windows 11 IoT Enterprise LTSC (24H2, build 26100)
-- KShell UI on Windows 10: adapted for 21H2 (build 19044) since 2.9.0, not yet tested on a real computer
-- Universal Store: on Windows 10 and on that same Windows 11
+- KShell UI: on Windows 10 IoT Enterprise LTSC (21H2, build 19044) and Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- Universal Store: on the same two versions
 
 ## Download
 
 - [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): everything
 - [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): only the store
+
+**After installing, sign out of Windows and sign back in.** This is required for KShell UI to replace the original interface.
 
 ## Important
 
