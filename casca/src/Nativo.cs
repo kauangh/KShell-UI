@@ -81,9 +81,23 @@ namespace Config {
       bool alfa = false, cor = false; for (int i = 0; i < px.Length; i++) if (px[i] != 0) { cor = true; if ((i & 3) == 3) { alfa = true; break; } } if (!cor) return null; var s = BitmapSource.Create(b.larg, al, 96, 96, alfa ? PixelFormats.Pbgra32 : PixelFormats.Bgr32, null, px, b.larg * 4); s.Freeze(); return s;
     }
     public static ImageSource DeIcone(IntPtr h, bool destruir) { if (h == IntPtr.Zero) return null; try { var s = Imaging.CreateBitmapSourceFromHIcon(h, Int32Rect.Empty, BitmapSizeOptions.FromEmptyOptions()); s.Freeze(); return s; } catch { return null; } finally { if (destruir) DestroyIcon(h); } }
+    // Quando o programa só tem ícone pequeno, o Windows devolve esse ícone dentro de uma moldura: linha nas quatro bordas e vazio logo depois dela.
+    static bool Moldura(BitmapSource s) {
+      if (s.Format != PixelFormats.Pbgra32) return false; int w = s.PixelWidth, h = s.PixelHeight; if (w < 24 || h < 24) return false; var px = new byte[w * h * 4]; s.CopyPixels(px, w * 4, 0); Func<int, int, bool> cheio = (x, y) => px[(y * w + x) * 4 + 3] > 20;
+      Func<int, bool, double> menor = (d, linha) => { double r = linha ? 1 : 0; for (int l = 0; l < 4; l++) { int n = 0, tot = 0, lado = l < 2 ? w : h; for (int i = d; i < lado - d; i++, tot++) if (l == 0 && cheio(i, d) || l == 1 && cheio(i, h - 1 - d) || l == 2 && cheio(d, i) || l == 3 && cheio(w - 1 - d, i)) n++; r = linha ? Math.Min(r, n / (double)tot) : Math.Max(r, n / (double)tot); } return r; };
+      int k = Math.Max(4, w / 18); for (int d = 0; d < 3; d++) if (menor(d, true) > .85 && menor(d + k, false) < .3) return true; return false;
+    }
+    static ImageSource Pequeno(IImagem i, bool folga) {
+      IntPtr h; if (i.GetImage(new TAM { w = 48, h = 48 }, 4, out h) != 0 || h == IntPtr.Zero) return null; BitmapSource s; try { s = DeHBitmap(h); } finally { DeleteObject(h); } if (s == null || !folga) return s;
+      // Nas visões grandes sobra espaço em volta, para o ícone pequeno não ficar borrado.
+      int w = s.PixelWidth, a = s.PixelHeight, m = 16, w2 = w + 2 * m, a2 = a + 2 * m; if (s.Format != PixelFormats.Pbgra32) return s; var px = new byte[w * a * 4]; s.CopyPixels(px, w * 4, 0); var q = new byte[w2 * a2 * 4]; for (int y = 0; y < a; y++) Buffer.BlockCopy(px, y * w * 4, q, ((y + m) * w2 + m) * 4, w * 4); var r = BitmapSource.Create(w2, a2, 96, 96, PixelFormats.Pbgra32, null, q, w2 * 4); r.Freeze(); return r;
+    }
+#if TESTE
+    public static string ProvaMoldura() { Func<bool, bool, bool> f = (linha, meio) => { int n = 72; var b = new byte[n * n * 4]; for (int y = 0; y < n; y++) for (int x = 0; x < n; x++) if (linha && (x == 0 || y == 0 || x == n - 1 || y == n - 1) || meio && x > 11 && x < 60 && y > 11 && y < 60) b[(y * n + x) * 4 + 3] = 255; return Moldura(BitmapSource.Create(n, n, 96, 96, PixelFormats.Pbgra32, null, b, n * 4)); }; var c = new byte[72 * 72 * 4]; for (int i = 3; i < c.Length; i += 4) c[i] = 255; return "moldura=" + f(true, true) + " limpo=" + f(false, true) + " quadrado cheio=" + Moldura(BitmapSource.Create(72, 72, 96, 96, PixelFormats.Pbgra32, null, c, 288)); }
+#endif
     // miniatura = true tenta a prévia do conteúdo (fotos, vídeos); senão só o ícone.
     public static ImageSource Imagem(string parse, IntPtr pidl, int px, bool miniatura) {
-      try { var i = (pidl != IntPtr.Zero ? Item(pidl) : Item(parse)) as IImagem; if (i != null) { IntPtr h; if (i.GetImage(new TAM { w = px, h = px }, miniatura ? 0 : 4, out h) == 0 && h != IntPtr.Zero) try { var s = DeHBitmap(h); if (s != null) return s; } finally { DeleteObject(h); } } } catch { }
+      try { var i = (pidl != IntPtr.Zero ? Item(pidl) : Item(parse)) as IImagem; if (i != null) { IntPtr h; if (i.GetImage(new TAM { w = px, h = px }, miniatura ? 0 : 4, out h) == 0 && h != IntPtr.Zero) try { var s = DeHBitmap(h); if (s != null && px > 48 && Moldura(s)) s = Pequeno(i, miniatura) as BitmapSource ?? s; if (s != null) return s; } finally { DeleteObject(h); } } } catch { }
       if (parse == null) return null; var n = new INFO(); SHGetFileInfo(parse, 0, ref n, Marshal.SizeOf(n), 0x100); return DeIcone(n.h, true);
     }
     public static ImageSource PorExtensao(string ext, bool pasta) { var n = new INFO(); SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x110); return DeIcone(n.h, true); }

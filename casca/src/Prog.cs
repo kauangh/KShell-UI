@@ -28,7 +28,11 @@ namespace Config {
     [STAThread]
     static int Main(string[] a) {
       AppDomain.CurrentDomain.UnhandledException += (o, e) => Dados.Erro(e.ExceptionObject as Exception ?? new Exception("erro")); string m = a.Length > 0 ? a[0].ToLower() : "";
-      if (m == "/restaurar") return Restaurar(); if (m == "/escolher") { try { return a.Length > 2 ? Janela.Escolher(a[1], a[2]) : 2; } catch (Exception e) { Dados.Erro(e); return 2; } } if (m == "/pasta") return Pasta(a.Length > 1 ? a[1] : null); if (m == "/arquivos") return Janela.Rodar(a.Length > 1 ? a[1] : null, a.Length > 2 ? a[2] : null, false); if (m == "/barra") { Completo = a.Length > 1 && a[1] == "completo"; return Interface(); } if (m == "/mesa") return Mesa.Rodar(); if (m == "/casca" || m == "/ajudante") return Ajudar(m == "/casca");
+      if (m == "/restaurar") return Restaurar(); 
+#if TESTE
+      if (m == "/moldura") { File.WriteAllText(@"C:\moldura.txt", Sh.ProvaMoldura()); return 0; }
+#endif
+      if (m == "/escolher") { try { return a.Length > 2 ? Janela.Escolher(a[1], a[2]) : 2; } catch (Exception e) { Dados.Erro(e); return 2; } } if (m == "/pasta") return Pasta(a.Length > 1 ? a[1] : null); if (m == "/arquivos") return Janela.Rodar(a.Length > 1 ? a[1] : null, a.Length > 2 ? a[2] : null, false); if (m == "/barra") { Completo = a.Length > 1 && a[1] == "completo"; return Interface(); } if (m == "/mesa") return Mesa.Rodar(); if (m == "/casca" || m == "/ajudante") return Ajudar(m == "/casca");
       // Aberta sem administrador: passa a vez para a tarefa, que já tem a permissão e não pergunta.
       if (!Casca.Admin && !Casca.Rodando && Casca.TemTarefa && Casca.RodarTarefa()) return 0; return Vigiar(SemExplorer);
     }
