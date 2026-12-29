@@ -31,6 +31,7 @@ namespace Config {
 
       p.Secao("Arquivos");
       p.Chave("E838", "Abrir pastas no explorador da interface", "Ao abrir uma pasta ou unidade pela área de trabalho ou por outros programas", Casca.Pastas, v => Casca.Pastas = v);
+      p.Chave("E8E5", "Usar nas janelas de abrir e salvar", "Os outros programas escolhem arquivos por aqui. Desligue se algum deles tiver problema", Casca.Dialogo, v => Casca.Dialogo = v);
       Es(p, "E8FD", "Exibição das pastas", null, "arqmodo", "Detalhes", new[] { "Detalhes", "Blocos", "Ícones grandes", "Ícones extra grandes" }, new[] { /*~*/"Detalhes", /*~*/"Blocos", "Grandes", "Enormes" }, false);
 
       p.Secao("Ao entrar no Windows");

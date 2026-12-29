@@ -1328,3 +1328,13 @@ Immer als Administrator öffnen
 Entfernt Universal Store von diesem Computer. Die damit installierten Apps bleiben erhalten.
 Universal Store entfernen
 KShell UI-Einstellungen
+Ordner auswählen
+Speichern unter
+Ordner:
+Name:
+Ersetzen
+Datei ersetzen?
+In diesem Ordner gibt es bereits eine Datei mit diesem Namen.
+Der Name enthält Zeichen, die Windows nicht akzeptiert.
+In Öffnen- und Speichern-Fenstern verwenden
+Andere Programme wählen Dateien hier aus. Bei Problemen mit einem davon ausschalten

@@ -1328,3 +1328,13 @@ Selalu buka sebagai administrator
 Menghapus Universal Store dari komputer ini. Aplikasi yang Anda instal dengannya tetap ada.
 Hapus Universal Store
 Pengaturan KShell UI
+Pilih folder
+Simpan sebagai
+Folder:
+Nama:
+Ganti
+Ganti file?
+File dengan nama ini sudah ada di folder ini.
+Nama berisi karakter yang tidak diterima Windows.
+Gunakan di jendela buka dan simpan
+Program lain memilih file di sini. Matikan jika salah satunya bermasalah

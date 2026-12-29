@@ -5,7 +5,7 @@ out=sys.argv[1]; os.makedirs(out,exist_ok=True)
 for f in glob.glob(out+'/*.cs'): os.remove(f)
 for f in sys.argv[2:]:
     s=open(f,encoding='utf-8-sig').read(); r=[];p=0
-    if not f.endswith(('Textos.cs','Elevar.cs')):
+    if not f.endswith(('Textos.cs','Elevar.cs','Escolher.cs')):
         for a,b,t in achar(s): r.append(s[p:a]+('Tx.P(' if '|' in t else 'Tx.G(')+s[a:b]+')'); p=b
     open(out+'/'+os.path.basename(f),'w').write(''.join(r)+s[p:])
 D=os.path.dirname(os.path.abspath(__file__))+'/'

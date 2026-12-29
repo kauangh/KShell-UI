@@ -1328,3 +1328,13 @@ Abrir sempre como administrador
 Remove a Universal Store deste computador. Os programas que você instalou por ela continuam.
 Remover a Universal Store
 Configurações do KShell UI
+Selecionar pasta
+Salvar como
+Pasta:
+Nome:
+Substituir
+Substituir o arquivo?
+Já existe um arquivo com este nome nesta pasta.
+O nome tem caracteres que o Windows não aceita.
+Usar nas janelas de abrir e salvar
+Os outros programas escolhem arquivos por aqui. Desligue se algum deles tiver problema

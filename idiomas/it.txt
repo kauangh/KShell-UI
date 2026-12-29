@@ -1328,3 +1328,13 @@ Apri sempre come amministratore
 Rimuove Universal Store da questo computer. Le app installate con lo store restano.
 Rimuovi Universal Store
 Impostazioni di KShell UI
+Seleziona cartella
+Salva con nome
+Cartella:
+Nome:
+Sostituisci
+Sostituire il file?
+In questa cartella esiste già un file con questo nome.
+Il nome contiene caratteri che Windows non accetta.
+Usa nelle finestre Apri e Salva
+Gli altri programmi scelgono i file da qui. Disattiva se uno di essi ha problemi

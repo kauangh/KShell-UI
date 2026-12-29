@@ -14,7 +14,7 @@ using System.Windows.Media.Imaging;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("KShell UI Setup")]
-[assembly: AssemblyVersion("2.6.2.0")]
+[assembly: AssemblyVersion("2.7.0.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace Config {
@@ -47,6 +47,8 @@ namespace Config {
     public static bool Instalado { get { return Reg.Texto(@"HKLM\" + Uni, "DisplayName") != ""; } }
 
     public static void Fechar() { for (int v = 0; v < 5; v++) { int n = 0; foreach (var x in Procs) foreach (var p in Process.GetProcessesByName(x)) try { n++; p.Kill(); p.WaitForExit(3000); } catch { } if (n == 0) return; Thread.Sleep(300); } }
+    // A peça pode estar em uso por um programa aberto: sai no próximo reinício.
+    [DllImport("kernel32.dll", CharSet = CharSet.Unicode)] static extern bool MoveFileEx(string de, string para, int op); static void AoReiniciar(string c) { MoveFileEx(c, null, 4); }
     static void Extrair(string n, string nome = null) {
       Directory.CreateDirectory(Dir); string d = Path.Combine(Dir, nome ?? n); foreach (var v in Directory.GetFiles(Dir, "*.velho")) Apagar(v); if (nome != null && File.Exists(d)) try { File.Move(d, d + DateTime.Now.Ticks + ".velho"); } catch { } for (int i = 0; ; i++) try { using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream(n)) using (var f = File.Create(d)) s.CopyTo(f); return; } catch (IOException) { if (i >= 8) throw new Falha("O arquivo " + n + " está em uso. Feche o programa e tente de novo."); Thread.Sleep(400); }
     }
@@ -58,7 +60,7 @@ namespace Config {
     public static void Arquivos() { Extrair("UniversalStore.exe"); if (Junto) return; var eu = Assembly.GetExecutingAssembly().Location; if (!string.Equals(eu, Tirar, StringComparison.OrdinalIgnoreCase)) File.Copy(eu, Tirar, true); Migrar(); }
 #else
     public static void Arquivos(Escolhas e) {
-      if (e.Interface) { Extrair("Interface.exe"); Extrair("Interface.exe", "InterfaceShell.exe"); } Extrair("Configuracoes.exe"); if (e.Store) Extrair("UniversalStore.exe");
+      if (e.Interface) { Extrair("Interface.exe"); Extrair("Interface.exe", "InterfaceShell.exe"); foreach (var d in new[] { "Dialogo64.dll", "Dialogo32.dll" }) Extrair(d, d); } Extrair("Configuracoes.exe"); if (e.Store) Extrair("UniversalStore.exe");
       var eu = Assembly.GetExecutingAssembly().Location; if (!string.Equals(eu, Tirar, StringComparison.OrdinalIgnoreCase)) File.Copy(eu, Tirar, true);
       foreach (var n in new[] { "Interface.exe", "Configuracoes.exe" }) Apagar(Path.Combine(Casca.DirAntigo, n)); PastaVazia(Casca.DirAntigo);
       if (!e.Store) return; foreach (var n in new[] { "UniversalStore.exe", "catalogo.json", "Desinstalar.exe" }) Apagar(Path.Combine(Casca.SoLoja, n)); PastaVazia(Casca.SoLoja); try { Registry.LocalMachine.DeleteSubKeyTree(UniLoja, false); } catch { }
@@ -70,20 +72,20 @@ namespace Config {
     }
 #if SOLOJA
     public static void CriarAtalhos(bool mesa) {
-      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "2.6.2"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
+      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "2.7.0"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
     }
 #else
     // Os atalhos podem ter sido criados em outro idioma.
     static void TirarAtalhos() { var l = new List<string>(Atalhos); l.AddRange(Nomes_Antigos); foreach (var a in l) if (!TemSoLoja || !a.StartsWith("Universal Store")) foreach (var t in new List<string>(Tx.Todas(a.Split('|')[0]))) Apagar(Path.Combine(Menu, t + ".lnk"), Path.Combine(Mesa, t + ".lnk")); }
     public static void CriarAtalhos(Escolhas e) {
       TirarAtalhos(); foreach (var a in Atalhos) { var p = a.Split('|'); p[0] = Tx.G(p[0]); bool tem = p[1] == "Interface.exe" ? e.Interface : p[1] != "UniversalStore.exe" || e.Store; if (!tem) continue; Atalho(Menu, p); if (e.Mesa && p[3] == "1") Atalho(Mesa, p); }
-      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|2.6.2", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
+      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|2.7.0", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
     }
 #endif
 #if SOLOJA
 #else
     public static void Entrada(Escolhas e) {
-      Casca.ComWindows = e.Interface && e.Iniciar; Casca.Substitui = e.Interface && e.Inteiro; if (e.Interface) Casca.Por("inteiro", e.Inteiro ? 1 : 0); Casca.Pastas = e.Interface && (e.Pastas || e.Inteiro); bool b = e.Interface && e.Bloquear; Casca.Por("bloquear", b ? 1 : 0); Casca.LimparAntigo(); Casca.LimparCompat(); if (!b) Casca.Bloquear(false);
+      Casca.ComWindows = e.Interface && e.Iniciar; Casca.Substitui = e.Interface && e.Inteiro; if (e.Interface) Casca.Por("inteiro", e.Inteiro ? 1 : 0); Casca.Pastas = e.Interface && (e.Pastas || e.Inteiro); Casca.Dialogo = Casca.Pastas; bool b = e.Interface && e.Bloquear; Casca.Por("bloquear", b ? 1 : 0); Casca.LimparAntigo(); Casca.LimparCompat(); if (!b) Casca.Bloquear(false);
     }
 #endif
     // Certificado de quem fez, só para assinar programas. Entra nas autoridades confiáveis na instalação e sai na desinstalação.
@@ -111,7 +113,7 @@ namespace Config {
     public static void Remover() {
       Casca.ApagarTarefa(); Casca.LimparCompat(); Casca.LimparAntigo(); Casca.Substitui = false; Casca.Pastas = false; if (TemSoLoja) Casca.TarefaDaLoja(Path.Combine(Casca.SoLoja, "UniversalStore.exe")); else Confiar(false); Casca.Por("bloquear", 0); Fechar(); Casca.Bloquear(false); Casca.MostrarBarraOriginal();
       TirarAtalhos();
-      foreach (var p in Process.GetProcessesByName("InterfaceShell")) try { p.Kill(); p.WaitForExit(2000); } catch { } foreach (var n in new[] { "Interface.exe", "InterfaceShell.exe", "Configuracoes.exe", "UniversalStore.exe", "catalogo.json" }) Apagar(Path.Combine(Dir, n)); foreach (var v in Directory.GetFiles(Dir, "*.velho")) Apagar(v); if (Process.GetProcessesByName("explorer").Length == 0) Process.Start("explorer.exe"); try { Registry.LocalMachine.DeleteSubKeyTree(Uni, false); } catch { }
+      foreach (var p in Process.GetProcessesByName("InterfaceShell")) try { p.Kill(); p.WaitForExit(2000); } catch { } foreach (var n in new[] { "Interface.exe", "InterfaceShell.exe", "Configuracoes.exe", "UniversalStore.exe", "catalogo.json" }) Apagar(Path.Combine(Dir, n)); Casca.Dialogo = false; foreach (var n in new[] { "Dialogo64.dll", "Dialogo32.dll" }) { var c = Path.Combine(Dir, n); if (File.Exists(c)) try { File.Delete(c); } catch { AoReiniciar(c); } } foreach (var v in Directory.GetFiles(Dir, "*.velho")) Apagar(v); if (Process.GetProcessesByName("explorer").Length == 0) Process.Start("explorer.exe"); try { Registry.LocalMachine.DeleteSubKeyTree(Uni, false); } catch { }
 Removido = true;
     }
 #endif

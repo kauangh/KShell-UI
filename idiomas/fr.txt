@@ -1328,3 +1328,13 @@ Toujours ouvrir en tant qu'administrateur
 Supprime Universal Store de cet ordinateur. Les applications installées avec elle sont conservées.
 Supprimer Universal Store
 Paramètres de KShell UI
+Sélectionner un dossier
+Enregistrer sous
+Dossier :
+Nom :
+Remplacer
+Remplacer le fichier ?
+Un fichier portant ce nom existe déjà dans ce dossier.
+Le nom contient des caractères que Windows n'accepte pas.
+Utiliser dans les fenêtres d'ouverture et d'enregistrement
+Les autres programmes choisissent leurs fichiers ici. Désactivez si l'un d'eux a un problème

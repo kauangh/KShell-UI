@@ -103,6 +103,13 @@ namespace Config {
 
     // ---- pastas abrem no explorador da interface
     const string Verbo = "abrirInterface"; static readonly string[] Classes = { "Directory", "Drive" };
+    // Janelas de abrir e salvar dos outros programas. Vale só para esta conta e some ao desligar.
+    static readonly string[] Dialogos = { "{DC1C5A9C-E88A-4DDE-A5A1-60F82A20AEF7}", "{C0B4E2F3-BA21-4773-8DBA-335EC946EB8B}" };
+    static IEnumerable<string[]> ChavesDialogo() { foreach (var d in Dialogos) { yield return new[] { @"Software\Classes\CLSID\" + d, "Dialogo64.dll" }; yield return new[] { @"Software\Classes\WOW6432Node\CLSID\" + d, "Dialogo32.dll" }; } }
+    public static bool Dialogo {
+      get { return Reg.Texto(@"HKCU\Software\Classes\CLSID\" + Dialogos[0] + @"\InprocServer32", "").EndsWith("Dialogo64.dll", StringComparison.OrdinalIgnoreCase); }
+      set { foreach (var c in ChavesDialogo()) { string k = c[0] + @"\InprocServer32"; if (value) { string dll = Path.Combine(Dir, c[1]); if (!File.Exists(dll)) continue; using (var r = Registry.CurrentUser.CreateSubKey(k)) { r.SetValue("", dll); r.SetValue("ThreadingModel", "Apartment"); } } else { bool nossa; using (var r = Registry.CurrentUser.OpenSubKey(k)) nossa = r != null && (r.GetValue("") as string ?? "").EndsWith(c[1], StringComparison.OrdinalIgnoreCase); if (nossa) Registry.CurrentUser.DeleteSubKeyTree(c[0], false); } } }
+    }
     public static bool Pastas {
       get { return Reg.Texto(@"HKCU\Software\Classes\Directory\shell", "") == Verbo; }
       set {

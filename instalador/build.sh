@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"; mkdir -p build
 (cd ../config && D="$D" O=Configuracoes ./build.sh); (cd ../casca && D="$D" O=Interface ./build.sh); (cd ../unistore && D="$D" ./build.sh)
-../assinatura/assinar.sh ../config/build/Configuracoes.exe ../casca/build/Interface.exe ../unistore/build/UniversalStore.exe
+../assinatura/assinar.sh ../config/build/Configuracoes.exe ../casca/build/Interface.exe ../unistore/build/UniversalStore.exe ../casca/build/Dialogo64.dll ../casca/build/Dialogo32.dll
 W=${WPF_GAC:-/tmp/wp3/drive_c/windows/mono/mono-2.0/lib/mono/gac}
 R=""; for a in PresentationFramework PresentationCore WindowsBase System.Xaml; do R="$R -r:$(find $W/$a -name $a.dll | head -1)"; done
 python3 ../idiomas/marcar.py build/src src/*.cs ../casca/src/Ui.cs ../config/src/Core.cs ../config/src/Casca.cs ../config/src/Textos.cs ../config/src/Elevar.cs
@@ -16,6 +16,6 @@ fazer() { # saída | nome | pasta do ícone | opções
    -resource:../assinatura/cert.cer,cert.cer $4 -out:build/$1 build/src/*.cs
   ../assinatura/assinar.sh build/$1
 }
-fazer KShell-UI-Setup.exe "KShell UI" res "-resource:../casca/build/Interface.exe,Interface.exe -resource:../config/build/Configuracoes.exe,Configuracoes.exe"
+fazer KShell-UI-Setup.exe "KShell UI" res "-resource:../casca/build/Interface.exe,Interface.exe -resource:../config/build/Configuracoes.exe,Configuracoes.exe -resource:../casca/build/Dialogo64.dll,Dialogo64.dll -resource:../casca/build/Dialogo32.dll,Dialogo32.dll"
 fazer Universal-Store-Setup.exe "Universal Store" ../unistore/res "-define:SOLOJA"
 ls -la build/*.exe

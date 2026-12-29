@@ -2,7 +2,7 @@
 
 The code is C# 7 (WPF, .NET Framework 4.7.2+). It is built on Linux with `mcs`.
 
-You need `mono-mcs`, `binutils-mingw-w64-x86-64`, `python3`, `osslsigncode` (only to sign) and the WPF reference assemblies from [Wine Mono](https://github.com/wine-mono/wine-mono).
+You need `mono-mcs`, `g++-mingw-w64-x86-64`, `g++-mingw-w64-i686`, `python3`, `osslsigncode` (only to sign) and the WPF reference assemblies from [Wine Mono](https://github.com/wine-mono/wine-mono).
 
 ```bash
 export WPF_GAC=/path/to/wine-mono/lib/mono/gac   # has PresentationFramework, PresentationCore, WindowsBase and System.Xaml

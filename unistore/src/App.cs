@@ -442,9 +442,8 @@ namespace UniversalStore
 
         async void InstalarArquivo()
         {
-            var d = new Microsoft.Win32.OpenFileDialog { Filter = "exe, msi, msix, appx|*.exe;*.msi;*.msix;*.msixbundle;*.appx;*.appxbundle" };
-            if (d.ShowDialog(w) != true) return;
-            var f = d.FileName; var nome = Path.GetFileName(f); var ext = Path.GetExtension(f).ToLowerInvariant();
+            var fs = Config.Escolher.Arquivos(w, "exe, msi, msix, appx|*.exe;*.msi;*.msix;*.msixbundle;*.appx;*.appxbundle"); if (fs == null) return;
+            var f = fs[0]; var nome = Path.GetFileName(f); var ext = Path.GetExtension(f).ToLowerInvariant();
             if (Opcoes.Riscos && !await Perguntar(T.G("q_file", nome), T.G("q_file_t"), T.G("btn_install"))) return;
             Por(new Op
             {

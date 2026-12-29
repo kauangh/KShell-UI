@@ -1328,3 +1328,13 @@ Abrir siempre como administrador
 Quita Universal Store de este equipo. Las aplicaciones que instalaste con ella se conservan.
 Quitar Universal Store
 Configuración de KShell UI
+Seleccionar carpeta
+Guardar como
+Carpeta:
+Nombre:
+Reemplazar
+¿Reemplazar el archivo?
+Ya existe un archivo con este nombre en esta carpeta.
+El nombre tiene caracteres que Windows no acepta.
+Usar en las ventanas de abrir y guardar
+Los otros programas eligen archivos aquí. Desactívalo si alguno tiene problemas
