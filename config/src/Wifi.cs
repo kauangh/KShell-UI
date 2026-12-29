@@ -8,6 +8,31 @@ using System.Threading;
 namespace Config {
   class Rede { public string Nome = "", Perfil = ""; public byte[] Ssid = new byte[0]; public int Sinal, Auth, Cifra; public bool Segura, Conectada, Salva; public bool Empresa { get { return Auth == 3 || Auth == 6 || Auth == 8 || Auth == 11; } } }
 
+  // Permissão de localização. Desde o Windows 11 24H2 ela também decide quem vê as redes Wi-Fi, e gravar só no registro
+  // não basta: quem liga de verdade é o comando do próprio Windows.
+  static class Localizacao {
+    const string Cs = @"\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\", Pol = @"HKLM\SOFTWARE\Policies\Microsoft\Windows\LocationAndSensors";
+    public static bool Bloqueada { get { return Reg.Num(Pol, "DisableLocation") == 1; } }
+    public static void Desbloquear() { Reg.Apagar(Pol, "DisableLocation"); }
+    // 0 = o sistema nega, 2 = a pessoa negou, 3 = o Windows vai perguntar, 4 = liberado. Esta consulta não mostra nenhum pedido.
+    public static int Acesso() {
+      try { var t = WinRt.T("Windows.Security.Authorization.AppCapabilityAccess.AppCapability", "Windows.Security"); var c = t.GetMethod("Create").Invoke(null, new object[] { "wiFiControl" }); return Convert.ToInt32(t.GetMethod("CheckAccess").Invoke(c, null)); } catch (Exception) { }
+      foreach (var k in new[] { "HKLM" + Cs + "location", "HKCU" + Cs + "location", "HKCU" + Cs + @"location\NonPackaged" }) if (Reg.Texto(k, "Value", "Allow") != "Allow") return 0; return 4;
+    }
+    public static bool Ativa(string recurso) { return Reg.Texto("HKLM" + Cs + recurso, "Value", "Allow") == "Allow"; }
+    public static void Mudar(string recurso, bool on) {
+      string q = on ? "Allow" : "Deny", k = "HKLM" + Cs + recurso; Exec.Rodar(System.IO.Path.Combine(Environment.SystemDirectory, "SystemSettingsAdminFlows.exe"), "SetCamSystemGlobal " + recurso + (on ? " 1" : " 0"), 8000); if (Reg.Texto(k, "Value") != q) Reg.Gravar(k, "Value", q);
+    }
+    public static void Ligar() {
+      if (Bloqueada) throw new Falha("A Localização está bloqueada por uma política deste computador."); if (Reg.Num(@"HKLM\SYSTEM\CurrentControlSet\Services\lfsvc", "Start", 3) == 4) Exec.Rodar("sc.exe", "config lfsvc start= demand");
+      string u = "HKCU" + Cs + "location"; Mudar("location", true); Reg.Gravar(u, "Value", "Allow"); Reg.Gravar(u + @"\NonPackaged", "Value", "Allow"); foreach (var s in Reg.Subs(u + @"\NonPackaged")) if (s.IndexOf(@"#Program Files#Interface#", StringComparison.OrdinalIgnoreCase) >= 0 && Reg.Texto(u + @"\NonPackaged\" + s, "Value") == "Deny") Reg.Gravar(u + @"\NonPackaged\" + s, "Value", "Allow"); Exec.Rodar("sc.exe", "start lfsvc");
+      // O serviço guarda as permissões na memória; reiniciar faz ele ler de novo.
+      for (int i = 0; i < 12; i++) { int a = Acesso(); if (a == 4 || a == 3) return; if (i == 3) { Exec.Rodar("sc.exe", "stop camsvc"); Thread.Sleep(800); Exec.Rodar("sc.exe", "start camsvc"); } Thread.Sleep(400); }
+      throw new Falha("O Windows não deixou ligar a Localização.");
+    }
+    public static void Desligar() { Mudar("location", false); Reg.Gravar("HKCU" + Cs + "location", "Value", "Deny"); }
+  }
+
   static class Wifi {
     const string D = "wlanapi.dll";
     [DllImport(D)] static extern int WlanOpenHandle(int v, IntPtr r, out int n, out IntPtr h);
@@ -33,6 +58,28 @@ namespace Config {
       if (r == 1062) throw new Falha("O serviço de Wi-Fi do Windows (WlanSvc) está parado.");
       throw new Falha(new System.ComponentModel.Win32Exception(r).Message);
     }
+    // Falso quando pedir a lista faria o Windows negar ou mostrar o pedido de localização.
+    public static bool PodeVer {
+      get {
+#if TESTE
+        return !System.IO.File.Exists(@"C:\semlocal.txt");
+#else
+        return Reg.Num(@"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion", "CurrentBuildNumber", 0) < 25977 || Localizacao.Acesso() == 4;
+#endif
+      }
+    }
+    // Nome da rede conectada pela Central de Rede, que não depende da localização.
+    static string NomeNaCentral(Guid g) {
+      try { dynamic m = Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("DCB00C01-570F-4A9B-8D69-199FDBA5723B"))); string so = null; int n = 0; foreach (dynamic c in m.GetNetworkConnections()) { string nome = c.GetNetwork().GetName(); n++; so = nome; try { if (new Guid(c.GetAdapterId().ToString()) == g) return nome; } catch (Exception) { } } return n == 1 ? so : null; } catch (Exception) { return null; }
+    }
+    // Redes já salvas, para conectar sem ver as que estão por perto.
+    public static List<Rede> Salvas(Guid g) { string at = null;
+#if TESTE
+      at = "Casa_5G";
+#else
+      if (Ativa(g)) at = NomeNaCentral(g);
+#endif
+      var l = Perfis(g).ConvertAll(p => new Rede { Nome = p, Perfil = p, Salva = true, Segura = true, Sinal = 100, Conectada = p == at }); l.Sort((a, b) => a.Conectada != b.Conectada ? (a.Conectada ? -1 : 1) : string.Compare(a.Nome, b.Nome, StringComparison.CurrentCultureIgnoreCase)); return l; }
     static T Usar<T>(Func<IntPtr, T> f) { int v; IntPtr h; Ok(WlanOpenHandle(2, IntPtr.Zero, out v, out h)); try { return f(h); } finally { WlanCloseHandle(h, IntPtr.Zero); } }
 
     public static Guid? Placa(out string nome) {
@@ -65,7 +112,13 @@ namespace Config {
       });
     }
     public static string Atual(Guid g, out int sinal, out int mbps) {
-      int s = 0, m = 0;
+      int s = 0, m = 0; if (!PodeVer) { sinal = mbps = 0;
+#if TESTE
+        return "Casa_5G";
+#else
+        return Ativa(g) ? NomeNaCentral(g) : "";
+#endif
+      }
 #if TESTE
       sinal = 82; mbps = 866; return "Casa_5G";
 #else
@@ -132,7 +185,7 @@ namespace Config {
         if (novo) { int m; int e = WlanSetProfile(h, ref g, 0, MontarPerfil(r.Nome, r.Ssid, r.Auth, r.Cifra, senha, auto, oculta), null, true, IntPtr.Zero, out m); if (e != 0) throw new Falha(m != 0 ? "O Windows não aceitou os dados dessa rede. Confira a senha." : new System.ComponentModel.Win32Exception(e).Message); }
         var p = new PARAMS { modo = 0, perfil = perfil, tipo = 1 }; Ok(WlanConnect(h, ref g, ref p, IntPtr.Zero)); return 0;
       });
-      for (int i = 0; i < 40; i++) { Thread.Sleep(500); int s, v; var at = Atual(g, out s, out v); if (at == perfil || at == null && i > 8 && Ativa(g)) return; }
+      bool ve = PodeVer; for (int i = 0; i < 40; i++) { Thread.Sleep(500); int s, v; var at = ve ? Atual(g, out s, out v) : null; if (at == perfil || at == null && i > 8 && Ativa(g)) return; }
       if (novo) try { Esquecer(g, perfil); } catch { }
       throw new Falha("Não foi possível conectar a \"" + r.Nome + "\"." + (r.Segura ? " Confira a senha." : ""));
 #endif

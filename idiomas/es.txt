@@ -1338,3 +1338,13 @@ Ya existe un archivo con este nombre en esta carpeta.
 El nombre tiene caracteres que Windows no acepta.
 Usar en las ventanas de abrir y guardar
 Los otros programas eligen archivos aquí. Desactívalo si alguno tiene problemas
+Windows solo muestra las redes cercanas con la Ubicación activada. Para usar una red guardada no hace falta.
+Activar y mostrar redes
+La Ubicación está bloqueada por una directiva de este equipo.
+Windows no permitió activar la Ubicación.
+Redes guardadas
+Ver las redes cercanas
+Windows solo muestra esta lista con la Ubicación activada. Para usar una red guardada no hace falta.
+Ubicación bloqueada
+Un ajuste de este equipo mantiene desactivada la Ubicación. Quítalo solo si el equipo es tuyo
+Quitar bloqueo

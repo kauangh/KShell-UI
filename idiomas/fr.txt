@@ -1338,3 +1338,13 @@ Un fichier portant ce nom existe déjà dans ce dossier.
 Le nom contient des caractères que Windows n'accepte pas.
 Utiliser dans les fenêtres d'ouverture et d'enregistrement
 Les autres programmes choisissent leurs fichiers ici. Désactivez si l'un d'eux a un problème
+Windows n'affiche les réseaux à proximité que si la Localisation est activée. Elle n'est pas nécessaire pour un réseau enregistré.
+Activer et afficher les réseaux
+La Localisation est bloquée par une stratégie de cet ordinateur.
+Windows n'a pas permis d'activer la Localisation.
+Réseaux enregistrés
+Voir les réseaux à proximité
+Windows n'affiche cette liste que si la Localisation est activée. Elle n'est pas nécessaire pour un réseau enregistré.
+Localisation bloquée
+Un réglage de cet ordinateur garde la Localisation désactivée. Ne le supprimez que si l'ordinateur est à vous
+Supprimer le blocage

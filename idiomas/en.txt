@@ -1338,3 +1338,13 @@ A file with this name already exists in this folder.
 The name has characters that Windows does not accept.
 Use in open and save windows
 Other programs choose files here. Turn it off if one of them has problems
+Windows only shows nearby networks when Location is on. You don't need it to use a saved network.
+Turn on and show networks
+Location is blocked by a policy on this computer.
+Windows did not allow Location to be turned on.
+Saved networks
+See nearby networks
+Windows only shows this list when Location is on. You don't need it to use a saved network.
+Location blocked
+A setting on this computer keeps Location off. Only remove it if the computer is yours
+Remove block

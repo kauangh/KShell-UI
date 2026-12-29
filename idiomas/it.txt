@@ -1338,3 +1338,13 @@ In questa cartella esiste già un file con questo nome.
 Il nome contiene caratteri che Windows non accetta.
 Usa nelle finestre Apri e Salva
 Gli altri programmi scelgono i file da qui. Disattiva se uno di essi ha problemi
+Windows mostra le reti vicine solo con la Posizione attiva. Per usare una rete salvata non serve.
+Attiva e mostra le reti
+La Posizione è bloccata da un criterio di questo computer.
+Windows non ha consentito di attivare la Posizione.
+Reti salvate
+Vedi le reti vicine
+Windows mostra questo elenco solo con la Posizione attiva. Per usare una rete salvata non serve.
+Posizione bloccata
+Un'impostazione di questo computer tiene disattivata la Posizione. Rimuovila solo se il computer è tuo
+Rimuovi blocco

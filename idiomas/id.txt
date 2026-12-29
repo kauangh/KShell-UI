@@ -1338,3 +1338,13 @@ File dengan nama ini sudah ada di folder ini.
 Nama berisi karakter yang tidak diterima Windows.
 Gunakan di jendela buka dan simpan
 Program lain memilih file di sini. Matikan jika salah satunya bermasalah
+Windows hanya menampilkan jaringan terdekat jika Lokasi aktif. Untuk jaringan tersimpan, tidak perlu.
+Aktifkan dan tampilkan jaringan
+Lokasi diblokir oleh kebijakan di komputer ini.
+Windows tidak mengizinkan Lokasi diaktifkan.
+Jaringan tersimpan
+Lihat jaringan terdekat
+Windows hanya menampilkan daftar ini jika Lokasi aktif. Untuk jaringan tersimpan, tidak perlu.
+Lokasi diblokir
+Setelan di komputer ini membuat Lokasi tetap mati. Hapus hanya jika komputer ini milik Anda
+Hapus blokir

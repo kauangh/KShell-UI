@@ -1338,3 +1338,13 @@ In diesem Ordner gibt es bereits eine Datei mit diesem Namen.
 Der Name enthält Zeichen, die Windows nicht akzeptiert.
 In Öffnen- und Speichern-Fenstern verwenden
 Andere Programme wählen Dateien hier aus. Bei Problemen mit einem davon ausschalten
+Windows zeigt Netzwerke in der Nähe nur bei eingeschaltetem Standort. Für ein gespeichertes Netzwerk ist er nicht nötig.
+Einschalten und Netzwerke anzeigen
+Der Standort ist durch eine Richtlinie dieses Computers gesperrt.
+Windows hat das Einschalten des Standorts nicht zugelassen.
+Gespeicherte Netzwerke
+Netzwerke in der Nähe anzeigen
+Windows zeigt diese Liste nur bei eingeschaltetem Standort. Für ein gespeichertes Netzwerk ist er nicht nötig.
+Standort gesperrt
+Eine Einstellung dieses Computers hält den Standort ausgeschaltet. Nur entfernen, wenn es Ihr eigener ist
+Sperre entfernen

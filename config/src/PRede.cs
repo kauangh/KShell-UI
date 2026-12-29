@@ -34,15 +34,20 @@ namespace Config {
     }
     static void Propriedades(StackPanel c, Guid g) {
       int s, m; string w; try { w = Wifi.Atual(g, out s, out m); } catch { return; } if (string.IsNullOrEmpty(w)) return;
-      c.Children.Add(Ui.Expansor("E946", "Propriedades de " + w, "Sinal " + s + "%, " + m + " Mbps", null, k => { NetworkInterface n = null; foreach (var x in NetworkInterface.GetAllNetworkInterfaces()) if (x.Id.Trim('{', '}').Equals(g.ToString(), StringComparison.OrdinalIgnoreCase)) n = x; if (n != null) Detalhes(k, n); else k.Children.Add(Ui.Sub("Sem detalhes de IP", null, null)); }));
+      c.Children.Add(Ui.Expansor("E946", "Propriedades de " + w, s == 0 ? null : "Sinal " + s + "%, " + m + " Mbps", null, k => { NetworkInterface n = null; foreach (var x in NetworkInterface.GetAllNetworkInterfaces()) if (x.Id.Trim('{', '}').Equals(g.ToString(), StringComparison.OrdinalIgnoreCase)) n = x; if (n != null) Detalhes(k, n); else k.Children.Add(Ui.Sub("Sem detalhes de IP", null, null)); }));
     }
     static string Sinal(int s) { return s > 75 ? "E701" : s > 50 ? "E874" : s > 25 ? "E873" : "E872"; }
-    static void Redes(Pg p, StackPanel c, Guid g, bool procurar) {
+    static void Redes(Pg p, StackPanel c, Guid g, bool procurar, bool pedir = false) {
       c.Children.Clear(); c.Children.Add(Ui.Girando("Procurando redes..."));
-      Ui.Fundo(() => { if (procurar) { Wifi.Procurar(g); System.Threading.Thread.Sleep(2500); } return Wifi.Redes(g); }, l => {
-        if (!p.Viva) return; c.Children.Clear(); var d = new DockPanel(); var at = Ui.Botao("Atualizar", () => Redes(p, c, g, true)); at.Margin = new Thickness(0, 14, 0, 6); DockPanel.SetDock(at, Dock.Right); d.Children.Add(at); d.Children.Add(Ui.Secao("Redes disponíveis")); c.Children.Add(d); if (l.Count == 0) c.Children.Add(Ui.Aviso("Nenhuma rede por perto."));
+      bool ve = true; Ui.Fundo(() => { ve = pedir || Wifi.PodeVer; if (!ve) return Wifi.Salvas(g); if (procurar) { Wifi.Procurar(g); System.Threading.Thread.Sleep(2500); } return Wifi.Redes(g); }, l => {
+        if (!p.Viva) return; c.Children.Clear(); if (!ve) { SemLista(p, c, g, l); return; } var d = new DockPanel(); var at = Ui.Botao("Atualizar", () => Redes(p, c, g, true)); at.Margin = new Thickness(0, 14, 0, 6); DockPanel.SetDock(at, Dock.Right); d.Children.Add(at); d.Children.Add(Ui.Secao("Redes disponíveis")); c.Children.Add(d); if (l.Count == 0) c.Children.Add(Ui.Aviso("Nenhuma rede por perto."));
         foreach (var r in l) { var x = r; c.Children.Add(Ui.Expansor(Sinal(r.Sinal), r.Nome, (r.Conectada ? "Conectada, " : "") + (r.Segura ? "segura" : "aberta") + (r.Salva && !r.Conectada ? ", salva" : ""), null, k => Rede(p, k, c, g, x))); }
-      }, m => { if (!p.Viva) return; c.Children.Clear(); if (m == Wifi.SemLocal) c.Children.Add(Ui.Aviso("O Windows só mostra as redes Wi-Fi quando a Localização está ligada.", "Abrir Localização", () => App.Abrir(Mapa.Por("p_location")), "E81D")); else c.Children.Add(Ui.Aviso(m, "Tentar de novo", () => Redes(p, c, g, true), "E7BA")); });
+      }, m => { if (!p.Viva) return; c.Children.Clear(); if (m == Wifi.SemLocal) Ui.Fundo(() => Wifi.Salvas(g), l => { if (p.Viva) { c.Children.Clear(); SemLista(p, c, g, l); } }, z => { }); else c.Children.Add(Ui.Aviso(m, "Tentar de novo", () => Redes(p, c, g, true), "E7BA")); });
+    }
+    // Sem a localização: redes salvas para conectar, e um botão para ver as outras.
+    static void SemLista(Pg p, StackPanel c, Guid g, List<Rede> l) {
+      c.Children.Add(Ui.Secao("Redes salvas")); foreach (var r in l) { var x = r; c.Children.Add(Ui.Expansor("E701", r.Nome, r.Conectada ? "Conectada" : null, null, k => Rede(p, k, c, g, x))); }
+      var b = Ui.Botao("Ligar e mostrar redes", z => Ui.Executar(z, Localizacao.Ligar, () => { if (p.Viva) Redes(p, c, g, true, true); })); c.Children.Add(Ui.Secao("Redes disponíveis")); c.Children.Add(Ui.Cartao("E81D", "Ver as redes por perto", "O Windows só mostra essa lista com a Localização ligada. Para usar uma rede salva, não precisa.", b));
     }
     static void Rede(Pg p, StackPanel k, StackPanel c, Guid g, Rede r) {
       var s = new StackPanel { Margin = new Thickness(58, 4, 16, 16) }; k.Children.Add(s); Action fim = () => { if (p.Viva) App.Recarregar(); };

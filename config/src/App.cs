@@ -22,7 +22,7 @@ namespace Config {
     static Mutex marca; // campo, para o .NET não descartar
     [STAThread]
     static void Main(string[] a) {
-      if (Elevar.Passar(Elevar.Config, ref a, "/pagina [a-z0-9]+")) return;
+      if (Elevar.Passar(Elevar.Config, ref a, "/pagina [a-z0-9_]+")) return;
       bool novo; marca = new Mutex(true, "ConfiguracoesKauan", out novo); if (!novo && a.Length == 0) { foreach (var q in System.Diagnostics.Process.GetProcessesByName(System.Diagnostics.Process.GetCurrentProcess().ProcessName)) if (q.MainWindowHandle != IntPtr.Zero && q.Id != System.Diagnostics.Process.GetCurrentProcess().Id) { Win.ShowWindow(q.MainWindowHandle, 9); Win.SetForegroundWindow(q.MainWindowHandle); return; } }
       var app = new Application();
       app.DispatcherUnhandledException += (o, e) => { e.Handled = true; Registrar(e.Exception); if (Ui.Jan != null) Ui.Recado("Algo deu errado: " + e.Exception.Message); };
