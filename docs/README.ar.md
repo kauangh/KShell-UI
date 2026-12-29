@@ -14,8 +14,8 @@
 
 ## تنزيل
 
-- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup.exe): كل شيء
-- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup.exe): المتجر فقط
+- [KShell-UI-Setup-2.7.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.exe): كل شيء
+- [Universal-Store-Setup-2.7.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.exe): المتجر فقط
 
 ## مهم
 

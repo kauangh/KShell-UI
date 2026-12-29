@@ -12,8 +12,8 @@ KShell UI replaces the Windows interface with its own taskbar, Start menu, deskt
 
 ## Download
 
-- [KShell-UI-Setup.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup.exe): everything
-- [Universal-Store-Setup.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup.exe): only the store
+- [KShell-UI-Setup-2.7.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.exe): everything
+- [Universal-Store-Setup-2.7.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.exe): only the store
 
 ## Important
 
