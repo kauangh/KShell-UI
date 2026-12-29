@@ -12,8 +12,8 @@ KShell UI remplace l'interface de Windows par ses propres barre des tâches, men
 
 ## Télécharger
 
-- [KShell-UI-Setup-2.7.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.2.exe): tout
-- [Universal-Store-Setup-2.7.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.2.exe): la boutique seule
+- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): tout
+- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): la boutique seule
 
 ## Important
 

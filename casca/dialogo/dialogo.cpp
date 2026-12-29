@@ -52,10 +52,14 @@ public:
   }
   STDMETHODIMP_(ULONG) AddRef() { return InterlockedIncrement(&n); } STDMETHODIMP_(ULONG) Release() { LONG r = InterlockedDecrement(&n); if (!r) delete this; return r; }
 
-  STDMETHODIMP Show(HWND dono) { res.clear(); if (usarReal) return real->Show(dono); for (;;) { int c = Nossa(dono); if (c == 1) return HRESULT_FROM_WIN32(ERROR_CANCELLED); if (c != 0) { res.clear(); return real->Show(dono); }
-      bool ok = true; std::vector<Ouve> l = ouve; for (size_t i = 0; i < l.size(); i++) l[i].e->AddRef(); for (size_t i = 0; i < l.size(); i++) { if (l[i].e->OnFileOk(this) == S_FALSE) ok = false; l[i].e->Release(); } if (ok) return S_OK; pasta = PathDe(res[0]); res.clear(); } }
+  STDMETHODIMP Show(HWND dono) { res.clear(); if (usarReal) return real->Show(dono); wstring antes = nome; for (;;) { int c = Nossa(dono); if (c) nome = antes; if (c == 1) return HRESULT_FROM_WIN32(ERROR_CANCELLED); if (c != 0) { res.clear(); return real->Show(dono); }
+      bool ok = true; std::vector<Ouve> l = ouve; for (size_t i = 0; i < l.size(); i++) l[i].e->AddRef(); for (size_t i = 0; i < l.size(); i++) { if (l[i].e->OnFileOk(this) == S_FALSE) ok = false; l[i].e->Release(); } if (ok) { nome = antes; return S_OK; }
+      // O programa recusou: a janela volta na mesma pasta, com os mesmos arquivos já escritos.
+      pasta = PathDe(res[0]); nome.clear(); for (size_t i = 0; i < res.size(); i++) { wstring a = PathFindFileNameW(res[i].c_str()); nome += res.size() == 1 ? a : (i ? L" \"" : L"\"") + a + L"\""; } res.clear(); } }
 
   static wstring PathDe(const wstring &c) { size_t k = c.find_last_of(L'\\'); return k == wstring::npos ? c : c.substr(0, k < 3 ? 3 : k); }
+  // A janela do Windows avisa quando a pasta inicial aparece. O Firefox só aceita o OK meio segundo depois desse aviso, para um site não roubar o clique.
+  void Apareceu() { std::vector<Ouve> l = ouve; for (size_t i = 0; i < l.size(); i++) l[i].e->AddRef(); for (size_t i = 0; i < l.size(); i++) { l[i].e->OnFolderChange(this); l[i].e->Release(); } }
   // 0 = escolheu, 1 = cancelou, 2 = não deu certo
   int Nossa(HWND dono) {
     wchar_t dll[MAX_PATH], prog[MAX_PATH], tmp[MAX_PATH]; GetModuleFileNameW(inst, dll, MAX_PATH); GetModuleFileNameW(NULL, prog, MAX_PATH); wstring exe = PathDe(dll) + L"\\Interface.exe"; if (GetFileAttributesW(exe.c_str()) == INVALID_FILE_ATTRIBUTES || !lstrcmpiW(PathFindFileNameW(prog), L"Interface.exe")) return 2;
@@ -64,9 +68,9 @@ public:
     wstring t = wstring(L"tipo=") + (op & FOS_PICKFOLDERS ? L"pasta" : salvar ? L"salvar" : L"abrir") + L"\ntitulo=" + titulo + L"\npasta=" + pasta + L"\npadrao=" + padrao + L"\nnome=" + nome + L"\next=" + ext + L"\nbotao=" + botao + L"\nprograma=" + PathFindFileNameW(prog) + chave + L"\ndono=" + num;
     if (op & FOS_ALLOWMULTISELECT) t += L"\nvarios=1"; if (op & FOS_FILEMUSTEXIST) t += L"\nexiste=1"; if (op & FOS_OVERWRITEPROMPT) t += L"\nsubstituir=1"; if (op & FOS_NODEREFERENCELINKS) t += L"\natalhos=1"; wsprintfW(num, L"\nindice=%u", indice); t += num; for (size_t i = 0; i < filtros.size(); i++) t += L"\nfiltro=" + filtros[i]; if (!Gravar(ped, t + L"\n")) return 2;
     wstring cmd = L"\"" + exe + L"\" /escolher \"" + ped + L"\" \"" + sai + L"\""; STARTUPINFOW si; PROCESS_INFORMATION pi; ZeroMemory(&si, sizeof si); si.cb = sizeof si; if (!CreateProcessW(exe.c_str(), &cmd[0], NULL, NULL, FALSE, 0, NULL, PathDe(dll).c_str(), &si, &pi)) { DeleteFileW(ped.c_str()); return 2; }
-    AllowSetForegroundWindow(pi.dwProcessId); CloseHandle(pi.hThread); bool trava = raiz && IsWindowEnabled(raiz); if (trava) EnableWindow(raiz, FALSE); bool sair = false; int cod = 0;
-    // O programa continua desenhando a própria janela enquanto a pessoa escolhe.
-    for (;;) { DWORD r = MsgWaitForMultipleObjectsEx(1, &pi.hProcess, INFINITE, QS_ALLINPUT, MWMO_INPUTAVAILABLE); if (r != WAIT_OBJECT_0 + 1) break; MSG m; while (PeekMessageW(&m, NULL, 0, 0, PM_REMOVE)) { if (m.message == WM_QUIT) { sair = true; cod = (int)m.wParam; TerminateProcess(pi.hProcess, 1); break; } TranslateMessage(&m); DispatchMessageW(&m); } if (sair) break; }
+    AllowSetForegroundWindow(pi.dwProcessId); CloseHandle(pi.hThread); bool trava = raiz && IsWindowEnabled(raiz); if (trava) EnableWindow(raiz, FALSE); bool sair = false, viu = false; int cod = 0;
+    // O programa continua desenhando a própria janela enquanto a pessoa escolhe. A interface apaga o pedido quando a janela dela aparece.
+    for (;;) { DWORD r = MsgWaitForMultipleObjectsEx(1, &pi.hProcess, viu ? INFINITE : 40, QS_ALLINPUT, MWMO_INPUTAVAILABLE); if (!viu && GetFileAttributesW(ped.c_str()) == INVALID_FILE_ATTRIBUTES) { viu = true; Apareceu(); } if (r == WAIT_TIMEOUT) continue; if (r != WAIT_OBJECT_0 + 1) break; MSG m; while (PeekMessageW(&m, NULL, 0, 0, PM_REMOVE)) { if (m.message == WM_QUIT) { sair = true; cod = (int)m.wParam; TerminateProcess(pi.hProcess, 1); break; } TranslateMessage(&m); DispatchMessageW(&m); } if (sair) break; }
     if (trava) EnableWindow(raiz, TRUE); if (sair) PostQuitMessage(cod); else if (raiz) SetForegroundWindow(raiz); DWORD c = 2; if (sair) c = 1; else GetExitCodeProcess(pi.hProcess, &c); CloseHandle(pi.hProcess);
     if (c == 0) { std::vector<wstring> l = LerLinhas(sai); if (l.size() < 2) c = 2; else { indice = _wtoi(l[0].c_str()); res.assign(l.begin() + 1, l.end()); } } DeleteFileW(ped.c_str()); DeleteFileW(sai.c_str()); return c > 1 ? 2 : (int)c;
   }

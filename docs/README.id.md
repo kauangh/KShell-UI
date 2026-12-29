@@ -12,8 +12,8 @@ KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop
 
 ## Unduh
 
-- [KShell-UI-Setup-2.7.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.2.exe): semuanya
-- [Universal-Store-Setup-2.7.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.2.exe): hanya toko
+- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): semuanya
+- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): hanya toko
 
 ## Penting
 

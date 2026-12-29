@@ -12,8 +12,8 @@ KShell UI заменяет интерфейс Windows собственными �
 
 ## Скачать
 
-- [KShell-UI-Setup-2.7.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.2.exe): всё
-- [Universal-Store-Setup-2.7.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.2.exe): только магазин
+- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): всё
+- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): только магазин
 
 ## Важно
 

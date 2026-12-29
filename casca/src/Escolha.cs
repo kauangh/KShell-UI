@@ -12,9 +12,9 @@ using System.Windows.Interop;
 namespace Config {
   // Arquivos como janela de abrir e salvar de outro programa. O pedido chega num arquivo e a resposta volta em outro.
   class Pedido {
-    public string Tipo = "abrir", Titulo = "", Pasta = "", Padrao = "", Nome = "", Ext = "", Programa = "", Botao = "", Saida; public bool Varios, Existe, Substituir, Atalhos; public int Indice = 1; public IntPtr Dono; public readonly List<string[]> Filtros = new List<string[]>(); public string Solto; public int Codigo = 1;
+    public string Tipo = "abrir", Titulo = "", Pasta = "", Padrao = "", Nome = "", Ext = "", Programa = "", Botao = "", Saida, Arq; public bool Varios, Existe, Substituir, Atalhos; public int Indice = 1; public IntPtr Dono; public readonly List<string[]> Filtros = new List<string[]>(); public string Solto; public int Codigo = 1;
     public static Pedido De(string f, string saida) {
-      var p = new Pedido { Saida = saida }; foreach (var l in File.ReadAllLines(f, Encoding.UTF8)) { int i = l.IndexOf('='); if (i < 1) continue; string k = l.Substring(0, i), v = l.Substring(i + 1);
+      var p = new Pedido { Saida = saida, Arq = f }; foreach (var l in File.ReadAllLines(f, Encoding.UTF8)) { int i = l.IndexOf('='); if (i < 1) continue; string k = l.Substring(0, i), v = l.Substring(i + 1);
         switch (k) { case /*~*/"tipo": p.Tipo = v; break; case /*~*/"titulo": p.Titulo = v; break; case /*~*/"pasta": p.Pasta = v; break; case /*~*/"padrao": p.Padrao = v; break; case /*~*/"nome": p.Nome = v; break; case /*~*/"ext": p.Ext = v.TrimStart('.'); break; case /*~*/"programa": p.Programa = v; break; case /*~*/"botao": p.Botao = v; break; case /*~*/"varios": p.Varios = v == "1"; break; case /*~*/"existe": p.Existe = v == "1"; break; case /*~*/"substituir": p.Substituir = v == "1"; break; case /*~*/"atalhos": p.Atalhos = v == "1"; break; case /*~*/"indice": int.TryParse(v, out p.Indice); break; case /*~*/"dono": long d; long.TryParse(v, out d); p.Dono = new IntPtr(d); break; case /*~*/"filtro": int b = v.LastIndexOf('|'); if (b >= 0) p.Filtros.Add(new[] { v.Substring(0, b), v.Substring(b + 1) }); break; } }
       if (p.Indice < 1 || p.Indice > p.Filtros.Count) p.Indice = 1; return p;
     }
@@ -47,6 +47,8 @@ namespace Config {
       if (!esc.Varios) L.SelectionMode = SelectionMode.Single; nome.PreviewKeyDown += (o, e) => { if (e.Key == Key.Enter) { e.Handled = true; Ui.Tentar(Confirmar); } }; L.SelectionChanged += (o, e) => Escreve();
       w.Loaded += (o, e) => { w.Activate(); nome.Focus(); int k = nome.Text.LastIndexOf('.'); nome.Select(0, k > 0 && !esc.SoPasta ? k : nome.Text.Length); };
       // O programa que pediu volta a responder antes de esta janela sumir; senão o Windows passa o foco para outro.
+      // Apagar o pedido avisa ao programa que a janela já está na tela.
+      w.ContentRendered += (o, e) => { try { File.Delete(esc.Arq); } catch (Exception x) { Dados.Erro(x); } };
       w.Closing += (o, e) => { if (esc.Dono != IntPtr.Zero) EnableWindow(esc.Dono, true); };
     }
     // Um item por vez: na seleção única, limpar e somar gera erro no WPF.
