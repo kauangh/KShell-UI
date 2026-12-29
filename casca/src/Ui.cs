@@ -64,7 +64,7 @@ namespace Config {
       }
       var fonte = fonteSeg; string cod = g ?? "E713";
       if (cod.StartsWith("S:")) { var p = cod.Substring(2).Split('/'); if (fonteCfg != null) { cod = p[0]; fonte = fonteCfg; } else cod = p.Length > 1 ? p[1] : "E713"; }
-      var t = new TextBlock { Text = ((char)Convert.ToInt32(cod, 16)).ToString(), FontFamily = fonte, FontSize = tam, VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center };
+      var t = new TextBlock { Text = ((char)Convert.ToInt32(Win.Glifo(cod), 16)).ToString(), FontFamily = fonte, FontSize = tam, VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center };
       t.SetResourceReference(TextBlock.ForegroundProperty, cor); return t;
     }
     public static TextBlock Texto(string s, double tam = 14, string cor = "Tinta", bool forte = false) {

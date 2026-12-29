@@ -1430,3 +1430,8 @@ Same name with a number
 Replace text
 Couldn't open this file. It may have a password or be damaged.
 Copied. Now paste it in any folder.
+This Windows is too old
+KShell UI needs Windows 10 version 1809 or newer.
+Windows 10 settings applied
+Windows 11 settings applied
+Project

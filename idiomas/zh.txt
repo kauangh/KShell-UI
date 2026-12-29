@@ -1430,3 +1430,8 @@ Windows 未更改背景。
 替换文本
 无法打开此文件。它可能有密码或已损坏。
 已复制。现在粘贴到任意文件夹。
+此 Windows 版本太旧
+KShell UI 需要 Windows 10 版本 1809 或更高版本。
+Windows 10 适配
+Windows 11 适配
+投影

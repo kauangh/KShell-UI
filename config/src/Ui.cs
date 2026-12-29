@@ -58,7 +58,7 @@ namespace Config {
       }
       var fonte = fonteSeg; string cod = g ?? "E713";
       if (cod.StartsWith("S:")) { var p = cod.Substring(2).Split('/'); if (fonteCfg != null) { cod = p[0]; fonte = fonteCfg; } else cod = p.Length > 1 ? p[1] : "E713"; }
-      var t = new TextBlock { Text = ((char)Convert.ToInt32(cod, 16)).ToString(), FontFamily = fonte, FontSize = tam, VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center };
+      var t = new TextBlock { Text = ((char)Convert.ToInt32(Win.Glifo(cod), 16)).ToString(), FontFamily = fonte, FontSize = tam, VerticalAlignment = VerticalAlignment.Center, HorizontalAlignment = HorizontalAlignment.Center };
       t.SetResourceReference(TextBlock.ForegroundProperty, cor); return t;
     }
     public static TextBlock Texto(string s, double tam = 14, string cor = "Tinta", bool forte = false) {
@@ -168,8 +168,8 @@ namespace Config {
     public void Chave(string ic, string t, string s, bool v, Action<bool> a, bool dem = false) { Add(Ui.Cartao(ic, t, s, Ui.Chave(v, a, dem))); }
     public void RegT(string ic, string t, string s, string chave, string nome, int padrao, int on = 1, int off = 0, Action depois = null) { Chave(ic, t, s, Reg.Num(chave, nome, padrao) == on, v => { Reg.Gravar(chave, nome, v ? on : off); if (depois != null) depois(); }); }
     public void RegL(string ic, string t, string s, string chave, string nome, int padrao, string[] op, int[] val, Action depois = null) { int a = Array.IndexOf(val, Reg.Num(chave, nome, padrao)); Add(Ui.Cartao(ic, t, s, Ui.Lista(op, a, i => { Reg.Gravar(chave, nome, val[i]); if (depois != null) depois(); }))); }
-    public void Ir(string id) { var p = Mapa.Por(id); Add(Ui.Cartao(p.Icone, p.Titulo, p.Sub, null, () => App.Abrir(p), p.Montar == null ? "E8A7" : "E76C")); }
-    public void NoWindows(string t, string uri, string s = null, string ic = "E713") { Add(Ui.Cartao(ic, t, s, null, () => Exec.Abrir(uri), "E8A7")); }
+    public void Ir(string id) { if (!Mapa.Tem(id)) return; var p = Mapa.Por(id); Add(Ui.Cartao(p.Icone, p.Titulo, p.Sub, null, () => App.Abrir(p), p.Montar == null ? "E8A7" : "E76C")); }
+    public void NoWindows(string t, string uri, string s = null, string ic = "E713") { if (!Win.Onze) { if (uri == "ms-settings:display-hdr" || uri == "ms-settings:disksandvolumes") return; if (uri == "ms-settings:network-advancedsharing") { Add(Ui.Cartao(ic, t, s, null, () => Exec.Abrir("control.exe", "/name Microsoft.NetworkAndSharingCenter /page Advanced"), "E8A7")); return; } } Add(Ui.Cartao(ic, t, s, null, () => Exec.Abrir(uri), "E8A7")); }
     // Carrega dados fora da thread da janela, com indicador, e ignora a resposta se a pessoa saiu.
     public void Carregar<T>(string txt, Func<T> f, Action<StackPanel, T> ok, Action<StackPanel, string> erro = null) {
       var cx = Add(new StackPanel()); cx.Children.Add(Ui.Girando(txt)); Ui.Fundo(f, r => { if (!Viva) return; cx.Children.Clear(); ok(cx, r); }, m => { if (!Viva) return; cx.Children.Clear(); if (erro != null) erro(cx, m); else cx.Children.Add(Ui.Aviso(m, null, null, "E7BA")); });

@@ -1430,3 +1430,8 @@ Gleicher Name mit Nummer
 Text ersetzen
 Diese Datei konnte nicht geöffnet werden. Sie hat vielleicht ein Kennwort oder ist beschädigt.
 Kopiert. Jetzt in einen beliebigen Ordner einfügen.
+Dieses Windows ist zu alt
+KShell UI benötigt Windows 10 Version 1809 oder neuer.
+Anpassungen für Windows 10
+Anpassungen für Windows 11
+Projizieren

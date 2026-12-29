@@ -12,7 +12,7 @@ namespace Config {
   // Ligação entre a interface, o app Configurações e o instalador: onde ficam, opções, início com o Windows e bloqueio dos originais.
   static class Casca {
     public const string Tarefa = "Interface", Run = @"HKCU\Software\Microsoft\Windows\CurrentVersion\Run", Wl = @"HKCU\Software\Microsoft\Windows NT\CurrentVersion\Winlogon";
-    const string Ifeo = @"SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\"; public static readonly string[] Originais = { "StartMenuExperienceHost", "SearchHost" };
+    const string Ifeo = @"SOFTWARE\Microsoft\Windows NT\CurrentVersion\Image File Execution Options\"; public static readonly string[] Originais = { "StartMenuExperienceHost", "SearchHost", "SearchApp" };
     public static string Dir { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Interface"); } }
     public static string DirAntigo { get { return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Programs\Interface"); } }
     public static string Exe(string n) { var p = Path.Combine(Dir, n); return File.Exists(p) ? p : Path.Combine(DirAntigo, n); }

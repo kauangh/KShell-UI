@@ -12,8 +12,8 @@ KShell UI উইন্ডোজের ইন্টারফেসের বদ�
 
 ## ডাউনলোড
 
-- [KShell-UI-Setup-2.8.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.1.exe): সবকিছু
-- [Universal-Store-Setup-2.8.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.1.exe): শুধু স্টোর
+- [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): সবকিছু
+- [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): শুধু স্টোর
 
 ## গুরুত্বপূর্ণ
 

@@ -206,7 +206,7 @@ namespace Config {
     public static bool Meu(IntPtr h) { int p; GetWindowThreadProcessId(h, out p); return p == System.Diagnostics.Process.GetCurrentProcess().Id; }
     public static IntPtr BarraOriginal() { IntPtr h = IntPtr.Zero; while ((h = FindWindowEx(IntPtr.Zero, h, "Shell_TrayWnd", null)) != IntPtr.Zero) if (!Meu(h)) return h; return IntPtr.Zero; }
     [DllImport("user32.dll")] static extern IntPtr GetShellWindow();
-    public static bool TelaCheia() { var h = GetForegroundWindow(); if (h == IntPtr.Zero || Meu(h) || Texto(h) == Mesa.Nome) return false; var c = Classe(h); if (c == "Progman" || c == "WorkerW" || c == "Shell_TrayWnd" || c == "XamlExplorerHostIslandWindow" || c == "#32769" || h == GetShellWindow()) return false; RECT r; GetWindowRect(h, out r); return r.L <= 0 && r.T <= 0 && r.R >= Win.GetSystemMetrics(0) && r.B >= Win.GetSystemMetrics(1) && (Win.GetWindowLong(h, -16) & 0xC00000) != 0xC00000; }
+    public static bool TelaCheia() { var h = GetForegroundWindow(); if (h == IntPtr.Zero || Meu(h) || Texto(h) == Mesa.Nome) return false; var c = Classe(h); if (c == "Progman" || c == "WorkerW" || c == "Shell_TrayWnd" || c == "XamlExplorerHostIslandWindow" || c == "MultitaskingViewFrame" || c == "ForegroundStaging" || c == "#32769" || h == GetShellWindow()) return false; RECT r; GetWindowRect(h, out r); return r.L <= 0 && r.T <= 0 && r.R >= Win.GetSystemMetrics(0) && r.B >= Win.GetSystemMetrics(1) && (Win.GetWindowLong(h, -16) & 0xC00000) != 0xC00000; }
   }
 
   // Pastas e arquivos de dados deste programa.

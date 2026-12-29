@@ -1430,3 +1430,8 @@ Stesso nome con numero
 Sostituisci un testo
 Impossibile aprire questo file. Potrebbe avere una password o essere danneggiato.
 Copiato. Ora incolla nella cartella che vuoi.
+Questo Windows è troppo vecchio
+KShell UI richiede Windows 10 versione 1809 o successiva.
+impostazioni per Windows 10
+impostazioni per Windows 11
+Proietta

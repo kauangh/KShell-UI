@@ -14,7 +14,7 @@ using System.Windows.Media.Imaging;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("KShell UI Setup")]
-[assembly: AssemblyVersion("2.8.1.0")]
+[assembly: AssemblyVersion("2.9.0.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace Config {
@@ -72,14 +72,14 @@ namespace Config {
     }
 #if SOLOJA
     public static void CriarAtalhos(bool mesa) {
-      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "2.8.1"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
+      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "2.9.0"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
     }
 #else
     // Os atalhos podem ter sido criados em outro idioma.
     static void TirarAtalhos() { var l = new List<string>(Atalhos); l.AddRange(Nomes_Antigos); foreach (var a in l) if (!TemSoLoja || !a.StartsWith("Universal Store")) foreach (var t in new List<string>(Tx.Todas(a.Split('|')[0]))) Apagar(Path.Combine(Menu, t + ".lnk"), Path.Combine(Mesa, t + ".lnk")); }
     public static void CriarAtalhos(Escolhas e) {
       TirarAtalhos(); foreach (var a in Atalhos) { var p = a.Split('|'); p[0] = Tx.G(p[0]); bool tem = p[1] == "Interface.exe" ? e.Interface : p[1] != "UniversalStore.exe" || e.Store; if (!tem) continue; Atalho(Menu, p); if (e.Mesa && p[3] == "1") Atalho(Mesa, p); }
-      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|2.8.1", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
+      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|2.9.0", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
     }
 #endif
 #if SOLOJA
@@ -168,8 +168,11 @@ Removido = true;
       bool tem = Local.Instalado; Cab(tem ? "Atualizar a Universal Store" : "Instalar a Universal Store", "Procura, instala, atualiza e remove programas do Winget, Chocolatey, Scoop e outros em um lugar só."); Sec("O que instalar"); Op("mesa", "E8FC", "Atalho na área de trabalho", null, true); Botoes(tem ? "Atualizar agora" : "Instalar", Instalar, "Cancelar", tem);
     }
 #else
+    // Mostra qual Windows foi encontrado. Os próprios programas usam os ajustes de cada versão.
+    static string Sistema() { return Win.Edicao + " " + Reg.Texto(@"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion", "DisplayVersion") + " (" + Win.Compilacao + "): " + (Win.Onze ? Tx.G("ajustes do Windows 11") : Tx.G("ajustes do Windows 10")); }
     static void Escolher() {
-      bool tem = Local.Instalado; Cab(tem ? "Atualizar o KShell UI" : "Instalar o KShell UI", "Barra de tarefas, menu Iniciar, explorador de arquivos, Configurações e Universal Store. Nada do Windows é apagado.");
+      if (Win.Build > 0 && Win.Build < 17763) { Cab("Este Windows é antigo demais", "O KShell UI precisa do Windows 10 versão 1809 ou mais novo."); Botoes(null, null, "Fechar", Local.Instalado); return; }
+      bool tem = Local.Instalado; Cab(tem ? "Atualizar o KShell UI" : "Instalar o KShell UI", Tx.G("Barra de tarefas, menu Iniciar, explorador de arquivos, Configurações e Universal Store. Nada do Windows é apagado.") + "\n" + Sistema());
       Sec("O que instalar"); Op("interface", "E737", "Barra de tarefas, Iniciar e Arquivos", "Ficam no lugar dos originais", true); Op("store", "E719", "Universal Store", "Novo visual, abre como administrador", true); Op("mesa", "E8FC", "Atalhos na área de trabalho", "Configurações, Universal Store e Voltar ao Windows original", true);
       Sec("Ao entrar no Windows"); Op("iniciar", "E7B5", "Abrir no lugar da barra e do Iniciar do Windows", "Começa sozinha em cada entrada", !tem || Casca.ComWindows); Op("inteiro", "E8AB", "Usar no lugar do Explorer inteiro", "Param: aplicativos da Microsoft Store, Configurações original, avisos na tela e Windows + V", Casca.Op("inteiro", "1") == "1"); Op("bloquear", "E72E", "Impedir que o Iniciar e o Pesquisar originais abram", "Voltam se você voltar ao original ou desinstalar", !tem || Casca.Op("bloquear", "1") == "1"); Op("pastas", "E838", "Abrir pastas no novo explorador", "Ao abrir uma pasta ou unidade por outros programas", !tem || Casca.Pastas);
        Depender(); Botoes(tem ? "Atualizar agora" : "Instalar", Instalar, "Cancelar", tem); w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Loaded, (Action)Caber);

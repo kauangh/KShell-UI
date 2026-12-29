@@ -6,12 +6,16 @@ namespace Config {
 
   static class Mapa {
     public static readonly List<Pag> Todas = new List<Pag>(); static readonly Dictionary<string, Pag> id = new Dictionary<string, Pag>(), win = new Dictionary<string, Pag>();
-    public static Pag Por(string i) { return id[i]; }
+    public static Pag Por(string i) { return id[i]; } public static bool Tem(string i) { return id.ContainsKey(i); }
     public static Pag PorWin(string w) { Pag p; return win.TryGetValue(w, out p) ? p : null; }
     public static IEnumerable<Pag> Filhas(string pai) { foreach (var p in Todas) if (p.Pai == pai) yield return p; }
     static string pai;
-    static void Secao(string i, string t, string uri, Action<Pg> m = null) { var p = new Pag { Id = i, Titulo = t, Sub = "", Uri = "ms-settings:" + uri, Montar = m ?? (g => Listar(g, i)) }; Todas.Add(p); id[i] = p; pai = i; }
-    static void P(string i, string t, string s, string ic, string uri, string w, Action<Pg> m = null) { var p = new Pag { Id = i, Pai = pai, Titulo = t, Sub = s, Icone = ic, Uri = uri.Contains(":") ? uri : "ms-settings:" + uri, Win = w, Montar = m }; Todas.Add(p); id[i] = p; foreach (var x in w.Split(' ')) if (x != "") win[x] = p; }
+    // Páginas que não existem no Windows 10, e as que têm outro endereço nele. Conferido na versão 21H2.
+    static readonly HashSet<string> So11 = new HashSet<string> { /*~*/"componentes", /*~*/"ia", /*~*/"iluminacao", /*~*/"entrada", /*~*/"appsavancado", /*~*/"acoes", /*~*/"chaves", /*~*/"modoxbox", /*~*/"tonalidade", /*~*/"auditivos", "p_downloadsFolder", "p_musicLibrary", "p_graphicsCaptureWithoutBorder", "p_graphicsCaptureProgrammatic", "p_systemAIModels" };
+    static readonly Dictionary<string, string> No10 = new Dictionary<string, string> { { /*~*/"dispositivos", "connecteddevices" }, { /*~*/"acessibilidade", "easeofaccess-display" }, { /*~*/"cameras", "connecteddevices" }, { /*~*/"teclado", "typing" }, { /*~*/"redeavancada", "network-status" }, { /*~*/"instalados", "appsfeatures" }, { /*~*/"efeitos", "easeofaccess-display" } };
+    static string Uri10(string i, string u) { string r; return !Win.Onze && No10.TryGetValue(i, out r) ? r : u; }
+    static void Secao(string i, string t, string uri, Action<Pg> m = null) { uri = Uri10(i, uri); var p = new Pag { Id = i, Titulo = t, Sub = "", Uri = "ms-settings:" + uri, Montar = m ?? (g => Listar(g, i)) }; Todas.Add(p); id[i] = p; pai = i; }
+    static void P(string i, string t, string s, string ic, string uri, string w, Action<Pg> m = null) { if (!Win.Onze && So11.Contains(i)) return; uri = Uri10(i, uri); var p = new Pag { Id = i, Pai = pai, Titulo = t, Sub = s, Icone = ic, Uri = uri.Contains(":") ? uri : "ms-settings:" + uri, Win = w, Montar = m }; Todas.Add(p); id[i] = p; foreach (var x in w.Split(' ')) if (x != "") win[x] = p; }
     public static void Listar(Pg g, string i) { foreach (var p in Filhas(i)) g.Ir(p.Id); }
 
     static Mapa() {
@@ -137,6 +141,8 @@ namespace Config {
       Secao("update", "Windows Update", "windowsupdate", Atualizacao.Raiz);
       P("historico", "Histórico de atualização", "Atualizações instaladas neste computador", "E81C", "windowsupdate-history", "RestoreMusUpdateHistory", Atualizacao.Historico);
       P("wuavancado", "Opções avançadas", "Horário ativo, notificações, outros produtos", "E90F", "windowsupdate-options", "RestoreMusUpdate", Atualizacao.Avancado);
+      // Nomes que a pesquisa do Windows 10 usa para as mesmas páginas.
+      foreach (var x in new[] { "ScreenPowerAndSleep|energia", "BatterySaver|energia", "PCSystemInfo|sobre", "QuietHours|foco", "EaseOfAccessDisplay|texto", "TimeRegionRegion|idioma", "RestoreDeveloperOptions|avancado", "AppsSizes|instalados", "NetworkStatus|rede", "ManagePhone|moveis", "SearchPermissionsAndHistoryObsolete|pesquisa" }) { var p = x.Split('|'); if (!win.ContainsKey(p[0]) && id.ContainsKey(p[1])) win[p[0]] = id[p[1]]; }
     }
   }
 }

@@ -135,6 +135,11 @@ namespace Config {
     [StructLayout(LayoutKind.Sequential)] struct APPBAR { public int t; public IntPtr h; public int c, e, l, tp, r, b; public IntPtr p; }
 
     public static int Build { get { return Reg.Num(@"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion", "CurrentBuildNumber", 0); } }
+    // Tudo o que muda entre o Windows 10 e o 11 passa por aqui.
+    static int onze = -1; public static bool Onze { get { if (onze < 0) onze = Build >= 22000 ? 1 : 0; return onze == 1; } }
+    // Ícones que só existem na fonte do Windows 11, com o mais parecido da fonte do 10.
+    static readonly string[] Glifos = { "F012", "E7B8", "E11C", "E753", "E782", "E770", "E7C2", "E8DE", "F27F", "E995" };
+    public static string Glifo(string c) { if (Onze) return c; int i = Array.IndexOf(Glifos, c); return i >= 0 && i % 2 == 0 ? Glifos[i + 1] : c; }
 
     public static void Avisar(string area) { IntPtr r; SendMessageTimeout((IntPtr)0xffff, 0x1A, IntPtr.Zero, area, 2, 400, out r); }
     public static int Spi(int acao, int padrao) { int v = padrao; return SpiRef(acao, 0, ref v, 0) ? v : padrao; }

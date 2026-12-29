@@ -1430,3 +1430,8 @@ Nama sama dengan nomor
 Ganti teks
 File ini tidak bisa dibuka. Mungkin memakai kata sandi atau rusak.
 Disalin. Sekarang tempel di folder mana pun.
+Windows ini terlalu lama
+KShell UI memerlukan Windows 10 versi 1809 atau lebih baru.
+penyesuaian Windows 10
+penyesuaian Windows 11
+Proyeksikan

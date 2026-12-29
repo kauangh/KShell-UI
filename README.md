@@ -8,12 +8,13 @@ KShell UI replaces the Windows interface with its own taskbar, Start menu, deskt
 
 **Tested on:**
 - KShell UI: only on Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- KShell UI on Windows 10: adapted for 21H2 (build 19044) since 2.9.0, not yet tested on a real computer
 - Universal Store: on Windows 10 and on that same Windows 11
 
 ## Download
 
-- [KShell-UI-Setup-2.8.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.1.exe): everything
-- [Universal-Store-Setup-2.8.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.1.exe): only the store
+- [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): everything
+- [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): only the store
 
 ## Important
 

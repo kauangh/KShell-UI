@@ -1430,3 +1430,8 @@ Mesmo nome com número
 Trocar um texto
 Não foi possível abrir este arquivo. Ele pode ter senha ou estar com defeito.
 Copiado. Agora cole na pasta que quiser.
+Este Windows é antigo demais
+O KShell UI precisa do Windows 10 versão 1809 ou mais novo.
+ajustes do Windows 10
+ajustes do Windows 11
+Projetar

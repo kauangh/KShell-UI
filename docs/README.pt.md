@@ -8,12 +8,13 @@ O KShell UI substitui a interface do Windows por barra de tarefas, menu Iniciar,
 
 **Testado em:**
 - KShell UI: somente no Windows 11 IoT Enterprise LTSC (24H2, build 26100)
+- KShell UI no Windows 10: adaptado para a 21H2 (build 19044) desde a 2.9.0, ainda sem teste em computador real
 - Universal Store: no Windows 10 e nesse mesmo Windows 11
 
 ## Baixar
 
-- [KShell-UI-Setup-2.8.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.1.exe): tudo
-- [Universal-Store-Setup-2.8.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.1.exe): só a loja
+- [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): tudo
+- [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): só a loja
 
 ## Importante
 

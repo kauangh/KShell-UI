@@ -32,8 +32,9 @@ namespace Config {
     protected readonly Grid Corpo = new Grid(); DateTime fechou; public static readonly List<Painel> Todos = new List<Painel>();
     protected Painel(double w, double h) {
       Width = w; Height = h; WindowStyle = WindowStyle.None; ResizeMode = ResizeMode.NoResize; ShowInTaskbar = false; Topmost = true; ShowActivated = true; FlowDirection = Tx.Fluxo; FontFamily = new FontFamily(Tx.Fonte.Replace("Variable Text", "Variable Text")); FontSize = 14; UseLayoutRounding = true; SetResourceReference(ForegroundProperty, "Tinta"); WindowStartupLocation = WindowStartupLocation.Manual;
-      WindowChrome.SetWindowChrome(this, new WindowChrome { CaptionHeight = 0, GlassFrameThickness = new Thickness(-1), CornerRadius = new CornerRadius(8), ResizeBorderThickness = new Thickness(0), UseAeroCaptionButtons = false });
-      var b = new Border { BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(8), Child = Corpo }; b.SetResourceReference(Border.BorderBrushProperty, "BordaControle"); Content = b;
+      WindowChrome.SetWindowChrome(this, new WindowChrome { CaptionHeight = 0, GlassFrameThickness = new Thickness(-1), CornerRadius = new CornerRadius(Win.Onze ? 8 : 0), ResizeBorderThickness = new Thickness(0), UseAeroCaptionButtons = false });
+      // No Windows 10 as janelas têm cantos retos.
+      var b = new Border { BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(Win.Onze ? 8 : 0), Child = Corpo }; b.SetResourceReference(Border.BorderBrushProperty, "BordaControle"); Content = b;
       SourceInitialized += (o, e) => { var x = new WindowInteropHelper(this).Handle; Win.SetWindowLong(x, -20, Win.GetWindowLong(x, -20) | 0x80); Win.SetWindowLong(x, -16, Win.GetWindowLong(x, -16) & ~0x80000); HwndSource.FromHwnd(x).AddHook(Ui.SempreAtivo); Ui.Vidro(this, 3, true); Acrilico.Aplicar(this, atras); }; Ui.TemaMudou += () => { if (IsLoaded) Ui.Vidro(this, 3, true); }; LocationChanged += (o, e) => { if (atras != null) Acrilico.Aplicar(this, atras); }; SizeChanged += (o, e) => { if (atras != null) Acrilico.Aplicar(this, atras); };
       Deactivated += (o, e) => { if (!Prender) Fechar(); }; PreviewKeyDown += (o, e) => { if (e.Key == Key.Escape) { Fechar(); e.Handled = true; } }; Closing += (o, e) => { if (!Prog.Saindo) { e.Cancel = true; Fechar(); } }; Todos.Add(this);
     }
