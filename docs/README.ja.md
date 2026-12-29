@@ -12,8 +12,8 @@ KShell UI は、Windows の画面を Windows 11 風の独自のタスク バー�
 
 ## ダウンロード
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): すべて
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): ストアのみ
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): すべて
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): ストアのみ
 
 ## 重要
 
@@ -30,3 +30,6 @@ KShell UI は、Windows の画面を Windows 11 風の独自のタスク バー�
 ## ライセンス
 
 MIT。自由に使用、変更、販売、共有できます。@kauan_prog のクレジットとライセンス文だけ残してください。
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

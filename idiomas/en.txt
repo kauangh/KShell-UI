@@ -1348,3 +1348,83 @@ Windows only shows this list when Location is on. You don't need it to use a sav
 Location blocked
 A setting on this computer keeps Location off. Only remove it if the computer is yours
 Remove block
+No items match the filter.
+No items have this tag.
+Close this pane
+Open in the other pane
+Rename tag
+Filter this folder
+Dual pane
+Folders first
+Files first
+Folders and files together
+Side pane
+Folder sizes
+Paste as shortcut
+Invert selection
+Preview
+Extract here
+Compress to 7z
+There is nothing to undo.
+There is nothing to redo.
+Action undone.
+Action redone.
+An item with this name already exists in the original folder.
+The items are no longer in the Recycle Bin.
+Two items would end up with the same name.
+An item with this name already exists:
+You don't have permission to change items in this folder.
+Windows did not change the background.
+Background changed.
+This Windows can't open this type of compressed file.
+Couldn't extract this file. It may have a password, be damaged or need a newer Windows.
+Choose items from a single folder.
+Too many items. Put them in a folder and compress the folder.
+This Windows couldn't create the 7z file. Use ZIP.
+Compressed file created.
+Compare with a code you received
+Match: the file is identical to the original.
+Doesn't match any of the codes.
+Verify file
+Play or pause
+No tab has been closed.
+Duplicate tab
+Reopen closed tab
+Close other tabs
+Close tabs to the left
+Close tabs to the right
+New folder with selection
+Replace with
+No name changes.
+Type a name.
+Items renamed.
+Remove tag
+Tag name
+Create shortcut
+Copy to the other pane
+Move to the other pane
+Rotate right
+Rotate left
+Set as background
+Install font
+Install driver
+Run with PowerShell
+Show or hide the side pane
+Type the path
+Select all
+Command list
+Red
+Orange
+Yellow
+Green
+Blue
+Purple
+Gray
+Tag
+Create
+Redo
+Undo
+Calculating...
+Space
+Same name with a number
+Replace text

@@ -12,8 +12,8 @@ KShell UI উইন্ডোজের ইন্টারফেসের বদ�
 
 ## ডাউনলোড
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): সবকিছু
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): শুধু স্টোর
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): সবকিছু
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): শুধু স্টোর
 
 ## গুরুত্বপূর্ণ
 
@@ -30,3 +30,6 @@ KShell UI উইন্ডোজের ইন্টারফেসের বদ�
 ## লাইসেন্স
 
 MIT. স্বাধীনভাবে ব্যবহার, পরিবর্তন, বিক্রি ও শেয়ার করুন। শুধু @kauan_prog-এর কৃতিত্ব ও লাইসেন্সের পাঠ রাখুন।
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

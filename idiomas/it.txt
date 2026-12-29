@@ -1348,3 +1348,83 @@ Windows mostra questo elenco solo con la Posizione attiva. Per usare una rete sa
 Posizione bloccata
 Un'impostazione di questo computer tiene disattivata la Posizione. Rimuovila solo se il computer è tuo
 Rimuovi blocco
+Nessun elemento corrisponde al filtro.
+Nessun elemento ha questa etichetta.
+Chiudi questo riquadro
+Apri nell'altro riquadro
+Rinomina etichetta
+Filtra questa cartella
+Doppio riquadro
+Prima le cartelle
+Prima i file
+Cartelle e file insieme
+Riquadro laterale
+Dimensione delle cartelle
+Incolla come collegamento
+Inverti selezione
+Anteprima
+Estrai qui
+Comprimi in 7z
+Non c'è nulla da annullare.
+Non c'è nulla da ripetere.
+Azione annullata.
+Azione ripetuta.
+Nella cartella di origine esiste già un elemento con questo nome.
+Gli elementi non sono più nel Cestino.
+Due elementi avrebbero lo stesso nome.
+Esiste già un elemento con questo nome:
+Non hai l'autorizzazione per modificare elementi in questa cartella.
+Windows non ha cambiato lo sfondo.
+Sfondo cambiato.
+Questo Windows non apre questo tipo di archivio.
+Impossibile estrarre questo file. Potrebbe avere una password, essere danneggiato o richiedere un Windows più recente.
+Scegli elementi di una sola cartella.
+Troppi elementi. Mettili in una cartella e comprimi la cartella.
+Questo Windows non è riuscito a creare il file 7z. Usa ZIP.
+Archivio creato.
+Confronta con un codice ricevuto
+Corrisponde: il file è identico all'originale.
+Non corrisponde a nessun codice.
+Verifica file
+Riproduci o metti in pausa
+Nessuna scheda è stata chiusa.
+Duplica scheda
+Riapri scheda chiusa
+Chiudi le altre schede
+Chiudi le schede a sinistra
+Chiudi le schede a destra
+Nuova cartella con la selezione
+Sostituisci con
+Nessun nome cambia.
+Digita un nome.
+Elementi rinominati.
+Rimuovi etichetta
+Nome dell'etichetta
+Crea collegamento
+Copia nell'altro riquadro
+Sposta nell'altro riquadro
+Ruota a destra
+Ruota a sinistra
+Imposta come sfondo
+Installa carattere
+Installa driver
+Esegui con PowerShell
+Mostra o nascondi il riquadro laterale
+Digita il percorso
+Seleziona tutto
+Elenco comandi
+Rosso
+Arancione
+Giallo
+Verde
+Blu
+Viola
+Grigio
+Etichetta
+Crea
+Ripeti
+Annulla
+Calcolo in corso...
+Spazio
+Stesso nome con numero
+Sostituisci un testo

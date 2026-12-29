@@ -1348,3 +1348,83 @@ O Windows só mostra essa lista com a Localização ligada. Para usar uma rede s
 Localização bloqueada
 Uma configuração deste computador mantém a Localização desligada. Só remova se ele for seu
 Remover bloqueio
+Nenhum item corresponde ao filtro.
+Nenhum item tem esta etiqueta.
+Fechar este painel
+Abrir no outro painel
+Mudar nome da etiqueta
+Filtrar esta pasta
+Painel duplo
+Pastas primeiro
+Arquivos primeiro
+Pastas e arquivos juntos
+Painel lateral
+Tamanho das pastas
+Colar como atalho
+Inverter seleção
+Prévia
+Extrair aqui
+Compactar em 7z
+Não há nada para desfazer.
+Não há nada para refazer.
+Ação desfeita.
+Ação refeita.
+Já existe um item com este nome na pasta de origem.
+Os itens não estão mais na Lixeira.
+Dois itens ficariam com o mesmo nome.
+Já existe um item com este nome:
+Você não tem permissão para mudar itens nesta pasta.
+O Windows não trocou o plano de fundo.
+Plano de fundo trocado.
+Este Windows não abre este tipo de arquivo compactado.
+Não foi possível extrair este arquivo. Ele pode ter senha, estar com defeito ou precisar de um Windows mais novo.
+Escolha itens de uma pasta só.
+São itens demais. Junte tudo numa pasta e compacte a pasta.
+Este Windows não conseguiu criar o arquivo 7z. Use ZIP.
+Arquivo compactado criado.
+Comparar com um código recebido
+Confere: o arquivo é idêntico ao original.
+Não confere com nenhum dos códigos.
+Conferir arquivo
+Tocar ou pausar
+Nenhuma guia foi fechada.
+Duplicar guia
+Reabrir guia fechada
+Fechar as outras guias
+Fechar as guias à esquerda
+Fechar as guias à direita
+Nova pasta com a seleção
+Trocar por
+Nenhum nome muda.
+Digite um nome.
+Itens renomeados.
+Tirar etiqueta
+Nome da etiqueta
+Criar atalho
+Copiar para o outro painel
+Mover para o outro painel
+Girar para a direita
+Girar para a esquerda
+Definir como plano de fundo
+Instalar fonte
+Instalar driver
+Executar com PowerShell
+Mostrar ou esconder o painel lateral
+Digitar o caminho
+Selecionar tudo
+Lista de comandos
+Vermelho
+Laranja
+Amarelo
+Verde
+Azul
+Roxo
+Cinza
+Etiqueta
+Criar
+Refazer
+Desfazer
+Calculando...
+Espaço
+Mesmo nome com número
+Trocar um texto

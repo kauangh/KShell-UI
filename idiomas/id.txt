@@ -1348,3 +1348,83 @@ Windows hanya menampilkan daftar ini jika Lokasi aktif. Untuk jaringan tersimpan
 Lokasi diblokir
 Setelan di komputer ini membuat Lokasi tetap mati. Hapus hanya jika komputer ini milik Anda
 Hapus blokir
+Tidak ada item yang cocok dengan filter.
+Tidak ada item dengan label ini.
+Tutup panel ini
+Buka di panel lain
+Ganti nama label
+Filter folder ini
+Panel ganda
+Folder dulu
+File dulu
+Folder dan file bersama
+Panel samping
+Ukuran folder
+Tempel sebagai pintasan
+Balikkan pilihan
+Pratinjau
+Ekstrak di sini
+Kompres ke 7z
+Tidak ada yang bisa diurungkan.
+Tidak ada yang bisa diulangi.
+Tindakan diurungkan.
+Tindakan diulangi.
+Item dengan nama ini sudah ada di folder asal.
+Item sudah tidak ada di Keranjang Sampah.
+Dua item akan memiliki nama yang sama.
+Item dengan nama ini sudah ada:
+Anda tidak punya izin mengubah item di folder ini.
+Windows tidak mengganti latar belakang.
+Latar belakang diganti.
+Windows ini tidak bisa membuka jenis arsip ini.
+File ini tidak bisa diekstrak. Mungkin memakai kata sandi, rusak, atau perlu Windows yang lebih baru.
+Pilih item dari satu folder saja.
+Item terlalu banyak. Masukkan ke satu folder lalu kompres foldernya.
+Windows ini tidak bisa membuat file 7z. Gunakan ZIP.
+Arsip dibuat.
+Bandingkan dengan kode yang diterima
+Cocok: file identik dengan aslinya.
+Tidak cocok dengan kode mana pun.
+Periksa file
+Putar atau jeda
+Belum ada tab yang ditutup.
+Duplikat tab
+Buka lagi tab yang ditutup
+Tutup tab lain
+Tutup tab di kiri
+Tutup tab di kanan
+Folder baru dengan pilihan
+Ganti dengan
+Tidak ada nama yang berubah.
+Ketik sebuah nama.
+Item diganti namanya.
+Hapus label
+Nama label
+Buat pintasan
+Salin ke panel lain
+Pindahkan ke panel lain
+Putar ke kanan
+Putar ke kiri
+Jadikan latar belakang
+Pasang font
+Pasang driver
+Jalankan dengan PowerShell
+Tampilkan atau sembunyikan panel samping
+Ketik jalur
+Pilih semua
+Daftar perintah
+Merah
+Oranye
+Kuning
+Hijau
+Biru
+Ungu
+Abu-abu
+Label
+Buat
+Ulangi
+Urungkan
+Menghitung...
+Spasi
+Nama sama dengan nomor
+Ganti teks

@@ -1348,3 +1348,83 @@ Windows solo muestra esta lista con la Ubicación activada. Para usar una red gu
 Ubicación bloqueada
 Un ajuste de este equipo mantiene desactivada la Ubicación. Quítalo solo si el equipo es tuyo
 Quitar bloqueo
+Ningún elemento coincide con el filtro.
+Ningún elemento tiene esta etiqueta.
+Cerrar este panel
+Abrir en el otro panel
+Cambiar nombre de la etiqueta
+Filtrar esta carpeta
+Panel doble
+Carpetas primero
+Archivos primero
+Carpetas y archivos juntos
+Panel lateral
+Tamaño de las carpetas
+Pegar como acceso directo
+Invertir selección
+Vista previa
+Extraer aquí
+Comprimir en 7z
+No hay nada que deshacer.
+No hay nada que rehacer.
+Acción deshecha.
+Acción rehecha.
+Ya existe un elemento con este nombre en la carpeta de origen.
+Los elementos ya no están en la Papelera.
+Dos elementos quedarían con el mismo nombre.
+Ya existe un elemento con este nombre:
+No tienes permiso para cambiar elementos en esta carpeta.
+Windows no cambió el fondo.
+Fondo cambiado.
+Este Windows no abre este tipo de archivo comprimido.
+No se pudo extraer este archivo. Puede tener contraseña, estar dañado o necesitar un Windows más nuevo.
+Elige elementos de una sola carpeta.
+Son demasiados elementos. Ponlos en una carpeta y comprime la carpeta.
+Este Windows no pudo crear el archivo 7z. Usa ZIP.
+Archivo comprimido creado.
+Comparar con un código recibido
+Coincide: el archivo es idéntico al original.
+No coincide con ningún código.
+Comprobar archivo
+Reproducir o pausar
+No se ha cerrado ninguna pestaña.
+Duplicar pestaña
+Reabrir pestaña cerrada
+Cerrar las otras pestañas
+Cerrar las pestañas de la izquierda
+Cerrar las pestañas de la derecha
+Nueva carpeta con la selección
+Reemplazar por
+No cambia ningún nombre.
+Escribe un nombre.
+Elementos renombrados.
+Quitar etiqueta
+Nombre de la etiqueta
+Crear acceso directo
+Copiar al otro panel
+Mover al otro panel
+Girar a la derecha
+Girar a la izquierda
+Establecer como fondo
+Instalar fuente
+Instalar controlador
+Ejecutar con PowerShell
+Mostrar u ocultar el panel lateral
+Escribir la ruta
+Seleccionar todo
+Lista de comandos
+Rojo
+Naranja
+Amarillo
+Verde
+Azul
+Morado
+Gris
+Etiqueta
+Crear
+Rehacer
+Deshacer
+Calculando...
+Espacio
+Mismo nombre con número
+Reemplazar un texto

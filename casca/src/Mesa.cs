@@ -59,7 +59,7 @@ namespace Config {
     void Feito(bool ok) { Dispatcher.BeginInvoke((Action)Ler); }
     void Renomear() { var l = Reais(); if (l.Count != 1) return; var n = Caixa.Texto(null, "Renomear", l[0].Nome, "Renomear"); if (n != null) Acoes.Renomear(l[0], n, h, Feito); }
     Action Atalho(Key k, ModifierKeys m) {
-      bool c = m == ModifierKeys.Control; if (m == 0 && k == Key.F5) return Ler; if (c && k == Key.V) return () => { if (Acoes.TemColar) Acoes.Colar(Dir, h, Feito); }; if (c && k == Key.A) return () => { foreach (var q in bs.Keys) sel.Add(q); Pintar(); }; if (sel.Count == 0) return null;
+      bool c = m == ModifierKeys.Control; if (m == 0 && k == Key.F5) return Ler; if (c && (k == Key.Z || k == Key.Y)) return () => Desfazer.Fazer(k == Key.Z, h, Feito); if (c && k == Key.V) return () => { if (Acoes.TemColar) Acoes.Colar(Dir, h, Feito); }; if (c && k == Key.A) return () => { foreach (var q in bs.Keys) sel.Add(q); Pintar(); }; if (sel.Count == 0) return null;
       if (k == Key.Delete && m == ModifierKeys.Shift) return () => { if (Reais().Count > 0) Acoes.Excluir(Reais(), true, this, Feito); }; if (k == Key.Delete && m == 0 || c && k == Key.D) return () => { if (Reais().Count > 0) Acoes.Excluir(Reais(), false, this, Feito); };
       if (c && (k == Key.C || k == Key.X)) return () => { if (Reais().Count > 0) Acoes.Copiar(Reais(), k == Key.X); }; if (m == 0 && k == Key.F2) return Renomear; if (m == 0 && k == Key.Enter) return () => { foreach (var q in new List<Item>(sel)) Abrir(q); }; if (m == 0 && k == Key.Escape) return () => { sel.Clear(); Pintar(); }; return null;
     }

@@ -1348,3 +1348,83 @@ Windows n'affiche cette liste que si la Localisation est activée. Elle n'est pa
 Localisation bloquée
 Un réglage de cet ordinateur garde la Localisation désactivée. Ne le supprimez que si l'ordinateur est à vous
 Supprimer le blocage
+Aucun élément ne correspond au filtre.
+Aucun élément n'a cette étiquette.
+Fermer ce volet
+Ouvrir dans l'autre volet
+Renommer l'étiquette
+Filtrer ce dossier
+Double volet
+Dossiers d'abord
+Fichiers d'abord
+Dossiers et fichiers ensemble
+Volet latéral
+Taille des dossiers
+Coller comme raccourci
+Inverser la sélection
+Aperçu
+Extraire ici
+Compresser en 7z
+Il n'y a rien à annuler.
+Il n'y a rien à rétablir.
+Action annulée.
+Action rétablie.
+Un élément portant ce nom existe déjà dans le dossier d'origine.
+Les éléments ne sont plus dans la Corbeille.
+Deux éléments auraient le même nom.
+Un élément portant ce nom existe déjà :
+Vous n'avez pas l'autorisation de modifier des éléments dans ce dossier.
+Windows n'a pas changé l'arrière-plan.
+Arrière-plan modifié.
+Ce Windows n'ouvre pas ce type d'archive.
+Impossible d'extraire ce fichier. Il a peut-être un mot de passe, est endommagé ou demande un Windows plus récent.
+Choisissez des éléments d'un seul dossier.
+Trop d'éléments. Mettez-les dans un dossier et compressez-le.
+Ce Windows n'a pas pu créer le fichier 7z. Utilisez ZIP.
+Archive créée.
+Comparer avec un code reçu
+Correspond : le fichier est identique à l'original.
+Ne correspond à aucun des codes.
+Vérifier le fichier
+Lire ou mettre en pause
+Aucun onglet n'a été fermé.
+Dupliquer l'onglet
+Rouvrir l'onglet fermé
+Fermer les autres onglets
+Fermer les onglets à gauche
+Fermer les onglets à droite
+Nouveau dossier avec la sélection
+Remplacer par
+Aucun nom ne change.
+Saisissez un nom.
+Éléments renommés.
+Retirer l'étiquette
+Nom de l'étiquette
+Créer un raccourci
+Copier vers l'autre volet
+Déplacer vers l'autre volet
+Pivoter à droite
+Pivoter à gauche
+Définir comme arrière-plan
+Installer la police
+Installer le pilote
+Exécuter avec PowerShell
+Afficher ou masquer le volet latéral
+Saisir le chemin
+Tout sélectionner
+Liste des commandes
+Rouge
+Orange
+Jaune
+Vert
+Bleu
+Violet
+Gris
+Étiquette
+Créer
+Rétablir
+Annuler
+Calcul en cours...
+Espace
+Même nom avec numéro
+Remplacer un texte

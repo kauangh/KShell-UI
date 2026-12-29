@@ -12,8 +12,8 @@ KShell UI, Windows के इंटरफ़ेस की जगह अपना
 
 ## डाउनलोड
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): सब कुछ
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): केवल स्टोर
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): सब कुछ
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): केवल स्टोर
 
 ## ज़रूरी
 
@@ -30,3 +30,6 @@ KShell UI, Windows के इंटरफ़ेस की जगह अपना
 ## लाइसेंस
 
 MIT. इसे खुलकर इस्तेमाल करें, बदलें, बेचें और साझा करें। बस @kauan_prog का श्रेय और लाइसेंस का पाठ बनाए रखें।
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

@@ -54,7 +54,7 @@ namespace Config {
     // Um item por vez: na seleção única, limpar e somar gera erro no WPF.
     void Limpar() { if (L.SelectionMode == SelectionMode.Single) L.SelectedItem = null; else L.SelectedItems.Clear(); }
     void Somar(Item i) { if (L.SelectionMode == SelectionMode.Single) L.SelectedItem = i; else L.SelectedItems.Add(i); }
-    List<Item> Filtrar(List<Item> l) { return esc == null ? l : l.FindAll(i => i.Pasta || !esc.SoPasta && esc.Passa(i.Nome ?? "")); }
+    List<Item> Filtrar(List<Item> l) { if (filtro != "") l = l.FindAll(i => (i.Nome ?? "").IndexOf(filtro, StringComparison.CurrentCultureIgnoreCase) >= 0); return esc == null ? l : l.FindAll(i => i.Pasta || !esc.SoPasta && esc.Passa(i.Nome ?? "")); }
     void Escreve() { if (nome == null || mexendo) return; var l = Sel().FindAll(i => i.Pasta == esc.SoPasta); if (l.Count == 0) return; nome.Text = l.Count == 1 ? l[0].Nome : string.Join(" ", l.ConvertAll(i => "\"" + i.Nome + "\"").ToArray()); }
 
     string Completo(string n) {

@@ -12,8 +12,8 @@ KShell UI заменяет интерфейс Windows собственными �
 
 ## Скачать
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): всё
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): только магазин
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): всё
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): только магазин
 
 ## Важно
 
@@ -30,3 +30,6 @@ KShell UI заменяет интерфейс Windows собственными �
 ## Лицензия
 
 MIT. Свободно используйте, изменяйте, продавайте и распространяйте. Сохраните лишь указание автора @kauan_prog и текст лицензии.
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

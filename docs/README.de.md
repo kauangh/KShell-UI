@@ -12,8 +12,8 @@ KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, D
 
 ## Herunterladen
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): alles
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): nur der Store
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): alles
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): nur der Store
 
 ## Wichtig
 
@@ -30,3 +30,6 @@ Die Programme tragen eine selbst erstellte Signatur, daher kann SmartScreen warn
 ## Lizenz
 
 MIT. Frei nutzen, ändern, verkaufen und teilen. Nur die Nennung von @kauan_prog und der Lizenztext müssen erhalten bleiben.
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

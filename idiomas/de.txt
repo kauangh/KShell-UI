@@ -1348,3 +1348,83 @@ Windows zeigt diese Liste nur bei eingeschaltetem Standort. Für ein gespeichert
 Standort gesperrt
 Eine Einstellung dieses Computers hält den Standort ausgeschaltet. Nur entfernen, wenn es Ihr eigener ist
 Sperre entfernen
+Kein Element entspricht dem Filter.
+Kein Element hat dieses Etikett.
+Diesen Bereich schließen
+Im anderen Bereich öffnen
+Etikett umbenennen
+Diesen Ordner filtern
+Zwei Bereiche
+Ordner zuerst
+Dateien zuerst
+Ordner und Dateien gemischt
+Seitenleiste
+Ordnergrößen
+Als Verknüpfung einfügen
+Auswahl umkehren
+Vorschau
+Hier entpacken
+In 7z komprimieren
+Es gibt nichts rückgängig zu machen.
+Es gibt nichts zu wiederholen.
+Aktion rückgängig gemacht.
+Aktion wiederholt.
+Im ursprünglichen Ordner gibt es bereits ein Element mit diesem Namen.
+Die Elemente sind nicht mehr im Papierkorb.
+Zwei Elemente hätten denselben Namen.
+Ein Element mit diesem Namen existiert bereits:
+Sie dürfen in diesem Ordner nichts ändern.
+Windows hat den Hintergrund nicht geändert.
+Hintergrund geändert.
+Dieses Windows kann diesen Archivtyp nicht öffnen.
+Diese Datei konnte nicht entpackt werden. Sie hat vielleicht ein Kennwort, ist beschädigt oder braucht ein neueres Windows.
+Wählen Sie Elemente aus nur einem Ordner.
+Zu viele Elemente. Legen Sie sie in einen Ordner und komprimieren Sie diesen.
+Dieses Windows konnte die 7z-Datei nicht erstellen. Verwenden Sie ZIP.
+Archiv erstellt.
+Mit einem erhaltenen Code vergleichen
+Stimmt überein: Die Datei ist mit dem Original identisch.
+Stimmt mit keinem der Codes überein.
+Datei prüfen
+Wiedergabe oder Pause
+Es wurde kein Tab geschlossen.
+Tab duplizieren
+Geschlossenen Tab wieder öffnen
+Andere Tabs schließen
+Tabs links schließen
+Tabs rechts schließen
+Neuer Ordner mit Auswahl
+Ersetzen durch
+Kein Name ändert sich.
+Geben Sie einen Namen ein.
+Elemente umbenannt.
+Etikett entfernen
+Name des Etiketts
+Verknüpfung erstellen
+In den anderen Bereich kopieren
+In den anderen Bereich verschieben
+Nach rechts drehen
+Nach links drehen
+Als Hintergrund festlegen
+Schriftart installieren
+Treiber installieren
+Mit PowerShell ausführen
+Seitenleiste ein- oder ausblenden
+Pfad eingeben
+Alles auswählen
+Befehlsliste
+Rot
+Orange
+Gelb
+Grün
+Blau
+Lila
+Grau
+Etikett
+Erstellen
+Wiederholen
+Rückgängig
+Berechnung läuft...
+Leertaste
+Gleicher Name mit Nummer
+Text ersetzen

@@ -12,8 +12,8 @@ KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop
 
 ## Unduh
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): semuanya
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): hanya toko
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): semuanya
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): hanya toko
 
 ## Penting
 
@@ -30,3 +30,6 @@ Program memakai tanda tangan buatan pembuatnya sendiri, jadi SmartScreen mungkin
 ## Lisensi
 
 MIT. Bebas digunakan, diubah, dijual, dan dibagikan. Cukup pertahankan kredit kepada @kauan_prog dan teks lisensinya.
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

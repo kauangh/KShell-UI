@@ -14,8 +14,8 @@
 
 ## تنزيل
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): كل شيء
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): المتجر فقط
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): كل شيء
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): المتجر فقط
 
 ## مهم
 
@@ -34,3 +34,6 @@
 MIT. استخدمه وعدّله وبعه وشاركه بحرية. فقط احتفظ بنسبة العمل إلى @kauan_prog ونص الترخيص.
 
 </div>
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

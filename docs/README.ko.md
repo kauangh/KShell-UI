@@ -12,8 +12,8 @@ KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 �
 
 ## 다운로드
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): 전체
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): 스토어만
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): 전체
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): 스토어만
 
 ## 중요
 
@@ -30,3 +30,6 @@ KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 �
 ## 라이선스
 
 MIT. 자유롭게 사용, 수정, 판매, 공유할 수 있습니다. @kauan_prog 저작자 표시와 라이선스 문구만 유지하세요.
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

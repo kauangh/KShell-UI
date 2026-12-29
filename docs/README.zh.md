@@ -12,8 +12,8 @@ KShell UI 用自己的任务栏、开始菜单、桌面、文件资源管理器�
 
 ## 下载
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): 全部
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): 仅商店
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): 全部
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): 仅商店
 
 ## 重要
 
@@ -30,3 +30,6 @@ KShell UI 用自己的任务栏、开始菜单、桌面、文件资源管理器�
 ## 许可证
 
 MIT。可自由使用、修改、出售和分享，只需保留对 @kauan_prog 的署名和许可证文本。
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).

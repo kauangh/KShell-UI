@@ -100,6 +100,8 @@ namespace Config {
       try { var i = (pidl != IntPtr.Zero ? Item(pidl) : Item(parse)) as IImagem; if (i != null) { IntPtr h; if (i.GetImage(new TAM { w = px, h = px }, miniatura ? 0 : 4, out h) == 0 && h != IntPtr.Zero) try { var s = DeHBitmap(h); if (s != null && px > 48 && Moldura(s)) s = Pequeno(i, miniatura) as BitmapSource ?? s; if (s != null) return s; } finally { DeleteObject(h); } } } catch { }
       if (parse == null) return null; var n = new INFO(); SHGetFileInfo(parse, 0, ref n, Marshal.SizeOf(n), 0x100); return DeIcone(n.h, true);
     }
+    // Só a prévia do conteúdo; null quando o arquivo não tem.
+    public static ImageSource Miniatura(string c, int px) { try { var i = Item(c) as IImagem; IntPtr h; if (i == null || i.GetImage(new TAM { w = px, h = px }, 8, out h) != 0 || h == IntPtr.Zero) return null; try { return DeHBitmap(h); } finally { DeleteObject(h); } } catch { return null; } }
     public static ImageSource PorExtensao(string ext, bool pasta) { var n = new INFO(); SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x110); return DeIcone(n.h, true); }
     static readonly Dictionary<string, string> tipos = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
     public static string Tipo(string ext, bool pasta) { lock (tipos) { string t; string k = pasta ? "*" : ext; if (tipos.TryGetValue(k, out t)) return t; var n = new INFO(); SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x410); t = string.IsNullOrEmpty(n.tipo) ? (pasta ? "Pasta de arquivos" : ext == "" ? "Arquivo" : "Arquivo " + ext.TrimStart('.').ToUpper()) : n.tipo; tipos[k] = t; return t; } }
@@ -111,9 +113,11 @@ namespace Config {
       if (!ShellExecuteEx(ref e)) { int c = Marshal.GetLastWin32Error(); if (c == 1223) return; int i = (int)e.inst; Dados.Erro(new Exception("abrir " + arq + " " + args + " | erro " + c + " codigo " + i + (Casca.Admin ? " admin" : " comum"))); if (i == 31 || i == 27) { Abrir("rundll32.exe", "shell32.dll,OpenAs_RunDLL " + arq); return; } throw new Falha(i == 5 ? "Acesso negado." : i == 2 || i == 3 ? "O arquivo ou o atalho não foi encontrado." : "O Windows não abriu este item."); }
     }
     // f: 1 mover, 2 copiar, 3 excluir, 4 renomear. Roda em outra thread com a janela de progresso do Windows.
-    public static void Operar(int f, IList<string> de, string para, bool lixeira, IntPtr dona, Action<bool> fim, bool novoNome = false) {
+    public static void Operar(int f, IList<string> de, string para, bool lixeira, IntPtr dona, Action<bool> fim, bool novoNome = false, bool gravar = true) {
       var t = new Thread(() => {
+        var depois = Desfazer.Antes(f, de, para, lixeira, novoNome, gravar);
         var o = new OPER { h = dona, f = f, de = string.Join("\0", de) + "\0", para = para == null ? null : para + "\0", flags = (short)(0x200 | (lixeira ? 0x40 : 0) | (f != 3 ? 0x40 : 0) | (novoNome ? 8 : 0)) }; bool ok = false; try { ok = SHFileOperation(ref o) == 0 && !o.cancel; } catch { }
+        if (depois != null) try { depois(); } catch (Exception e) { Dados.Erro(e); }
         if (fim != null) Application.Current.Dispatcher.BeginInvoke((Action)(() => fim(ok)));
       }) { IsBackground = false }; t.SetApartmentState(ApartmentState.STA); t.Start();
     }

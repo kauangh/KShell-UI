@@ -12,8 +12,8 @@ O KShell UI substitui a interface do Windows por barra de tarefas, menu Iniciar,
 
 ## Baixar
 
-- [KShell-UI-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.7.3.exe): tudo
-- [Universal-Store-Setup-2.7.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.7.3.exe): só a loja
+- [KShell-UI-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.8.0.exe): tudo
+- [Universal-Store-Setup-2.8.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.8.0.exe): só a loja
 
 ## Importante
 
@@ -30,3 +30,6 @@ Os programas têm uma assinatura feita pelo próprio autor, então o SmartScreen
 ## Licença
 
 MIT. Pode usar, mudar, vender e compartilhar à vontade. Só mantenha os créditos a @kauan_prog e o texto da licença.
+
+---
+Several file explorer features were inspired by [Files](https://github.com/files-community/Files) (MIT License).
