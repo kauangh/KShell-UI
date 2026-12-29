@@ -1428,3 +1428,5 @@ Calculando...
 Espacio
 Mismo nombre con número
 Reemplazar un texto
+No se pudo abrir este archivo. Puede tener contraseña o estar dañado.
+Copiado. Ahora pégalo en la carpeta que quieras.

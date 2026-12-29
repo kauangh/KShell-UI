@@ -1428,3 +1428,5 @@ Calculando...
 Espaço
 Mesmo nome com número
 Trocar um texto
+Não foi possível abrir este arquivo. Ele pode ter senha ou estar com defeito.
+Copiado. Agora cole na pasta que quiser.

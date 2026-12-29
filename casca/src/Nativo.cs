@@ -102,7 +102,10 @@ namespace Config {
     }
     // Só a prévia do conteúdo; null quando o arquivo não tem.
     public static ImageSource Miniatura(string c, int px) { try { var i = Item(c) as IImagem; IntPtr h; if (i == null || i.GetImage(new TAM { w = px, h = px }, 8, out h) != 0 || h == IntPtr.Zero) return null; try { return DeHBitmap(h); } finally { DeleteObject(h); } } catch { return null; } }
-    public static ImageSource PorExtensao(string ext, bool pasta) { var n = new INFO(); SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x110); return DeIcone(n.h, true); }
+    [DllImport("shell32.dll", EntryPoint = "#727")] static extern int SHGetImageList(int t, ref Guid g, out IntPtr l);
+    [DllImport("comctl32.dll")] static extern IntPtr ImageList_GetIcon(IntPtr l, int i, int f);
+    // grande = true usa o ícone de 48 pontos do sistema.
+    public static ImageSource PorExtensao(string ext, bool pasta, bool grande = false) { var n = new INFO(); if (grande) try { SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x4010); var g = new Guid("46EB5926-582E-4017-9FDF-E8998DAA0950"); IntPtr l; if (SHGetImageList(2, ref g, out l) == 0) { var r = DeIcone(ImageList_GetIcon(l, n.i, 1), true); if (r != null) return r; } } catch { } n = new INFO(); SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x110); return DeIcone(n.h, true); }
     static readonly Dictionary<string, string> tipos = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
     public static string Tipo(string ext, bool pasta) { lock (tipos) { string t; string k = pasta ? "*" : ext; if (tipos.TryGetValue(k, out t)) return t; var n = new INFO(); SHGetFileInfo(pasta ? "pasta" : "x" + ext, pasta ? 0x10 : 0x80, ref n, Marshal.SizeOf(n), 0x410); t = string.IsNullOrEmpty(n.tipo) ? (pasta ? "Pasta de arquivos" : ext == "" ? "Arquivo" : "Arquivo " + ext.TrimStart('.').ToUpper()) : n.tipo; tipos[k] = t; return t; } }
 

@@ -1428,3 +1428,5 @@ Menghitung...
 Spasi
 Nama sama dengan nomor
 Ganti teks
+File ini tidak bisa dibuka. Mungkin memakai kata sandi atau rusak.
+Disalin. Sekarang tempel di folder mana pun.

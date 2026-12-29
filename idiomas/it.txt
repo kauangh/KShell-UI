@@ -1428,3 +1428,5 @@ Calcolo in corso...
 Spazio
 Stesso nome con numero
 Sostituisci un testo
+Impossibile aprire questo file. Potrebbe avere una password o essere danneggiato.
+Copiato. Ora incolla nella cartella che vuoi.

@@ -1428,3 +1428,5 @@ Calculating...
 Space
 Same name with a number
 Replace text
+Couldn't open this file. It may have a password or be damaged.
+Copied. Now paste it in any folder.

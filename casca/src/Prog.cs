@@ -35,7 +35,7 @@ namespace Config {
 #if TESTE
       if (m == "/provas") { Novo(); Mais.Provas(a[1]); return 0; }
 #endif
-      if (m == "/escolher") { try { return a.Length > 2 ? Janela.Escolher(a[1], a[2]) : 2; } catch (Exception e) { Dados.Erro(e); return 2; } } if (m == "/pasta") return Pasta(a.Length > 1 ? a[1] : null); if (m == "/arquivos") return Janela.Rodar(a.Length > 1 ? a[1] : null, a.Length > 2 ? a[2] : null, false); if (m == "/barra") { Completo = a.Length > 1 && a[1] == "completo"; return Interface(); } if (m == "/mesa") return Mesa.Rodar(); if (m == "/casca" || m == "/ajudante") return Ajudar(m == "/casca");
+      if (m == "/escolher") { try { return a.Length > 2 ? Janela.Escolher(a[1], a[2]) : 2; } catch (Exception e) { Dados.Erro(e); return 2; } } if (m == "/pasta") return Pasta(a.Length > 1 ? a[1] : null); if (m == "/arquivos") System.Threading.ThreadPool.QueueUserWorkItem(_ => Zips.Limpar()); if (m == "/arquivos") return Janela.Rodar(a.Length > 1 ? a[1] : null, a.Length > 2 ? a[2] : null, false); if (m == "/barra") { Completo = a.Length > 1 && a[1] == "completo"; return Interface(); } if (m == "/mesa") return Mesa.Rodar(); if (m == "/casca" || m == "/ajudante") return Ajudar(m == "/casca");
       // Aberta sem administrador: passa a vez para a tarefa, que já tem a permissão e não pergunta.
       if (!Casca.Admin && !Casca.Rodando && Casca.TemTarefa && Casca.RodarTarefa()) return 0; return Vigiar(SemExplorer);
     }

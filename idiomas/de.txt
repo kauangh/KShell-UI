@@ -1428,3 +1428,5 @@ Berechnung läuft...
 Leertaste
 Gleicher Name mit Nummer
 Text ersetzen
+Diese Datei konnte nicht geöffnet werden. Sie hat vielleicht ein Kennwort oder ist beschädigt.
+Kopiert. Jetzt in einen beliebigen Ordner einfügen.
