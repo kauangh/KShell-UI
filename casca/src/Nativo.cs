@@ -200,7 +200,11 @@ namespace Config {
       SetForegroundWindow(h); var f = GetForegroundWindow(); if (f == h) return true; int p, t = f == IntPtr.Zero || IsHungAppWindow(f) ? 0 : GetWindowThreadProcessId(f, out p), eu = GetCurrentThreadId();
       if (t != 0 && t != eu) { bool l = AttachThreadInput(eu, t, true); try { BringWindowToTop(h); SetForegroundWindow(h); } finally { if (l) AttachThreadInput(eu, t, false); } } return GetForegroundWindow() == h;
     }
-    public static void Ativar(IntPtr h) { if (IsIconic(h)) ShowWindowAsync(h, 9); SwitchToThisWindow(h, true); SetForegroundWindow(h); }
+    public static void Ativar(IntPtr h) {
+      // Um pedido só. Restaurar duas vezes fazia o segundo chegar com o jogo já em tela cheia e devolvê-lo ao tamanho pequeno.
+      bool m = IsIconic(h); SwitchToThisWindow(h, true); if (!m) { SetForegroundWindow(h); return; }
+      var t = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromMilliseconds(450) }; t.Tick += (o, e) => { t.Stop(); if (IsIconic(h)) ShowWindowAsync(h, 9); else { int a, b; GetWindowThreadProcessId(h, out a); GetWindowThreadProcessId(GetForegroundWindow(), out b); if (a != b) SetForegroundWindow(h); } }; t.Start();
+    }
     public static void Minimizar(IntPtr h) { ShowWindowAsync(h, 6); }
     public static void Fechar(IntPtr h) { PostMessage(h, 0x112, (IntPtr)0xF060, IntPtr.Zero); }
     public static bool Meu(IntPtr h) { int p; GetWindowThreadProcessId(h, out p); return p == System.Diagnostics.Process.GetCurrentProcess().Id; }

@@ -17,6 +17,12 @@ namespace Config {
     [DllImport("user32.dll")] static extern int DisplayConfigSetDeviceInfo(byte[] b);
     static DEVMODE Novo() { var d = new DEVMODE(); d.tam = (ushort)Marshal.SizeOf(d); return d; }
     public static DEVMODE Atual() { var d = Novo(); EnumDisplaySettings(null, -1, ref d); return d; }
+    // Jogos trocam a resolução só por um tempo: a atual fica diferente da que está gravada no Windows.
+    public static bool Temporaria { get {
+#if TESTE
+      if (System.IO.File.Exists(@"C:\jogo.txt")) return true;
+#endif
+      try { var g = Novo(); if (!EnumDisplaySettings(null, -2, ref g) || g.larg == 0) return false; var a = Atual(); return a.larg != g.larg || a.alt != g.alt; } catch { return false; } } }
     public static List<DEVMODE> Modos() { var l = new List<DEVMODE>(); var d = Novo(); for (int i = 0; EnumDisplaySettings(null, i, ref d); i++) { if (d.bits == 32 && d.larg >= 800) l.Add(d); d = Novo(); } return l; }
     public static void Mudar(DEVMODE d) {
       d.campos = 0x80000 | 0x100000 | 0x400000 | 0x80; int r = ChangeDisplaySettings(ref d, 2); if (r != 0) throw new Falha("Esse modo de vídeo não é aceito pelo monitor.");

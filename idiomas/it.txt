@@ -1633,3 +1633,6 @@ Gestione attività di KShell UI richiede Windows a 64 bit.
 Devi essere amministratore per sostituire Gestione attività.
 Gestione attività di KShell UI non è installato.
 Finestra
+Il tempo è scaduto prima della conferma sul dispositivo.
+Il dispositivo non ha accettato. Elimina questo computer dall'elenco Bluetooth del dispositivo, mettilo in modalità di associazione e riprova.
+Il dispositivo non è pronto. Mettilo in modalità di associazione e riprova.

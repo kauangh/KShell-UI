@@ -34,7 +34,7 @@ namespace Config {
         if (n == 0) c.Children.Add(Ui.Aviso("Nada novo foi encontrado. Mouses e teclados Bluetooth LE só aparecem no assistente do Windows.")); c.Children.Add(Ui.Cartao("E8A7", "Assistente do Windows", "Para aparelhos Bluetooth LE, TVs e adaptadores sem fio", Ui.Botao("Abrir", () => Exec.Abrir("DevicePairingWizard.exe")))); Pares(p, c, l); }, m => { b.IsEnabled = true; c.Children.Remove(g); Ui.Recado(m); });
     }
     static bool Perguntar(string cod, bool confirmar) {
-      bool r = false; var e = new ManualResetEvent(!confirmar); Ui.Jan.Dispatcher.Invoke((Action)(() => Ui.Dialogo("Emparelhar dispositivo", confirmar ? "Este código aparece igual no aparelho?\n\n" + cod : "Digite este código no aparelho:\n\n" + cod, confirmar ? "Sim, conectar" : null, () => { r = true; e.Set(); }, confirmar ? "Cancelar" : "Fechar", () => e.Set()))); return e.WaitOne(30000) && r || !confirmar;
+      bool r = false; var e = new ManualResetEvent(!confirmar); Ui.Jan.Dispatcher.Invoke((Action)(() => Ui.Dialogo("Emparelhar dispositivo", confirmar ? "Este código aparece igual no aparelho?\n\n" + cod : "Digite este código no aparelho:\n\n" + cod, confirmar ? "Sim, conectar" : null, () => { r = true; e.Set(); }, confirmar ? "Cancelar" : "Fechar", () => e.Set()))); return e.WaitOne(90000) && r || !confirmar;
     }
 
     public static void Impressoras(Pg p) {

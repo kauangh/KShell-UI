@@ -67,6 +67,24 @@ namespace Config {
 #if TESTE
       if (!perguntar("123456", true)) throw new Falha("Pareamento cancelado."); return;
 #else
+      nota = /*~*/"Emparelhar " + Tipo(a) + " em " + Win.Compilacao; try { Tentar(a, janela, perguntar); Anotar(/*~*/"deu certo"); } catch (Exception e) { Anotar(/*~*/"falhou: " + (e.InnerException ?? e)); throw; } finally { Guardar(); }
+#endif
+    }
+    // Guarda o passo a passo da última vez em bluetooth.log, sem o endereço nem o código, para dar para achar o motivo de uma falha.
+    static string nota = ""; static void Anotar(string t) { nota += "\r\n  " + DateTime.Now.ToString("HH:mm:ss.f") + " " + t; }
+    static void Guardar() { try { var f = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), @"Interface\bluetooth.log"); if (System.IO.File.Exists(f) && new System.IO.FileInfo(f).Length > 60000) System.IO.File.Delete(f); System.IO.File.AppendAllText(f, DateTime.Now + " " + nota + "\r\n\r\n"); } catch { } }
+    static bool Lembrado(ulong e, bool aut) { var h = Radio(); if (h == IntPtr.Zero) return false; try { var d = new INFO { end = e }; d.t = Marshal.SizeOf(d); return BluetoothGetDeviceInfo(h, ref d) == 0 && (aut ? d.autenticado != 0 : d.lembrado != 0 || d.autenticado != 0); } finally { CloseHandle(h); } }
+    static void Tentar(Aparelho a, IntPtr janela, Func<string, bool, bool> perguntar) {
+      var h = Radio(); if (h == IntPtr.Zero) throw new Falha("Ligue o Bluetooth primeiro."); CloseHandle(h); if (Lembrado(a.Endereco, false)) { ulong e = a.Endereco; Anotar(/*~*/"apagando registro antigo: " + BluetoothRemoveDevice(ref e)); System.Threading.Thread.Sleep(800); }
+      int r = -1; bool recusou = false; string pin = "0000"; Func<int, string, string> resp = (k, cod) => { if (k == 8 && !perguntar(cod, true)) { recusou = true; return null; } if (k == 2) perguntar(cod, false); return k == 4 ? pin : ""; };
+      try { r = WinRt.Parear(a.Endereco, resp, Anotar); if (r == 9 && !recusou) { Anotar(/*~*/"segunda tentativa"); pin = "1234"; System.Threading.Thread.Sleep(1500); r = WinRt.Parear(a.Endereco, resp, Anotar); } } catch (Exception e) { Anotar(/*~*/"caminho novo: " + (e.InnerException ?? e)); r = -1; }
+      if (r == 0 || r == 3) return; if (recusou) throw new Falha("Pareamento cancelado.");
+      // Alguns aparelhos ficam emparelhados mesmo quando o Windows responde com erro.
+      for (int i = 0; i < 6; i++) { if (Lembrado(a.Endereco, true)) { Anotar(/*~*/"emparelhado apesar do código " + r); return; } System.Threading.Thread.Sleep(400); }
+      if (r == -1) { Anotar(/*~*/"caminho antigo"); Antigo(a, janela, perguntar); return; }
+      throw new Falha(r == 7 || r == 14 ? "O tempo acabou antes da confirmação no aparelho." : r == 9 || r == 18 || r == 4 ? "O aparelho não aceitou. Apague este computador da lista de Bluetooth do aparelho, coloque-o em modo de pareamento e tente de novo." : r == 1 || r == 2 ? "O aparelho não está pronto. Coloque-o em modo de pareamento e tente de novo." : "O pareamento não foi concluído. Coloque o aparelho em modo de pareamento e tente de novo (código " + r + ").");
+    }
+    static void Antigo(Aparelho a, IntPtr janela, Func<string, bool, bool> perguntar) {
       var h = Radio(); if (h == IntPtr.Zero) throw new Falha("Ligue o Bluetooth primeiro.");
       try {
         var d = new INFO { end = a.Endereco }; d.t = Marshal.SizeOf(d); BluetoothGetDeviceInfo(h, ref d);
@@ -79,14 +97,13 @@ namespace Config {
             else if (metodo == 1) { var pin = System.Text.Encoding.ASCII.GetBytes("0000"); pin.CopyTo(r, 12); r[28] = 4; }
             else if (metodo == 5) ok = false;
             if (metodo == 3 || metodo == 4) BitConverter.GetBytes(num).CopyTo(r, 12);
-            r[44] = (byte)(ok ? 0 : 1); BluetoothSendAuthenticationResponseEx(h, r);
+            r[44] = (byte)(ok ? 0 : 1); Anotar(/*~*/"resposta " + metodo + ": " + BluetoothSendAuthenticationResponseEx(h, r));
           } catch { } return true;
         };
         IntPtr reg; int e = BluetoothRegisterForAuthenticationEx(ref d, out reg, cb, IntPtr.Zero); if (e != 0) throw new Falha("Não foi possível iniciar o pareamento (código " + e + ").");
         try { e = BluetoothAuthenticateDeviceEx(janela, h, ref d, IntPtr.Zero, 4); } finally { BluetoothUnregisterAuthentication(reg); GC.KeepAlive(cb); }
-        if (e != 0 && e != 259) throw new Falha("O pareamento não foi concluído. Coloque o aparelho em modo de pareamento e tente de novo (código " + e + ").");
+        Anotar(/*~*/"autenticar " + e); if (e != 0 && e != 259 && !Lembrado(a.Endereco, true)) throw new Falha("O pareamento não foi concluído. Coloque o aparelho em modo de pareamento e tente de novo (código " + e + ").");
       } finally { CloseHandle(h); }
-#endif
     }
     public static string Tipo(Aparelho a) {
       if (a.IdLE != null) return "Bluetooth LE"; uint m = (a.Classe >> 8) & 31, s = (a.Classe >> 2) & 63;

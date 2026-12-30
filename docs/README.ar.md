@@ -16,8 +16,8 @@
 
 ## تنزيل
 
-- [KShell-UI-Setup-3.0.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.1.exe): كل شيء
-- [Universal-Store-Setup-3.0.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.1.exe): المتجر فقط
+- [KShell-UI-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.2.exe): كل شيء
+- [Universal-Store-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.2.exe): المتجر فقط
 
 **بعد التثبيت، سجّل الخروج من Windows ثم سجّل الدخول مرة أخرى.** هذا ضروري ليحل KShell UI محل الواجهة الأصلية.
 

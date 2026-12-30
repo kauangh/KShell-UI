@@ -7,7 +7,7 @@ cd "$(dirname "$0")"; mkdir -p build
 ../assinatura/assinar.sh ../config/build/Configuracoes.exe ../casca/build/Interface.exe ../gerente/build/KShellTaskmgr.exe ../unistore/build/UniversalStore.exe ../casca/build/Dialogo64.dll ../casca/build/Dialogo32.dll
 W=${WPF_GAC:-/tmp/wp3/drive_c/windows/mono/mono-2.0/lib/mono/gac}
 R=""; for a in PresentationFramework PresentationCore WindowsBase System.Xaml; do R="$R -r:$(find $W/$a -name $a.dll | head -1)"; done
-python3 ../idiomas/marcar.py build/src src/*.cs ../casca/src/Ui.cs ../config/src/Core.cs ../config/src/Casca.cs ../config/src/Textos.cs ../config/src/Elevar.cs
+python3 ../idiomas/marcar.py build/src src/*.cs ../casca/src/Ui.cs ../config/src/Core.cs ../config/src/Casca.cs ../config/src/Textos.cs ../config/src/Elevar.cs ../config/src/Lugar.cs
 fazer() { # saída | nome | pasta do ícone | opções
   sed "s/\"FileDescription\", \"KShell UI\"/\"FileDescription\", \"$2 Setup\"/; s/\"ProductName\", \"KShell UI\"/\"ProductName\", \"$2\"/; s#res/icone.ico#$3/icone.ico#" ../casca/build/app.rc > build/app.rc
   x86_64-w64-mingw32-windres --use-temp-file --preprocessor=cat -O res -i build/app.rc -o build/app.res

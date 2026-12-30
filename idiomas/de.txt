@@ -1633,3 +1633,6 @@ Der Task-Manager von KShell UI benötigt 64-Bit-Windows.
 Zum Ersetzen des Task-Managers sind Administratorrechte nötig.
 Der Task-Manager von KShell UI ist nicht installiert.
 Fenster
+Die Zeit ist abgelaufen, bevor am Gerät bestätigt wurde.
+Das Gerät hat abgelehnt. Entfernen Sie diesen Computer aus der Bluetooth-Liste des Geräts, aktivieren Sie den Kopplungsmodus und versuchen Sie es erneut.
+Das Gerät ist nicht bereit. Aktivieren Sie den Kopplungsmodus und versuchen Sie es erneut.

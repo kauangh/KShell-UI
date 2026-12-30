@@ -102,7 +102,7 @@ namespace UniversalStore
         {
             var w = (Window)XamlReader.Parse(T.Xaml(Res.Texto(nome)));
             w.Icon = Icone();
-            w.SourceInitialized += (o, e) => Barra(w);
+            w.SourceInitialized += (o, e) => Barra(w); if (nome == "Janela.xaml") Lugar.SempreCaber(w);
             return w;
         }
 

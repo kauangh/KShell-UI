@@ -1633,3 +1633,6 @@ The KShell UI Task Manager needs 64-bit Windows.
 You need to be an administrator to replace Task Manager.
 The KShell UI Task Manager isn't installed.
 Window
+Time ran out before it was confirmed on the device.
+The device didn't accept. Remove this computer from the device's Bluetooth list, put it in pairing mode and try again.
+The device isn't ready. Put it in pairing mode and try again.

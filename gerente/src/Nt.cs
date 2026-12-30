@@ -69,6 +69,7 @@ namespace Config {
     [DllImport("user32.dll")] static extern int GetWindowThreadProcessId(IntPtr h, out int p);
     [DllImport("dwmapi.dll")] static extern int DwmGetWindowAttribute(IntPtr h, int a, out int v, int t);
     [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+    [DllImport("user32.dll")] static extern IntPtr GetForegroundWindow();
     [DllImport("user32.dll")] static extern void SwitchToThisWindow(IntPtr h, bool a);
     [DllImport("user32.dll")] public static extern bool ShowWindowAsync(IntPtr h, int c);
     [DllImport("user32.dll")] public static extern bool PostMessage(IntPtr h, int m, IntPtr w, IntPtr l);
@@ -79,7 +80,11 @@ namespace Config {
         var j = new Janela { H = h, Titulo = s.ToString(), Travada = IsHungAppWindow(h) }; IntPtr dona = h; if (cl == "ApplicationFrameWindow") { var f = FindWindowEx(h, IntPtr.Zero, "Windows.UI.Core.CoreWindow", null); if (f != IntPtr.Zero) dona = f; } GetWindowThreadProcessId(dona, out j.Pid); l.Add(j); return true;
       }, IntPtr.Zero); return l;
     }
-    public static void Ativar(IntPtr h) { if (IsIconic(h)) ShowWindowAsync(h, 9); SwitchToThisWindow(h, true); SetForegroundWindow(h); }
+    public static void Ativar(IntPtr h) {
+      // Um pedido só. Restaurar duas vezes fazia o segundo chegar com o jogo já em tela cheia e devolvê-lo ao tamanho pequeno.
+      bool m = IsIconic(h); SwitchToThisWindow(h, true); if (!m) { SetForegroundWindow(h); return; }
+      var t = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromMilliseconds(450) }; t.Tick += (o, e) => { t.Stop(); if (IsIconic(h)) ShowWindowAsync(h, 9); else { int a, b; GetWindowThreadProcessId(h, out a); GetWindowThreadProcessId(GetForegroundWindow(), out b); if (a != b) SetForegroundWindow(h); } }; t.Start();
+    }
 
     // ---- o gerenciador original. Com esta opção de depuração o Windows abre o arquivo dele, e não o que está registrado no lugar.
     [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)] struct INI { public int cb; public string a, b, c; public int d, e, f, g, h, i, j, k; public short l, m; public IntPtr n, o, p, q; }

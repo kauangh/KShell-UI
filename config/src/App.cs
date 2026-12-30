@@ -37,7 +37,7 @@ namespace Config {
       jan.PreviewKeyDown += (o, e) => { if (e.Key == Key.System && e.SystemKey == Key.Left) Voltar(); if (e.Key == Key.F && Keyboard.Modifiers == ModifierKeys.Control) busca.Focus(); };
       jan.Deactivated += (o, e) => pop.IsOpen = false; jan.Closed += (o, e) => Sair();
       jan.SourceInitialized += (o, e) => { var h = new WindowInteropHelper(jan).Handle; try { Win.SetWindowLong(h, -16, Win.GetWindowLong(h, -16) & ~0x80000); } catch { } Ui.Barra(); HwndSource.FromHwnd(h).AddHook(Mensagem); };
-      string ini = a.Length > 1 && a[0] == "/pagina" ? a[1] : "inicio"; Abrir(Mapa.Por(ini)); Ajustar();
+      Lugar.SempreCaber(jan); string ini = a.Length > 1 && a[0] == "/pagina" ? a[1] : "inicio"; Abrir(Mapa.Por(ini)); Ajustar();
 #if TESTE
       if (a.Length > 0 && a[0] == "/fotos") jan.Loaded += (o, e) => Fotos(a);
 #endif

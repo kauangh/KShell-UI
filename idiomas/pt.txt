@@ -1633,3 +1633,6 @@ O Gerenciador de Tarefas do KShell UI precisa do Windows de 64 bits.
 É preciso ser administrador para trocar o Gerenciador de Tarefas.
 O Gerenciador de Tarefas do KShell UI não está instalado.
 Janela
+O tempo acabou antes da confirmação no aparelho.
+O aparelho não aceitou. Apague este computador da lista de Bluetooth do aparelho, coloque-o em modo de pareamento e tente de novo.
+O aparelho não está pronto. Coloque-o em modo de pareamento e tente de novo.

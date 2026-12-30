@@ -270,6 +270,32 @@ namespace Config {
       var r = Esperar(pr.GetMethod("UnpairAsync").Invoke(P(di, d, "Pairing"), null), ur);
       if (Convert.ToInt32(P(ur, r, "Status")) > 1) throw new Falha("O Windows não conseguiu remover o dispositivo.");
     }
+    // Recebe o pedido do Windows durante o emparelhamento. O tipo certo do evento só é conhecido na hora.
+    class Receptor {
+      public Func<int, string, string> Responder; public Action<string> Nota;
+      public void Ao<S, A>(S s, A a) {
+        var t = typeof(A); object ad = null; var g = t.GetMethod("GetDeferral");
+        try {
+          ad = g.Invoke(a, null); int k = Convert.ToInt32(t.GetProperty("PairingKind").GetValue(a, null)); string pin = ""; try { pin = t.GetProperty("Pin").GetValue(a, null) as string ?? ""; } catch { } Nota("pedido tipo " + k); var r = Responder(k, pin); Nota(r == null ? "recusado" : "aceito");
+          if (r != null) { if (k == 4) t.GetMethod("Accept", new[] { typeof(string) }).Invoke(a, new object[] { r }); else t.GetMethod("Accept", Type.EmptyTypes).Invoke(a, null); }
+        } catch (Exception e) { Nota("pedido: " + (e.InnerException ?? e)); } finally { if (ad != null) try { g.ReturnType.GetMethod("Complete").Invoke(ad, null); } catch (Exception e) { Nota("fim: " + e.Message); } }
+      }
+    }
+    // Emparelha pelo mesmo caminho do app Configurações do Windows, que também instala o áudio, o teclado e os outros serviços do aparelho.
+    // tipos de pedido: 1 só confirmar, 2 mostrar código, 4 digitar código, 8 comparar códigos. Volta 0 ou 3 se deu certo; -1 se o aparelho não foi achado.
+    public static int Parear(ulong end, Func<int, string, string> responder, Action<string> nota) {
+      const string en = "Windows.Devices.Enumeration"; var bd = T("Windows.Devices.Bluetooth.BluetoothDevice", "Windows.Devices.Bluetooth"); var di = T(en + ".DeviceInformation", en); var pr = T(en + ".DeviceInformationPairing", en); var cp = T(en + ".DeviceInformationCustomPairing", en); var ar = T(en + ".DevicePairingRequestedEventArgs", en); var kd = T(en + ".DevicePairingKinds", en); var rs = T(en + ".DevicePairingResult", en); var ur = T(en + ".DeviceUnpairingResult", en);
+      Func<object> achar = () => {
+        object inf = null; try { var d = Esperar(bd.GetMethod("FromBluetoothAddressAsync", new[] { typeof(ulong) }).Invoke(null, new object[] { end }), bd); if (d != null) inf = P(bd, d, "DeviceInformation"); } catch (Exception e) { nota("achar: " + (e.InnerException ?? e).Message); }
+        if (inf != null) return inf; var sel = (string)bd.GetMethod("GetDeviceSelectorFromBluetoothAddress", new[] { typeof(ulong) }).Invoke(null, new object[] { end }); var col = T(en + ".DeviceInformationCollection", en); foreach (var x in (System.Collections.IEnumerable)Esperar(di.GetMethod("FindAllAsync", new[] { typeof(string) }).Invoke(null, new object[] { sel }), col, 40000)) return x; return null;
+      };
+      var info = achar(); if (info == null) { nota("aparelho não encontrado"); return -1; } var par = P(di, info, "Pairing");
+      // Um emparelhamento antigo, que só um dos lados ainda guarda, faz o novo falhar.
+      if ((bool)P(pr, par, "IsPaired")) { nota("desfazendo o antigo"); Esperar(pr.GetMethod("UnpairAsync").Invoke(par, null), ur); System.Threading.Thread.Sleep(1200); info = achar(); if (info == null) return -1; par = P(di, info, "Pairing"); }
+      nota("pode emparelhar: " + P(pr, par, "CanPair")); var cu = P(pr, par, "Custom"); var add = cp.GetMethod("add_PairingRequested"); var rec = new Receptor { Responder = responder, Nota = nota }; var ev = Delegate.CreateDelegate(add.GetParameters()[0].ParameterType, rec, typeof(Receptor).GetMethod("Ao").MakeGenericMethod(cp, ar)); var ficha = add.Invoke(cu, new object[] { ev });
+      try { var r = Esperar(cp.GetMethod("PairAsync", new[] { kd }).Invoke(cu, new[] { Enum.ToObject(kd, 15) }), rs, 120000); int st = Convert.ToInt32(P(rs, r, "Status")); nota("resultado " + st); return st; }
+      finally { try { cp.GetMethod("remove_PairingRequested").Invoke(cu, new[] { ficha }); } catch { } GC.KeepAlive(ev); GC.KeepAlive(rec); }
+    }
     public static void LimparAreaTransferencia() { T("Windows.ApplicationModel.DataTransfer.Clipboard", "Windows.ApplicationModel.DataTransfer").GetMethod("ClearHistory").Invoke(null, null); }
   }
 }

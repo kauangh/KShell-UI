@@ -1633,3 +1633,6 @@ Pengelola Tugas KShell UI memerlukan Windows 64-bit.
 Anda harus menjadi administrator untuk mengganti Pengelola Tugas.
 Pengelola Tugas KShell UI tidak terpasang.
 Jendela
+Waktu habis sebelum dikonfirmasi di perangkat.
+Perangkat menolak. Hapus komputer ini dari daftar Bluetooth perangkat, aktifkan mode pemasangan, lalu coba lagi.
+Perangkat belum siap. Aktifkan mode pemasangan, lalu coba lagi.

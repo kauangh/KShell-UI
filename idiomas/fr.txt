@@ -1633,3 +1633,6 @@ Le Gestionnaire des tâches de KShell UI nécessite Windows 64 bits.
 Vous devez être administrateur pour remplacer le Gestionnaire des tâches.
 Le Gestionnaire des tâches de KShell UI n'est pas installé.
 Fenêtre
+Le délai a expiré avant la confirmation sur l'appareil.
+L'appareil a refusé. Supprimez cet ordinateur de la liste Bluetooth de l'appareil, mettez-le en mode d'association et réessayez.
+L'appareil n'est pas prêt. Mettez-le en mode d'association et réessayez.
