@@ -1,3 +1,3 @@
-versao=3.1.1
-arquivo=KShell-UI-Setup-3.1.1.exe
-sha256=bd67441f6c1cc0a8176d904bb6b3c1e2b36a02eaf12f29b4333a60ebacbdc0d1
+versao=3.1.2
+arquivo=KShell-UI-Setup-3.1.2.exe
+sha256=79897972dc1b2a1b76b3e37cc525934f8b6febd2d94c9bc26e3457064367ba2c

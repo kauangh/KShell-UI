@@ -14,8 +14,8 @@ KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 �
 
 ## 다운로드
 
-- [KShell-UI-Setup-3.1.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.1.exe): 전체
-- [Universal-Store-Setup-3.1.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.1.exe): 스토어만
+- [KShell-UI-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.2.exe): 전체
+- [Universal-Store-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.2.exe): 스토어만
 
 **설치 후 Windows에서 로그아웃했다가 다시 로그인하세요.** KShell UI가 원래 인터페이스를 대체하려면 필요합니다.
 

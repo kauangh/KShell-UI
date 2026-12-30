@@ -14,7 +14,7 @@ using System.Windows.Media.Imaging;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("KShell UI Setup")]
-[assembly: AssemblyVersion("3.1.1.0")]
+[assembly: AssemblyVersion("3.1.2.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace Config {
@@ -72,14 +72,14 @@ namespace Config {
     }
 #if SOLOJA
     public static void CriarAtalhos(bool mesa) {
-      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "3.1.1"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
+      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "3.1.2"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
     }
 #else
     // Os atalhos podem ter sido criados em outro idioma.
     static void TirarAtalhos() { var l = new List<string>(Atalhos); l.AddRange(Nomes_Antigos); foreach (var a in l) if (!TemSoLoja || !a.StartsWith("Universal Store")) foreach (var t in new List<string>(Tx.Todas(a.Split('|')[0]))) Apagar(Path.Combine(Menu, t + ".lnk"), Path.Combine(Mesa, t + ".lnk")); }
     public static void CriarAtalhos(Escolhas e) {
       TirarAtalhos(); foreach (var a in Atalhos) { var p = a.Split('|'); p[0] = Tx.G(p[0]); bool tem = p[1] == "Interface.exe" ? e.Interface : p[1] != "UniversalStore.exe" || e.Store; if (!tem) continue; Atalho(Menu, p); if (e.Mesa && p[3] == "1") Atalho(Mesa, p); }
-      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|3.1.1", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
+      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|3.1.2", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
     }
 #endif
 #if SOLOJA
@@ -125,7 +125,7 @@ Removido = true;
   }
 
   static class Setup {
-    static Window w; static StackPanel corpo; static readonly Dictionary<string, CheckBox> cx = new Dictionary<string, CheckBox>(); static bool ocupado; static Action aoOk;
+    static Window w; static StackPanel corpo; static readonly Dictionary<string, CheckBox> cx = new Dictionary<string, CheckBox>(); static bool ocupado; static Action aoOk, aoNao, tela, antes;
     static Window nomes; static T F<T>(string n) where T : class { return nomes.FindName(n) as T; }
     static System.Windows.Controls.Primitives.UniformGrid grade; static void Sec(string t) { corpo.Children.Add(Ui.Secao(t)); grade = new System.Windows.Controls.Primitives.UniformGrid { Columns = 2, Margin = new Thickness(-3, 0, -3, 0) }; corpo.Children.Add(grade); }
     static void Um(FrameworkElement e) { grade.Children.Add(new Border { Padding = new Thickness(3, 0, 3, 0), Child = e }); }
@@ -140,14 +140,15 @@ Removido = true;
         Idioma); app.Run(); if (Local.Removido) Local.Limpar(); GC.KeepAlive(mx);
     }
     // O conteúdo é refeito quando o idioma muda, para textos, fontes e direção valerem em tudo. A janela é sempre a mesma.
-    static void Montar(Action tela) {
+    static void Montar(Action qual) {
+      tela = qual;
       var app = Application.Current; bool primeira = w == null; app.Resources.MergedDictionaries.Clear(); Ui.AplicarTema(); app.Resources.MergedDictionaries.Add((ResourceDictionary)Ui.Recurso("Tema.xaml")); nomes = (Window)Ui.Recurso("Janela.xaml"); corpo = F<StackPanel>("Corpo"); var ic = F<Image>("Icone");
       if (primeira) { w = nomes; w.Height = Math.Min(w.Height, SystemParameters.WorkArea.Height - 16); w.Width = Math.Min(w.Width, SystemParameters.WorkArea.Width - 16); w.SourceInitialized += (o, e) => Ui.Vidro(w, 2, true); w.Closing += (o, e) => { if (ocupado) e.Cancel = true; }; } else { var c = nomes.Content; nomes.Content = null; w.FlowDirection = nomes.FlowDirection; w.FontFamily = nomes.FontFamily; w.Content = c; }
       #if SOLOJA
       w.Title = F<TextBlock>("Nome").Text = "Universal Store";
 #endif
       using (var s = Assembly.GetExecutingAssembly().GetManifestResourceStream("icone.png")) w.Icon = ic.Source = BitmapFrame.Create(s, BitmapCreateOptions.None, BitmapCacheOption.OnLoad);
-      F<Button>("Min").Click += (o, e) => w.WindowState = WindowState.Minimized; F<Button>("Fecha").Click += (o, e) => w.Close(); F<Button>("Nao").Click += (o, e) => w.Close(); F<Button>("Ok").Click += (o, e) => { if (aoOk != null) aoOk(); }; F<Button>("Tirar").Click += (o, e) => Perguntar();
+      F<Button>("Min").Click += (o, e) => w.WindowState = WindowState.Minimized; F<Button>("Fecha").Click += (o, e) => w.Close(); F<Button>("Nao").Click += (o, e) => { if (aoNao != null) aoNao(); else w.Close(); }; F<Button>("Ok").Click += (o, e) => { if (aoOk != null) aoOk(); }; F<Button>("Tirar").Click += (o, e) => { antes = tela; Montar(Perguntar); };
       tela(); if (primeira) { app.MainWindow = w; Lugar.SempreCaber(w); w.Show(); } else { w.UpdateLayout(); F<Button>("Ok").Focus(); }
     }
     static void Cab(string t, string s) { F<TextBlock>("Titulo").Text = t; F<TextBlock>("Sub").Text = s; F<TextBlock>("Sub").Visibility = s == "" ? Visibility.Collapsed : Visibility.Visible; corpo.Children.Clear(); corpo.LayoutTransform = Transform.Identity; }
@@ -155,7 +156,9 @@ Removido = true;
     static void Caber() {
       var v = corpo.Parent as ScrollViewer; if (v == null) return; w.UpdateLayout(); for (double z = .98; z >= .74 && v.ScrollableHeight > 0; z -= .02) { corpo.LayoutTransform = new ScaleTransform(z, z); w.UpdateLayout(); }
     }
-    static void Botoes(string ok, Action a, string nao, bool tirar) { aoOk = a; var b = F<Button>("Ok"); b.Content = ok; b.Visibility = ok == null ? Visibility.Collapsed : Visibility.Visible; b.IsDefault = true; var n = F<Button>("Nao"); n.Content = nao; n.Visibility = nao == null ? Visibility.Collapsed : Visibility.Visible; F<Button>("Tirar").Visibility = tirar ? Visibility.Visible : Visibility.Collapsed; }
+    static void Botoes(string ok, Action a, string nao, bool tirar) { aoOk = a; aoNao = null; var b = F<Button>("Ok"); b.Style = Ui.E(/*~*/"BotaoAzul"); b.Content = ok; b.Visibility = ok == null ? Visibility.Collapsed : Visibility.Visible; b.IsDefault = true; var n = F<Button>("Nao"); n.IsDefault = false; n.Content = nao; n.Visibility = nao == null ? Visibility.Collapsed : Visibility.Visible; F<Button>("Tirar").Visibility = tirar ? Visibility.Visible : Visibility.Collapsed; }
+    // Apagar pede um clique de propósito: o botão fica vermelho, o Enter cai em Cancelar, e Cancelar volta para a tela de antes.
+    static void Confirmar() { var b = F<Button>("Ok"); b.Style = Ui.E(/*~*/"BotaoVermelho"); b.IsDefault = false; F<Button>("Nao").IsDefault = true; if (antes != null) aoNao = () => { var t = antes; antes = null; Montar(t); }; w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Loaded, (Action)(() => F<Button>("Nao").Focus())); }
     static void Op(string k, string ic, string t, string s, bool v) { var c = new CheckBox { IsChecked = v, VerticalAlignment = VerticalAlignment.Center }; Ui.AutomationNome(c, t); cx[k] = c; c.Click += (o, e) => Depender(); Um(Ui.Cartao(ic, t, s, c)); }
 #if SOLOJA
     static bool V(string k) { return cx[k].IsChecked == true; } static void Depender() { }
@@ -165,8 +168,8 @@ Removido = true;
 
 #endif
     static void Idioma() {
-      string op = Casca.Op("idioma", ""); if (op == "") op = Tx.DoWindows; Action<string> usar = id => { Tx.Usar(id); F<TextBlock>("Titulo").Text = "Escolha o idioma"; F<Button>("Ok").Content = "Avançar"; F<Button>("Nao").Content = "Cancelar"; };
-      Cab("Escolha o idioma", ""); Botoes("Avançar", () => { Casca.Por("idioma", Tx.Id); Montar(Escolher); }, "Cancelar", false);
+      string op = Casca.Op("idioma", ""); if (op == "") op = Tx.DoWindows; Action<string> usar = id => { Tx.Usar(id); F<TextBlock>("Titulo").Text = "Escolha o idioma"; F<Button>("Ok").Content = "Avançar"; F<Button>("Nao").Content = "Cancelar"; F<Button>("Tirar").Content = "Desinstalar"; };
+      Cab("Escolha o idioma", ""); Botoes("Avançar", () => { Casca.Por("idioma", Tx.Id); Montar(Escolher); }, "Cancelar", Local.Instalado);
       grade = new System.Windows.Controls.Primitives.UniformGrid { Columns = 2 }; corpo.Children.Add(grade); foreach (var x0 in Tx.Idiomas) { var x = x0; var b = new RadioButton { Content = x[1], GroupName = "idioma", Style = Ui.E("Idioma"), IsChecked = x[0] == op }; b.Checked += (o, e) => usar(x[0]); Um(b); } usar(op);
     }
 #if SOLOJA
@@ -198,16 +201,16 @@ Removido = true;
       bool mesa = V("mesa"); Passos("Instalando", new List<KeyValuePair<string, Action>> { P("Fechar as versões abertas", Local.Fechar), P("Copiar os programas", Local.Arquivos), P("Criar os atalhos", () => Local.CriarAtalhos(mesa)), P("Abrir sempre como administrador", () => { Casca.TarefaDaLoja(Local.Loja); Casca.IdiomaDaLoja(Tx.Id); }), P("Confiar na assinatura destes programas", () => Local.Confiar(true)) },
         () => { F<TextBlock>("Titulo").Text = "Tudo pronto"; F<TextBlock>("Sub").Text = "Os programas estão no menu Iniciar."; F<TextBlock>("Sub").Visibility = Visibility.Visible; Botoes("Abrir", () => { Process.Start(new ProcessStartInfo(Local.Loja) { UseShellExecute = true }); w.Close(); }, "Fechar", false); });
     }
-    static void Perguntar() { Cab("Desinstalar?", "Remove a Universal Store deste computador. Os programas que você instalou por ela continuam."); Botoes("Desinstalar", () => Passos("Desinstalando", new List<KeyValuePair<string, Action>> { P("Remover a Universal Store", Local.Remover) }, () => { F<TextBlock>("Titulo").Text = "Removido"; Botoes(null, null, "Fechar", false); }), "Cancelar", false); }
+    static void Perguntar() { Cab("Desinstalar?", "Remove a Universal Store deste computador. Os programas que você instalou por ela continuam."); Botoes("Desinstalar", () => Passos("Desinstalando", new List<KeyValuePair<string, Action>> { P("Remover a Universal Store", Local.Remover) }, () => { F<TextBlock>("Titulo").Text = "Removido"; Botoes(null, null, "Fechar", false); }), "Cancelar", false); Confirmar(); }
 #else
     // Atualização pedida pelo próprio KShell UI: mantém tudo como está neste computador e já começa.
-    static void Sozinho() { Escolher(); if (!cx.ContainsKey("mesa")) return; cx["interface"].IsChecked = Local.Tem("Interface.exe"); cx["store"].IsChecked = Local.Tem("UniversalStore.exe"); cx["mesa"].IsChecked = Local.TemNaMesa; Depender(); w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle, (Action)Instalar); }
+    static void Sozinho() { tela = Escolher; Escolher(); if (!cx.ContainsKey("mesa")) return; cx["interface"].IsChecked = Local.Tem("Interface.exe"); cx["store"].IsChecked = Local.Tem("UniversalStore.exe"); cx["mesa"].IsChecked = Local.TemNaMesa; Depender(); w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle, (Action)Instalar); }
     static void Instalar() {
       var e = new Escolhas { Interface = V("interface"), Store = V("store"), Iniciar = V("iniciar"), Inteiro = V("inteiro"), Bloquear = V("bloquear"), Pastas = V("pastas"), Mesa = V("mesa"), Tarefas = V("tarefas") };
       var l = new List<KeyValuePair<string, Action>> { P("Fechar as versões abertas", () => { Local.Fechar(); Casca.MostrarBarraOriginal(); }), P("Copiar os programas", () => Local.Arquivos(e)), P("Criar os atalhos", () => Local.CriarAtalhos(e)), P("Ajustar a entrada no Windows", () => { Local.Entrada(e); Casca.IdiomaDaLoja(Tx.Id); }), P("Confiar na assinatura destes programas", () => Local.Confiar(true)) }; if (e.Interface) l.Add(P("Abrir a interface", Local.Abrir));
       Passos("Instalando", l, () => { F<TextBlock>("Titulo").Text = "Tudo pronto"; F<TextBlock>("Sub").Text = e.Interface ? (e.Inteiro ? "Saia da conta e entre de novo para ela ficar no lugar do Explorer inteiro. " : "") + "A interface já está aberta. Para voltar ao original, use o botão direito em um espaço vazio da barra ou o atalho Voltar ao Windows original." : "Os programas estão no menu Iniciar."; if (Local.Recusou) F<TextBlock>("Sub").Text += "\n\n" + Tx.G("Assinatura") + ": " + Tx.G("O Windows recusou a alteração."); F<TextBlock>("Sub").Visibility = Visibility.Visible; Botoes("Abrir Configurações", () => { Process.Start(new ProcessStartInfo(Casca.Exe("Configuracoes.exe"), e.Interface ? "/pagina interface" : "") { UseShellExecute = true }); w.Close(); }, "Fechar", false); });
     }
-    static void Perguntar() { Cab("Desinstalar?", "Remove a interface, as Configurações e a Universal Store deste computador e devolve a barra, o Iniciar e o Pesquisar do Windows. Os programas que você instalou pela loja continuam."); Botoes("Desinstalar", () => Passos("Desinstalando", new List<KeyValuePair<string, Action>> { P("Devolver o Windows original e remover os programas", Local.Remover) }, () => { F<TextBlock>("Titulo").Text = "Removido"; F<TextBlock>("Sub").Text = "Se o Iniciar original não abrir na hora, saia da conta e entre de novo."; F<TextBlock>("Sub").Visibility = Visibility.Visible; Botoes(null, null, "Fechar", false); }), "Cancelar", false); }
+    static void Perguntar() { Cab("Desinstalar?", "Remove a interface, as Configurações e a Universal Store deste computador e devolve a barra, o Iniciar e o Pesquisar do Windows. Os programas que você instalou pela loja continuam."); Botoes("Desinstalar", () => Passos("Desinstalando", new List<KeyValuePair<string, Action>> { P("Devolver o Windows original e remover os programas", Local.Remover) }, () => { F<TextBlock>("Titulo").Text = "Removido"; F<TextBlock>("Sub").Text = "Se o Iniciar original não abrir na hora, saia da conta e entre de novo."; F<TextBlock>("Sub").Visibility = Visibility.Visible; Botoes(null, null, "Fechar", false); }), "Cancelar", false); Confirmar(); }
 #endif
   }
 }
