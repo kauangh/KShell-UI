@@ -1439,3 +1439,197 @@ Geben Sie den Namen eines Programms, Ordners, Dokuments oder einer Website ein.
 Strg + Umschalt + Eingabe öffnet als Administrator
 Programme
 Alle Dateien
+Windows lässt das Beenden dieses Prozesses nicht zu.
+Nicht gespeicherte Daten verwerfen und herunterfahren
+Wenn dieser Prozess beendet wird, funktioniert Windows nicht mehr oder fährt sofort herunter. Nicht Gespeichertes geht verloren.
+Trotzdem beenden
+Verwendet ein offenes Programm diesen Prozess, wird es geschlossen und nicht Gespeichertes geht verloren.
+Prozess beenden
+Struktur beenden
+Senkt die Priorität des Prozesses und spart Energie, kann aber manche Programme instabil oder langsam machen.
+Effizienzmodus einschalten
+Die Speicherabbilddatei wird erstellt. Das kann dauern.
+Das Ändern der Priorität mancher Prozesse kann das System instabil machen.
+Priorität ändern
+Wählen Sie die Prozessoren, die diesen Prozess ausführen dürfen.
+Das Programm bleibt eingefroren, bis Sie es fortsetzen.
+Diese Aufgabe mit Administratorrechten erstellen
+Wechseln zu
+Fenster schließen
+Prozessstruktur beenden
+Effizienzmodus
+Priorität festlegen
+Zugehörigkeit festlegen
+Abbilddatei erstellen
+Zu Details wechseln
+Zu Diensten wechseln
+Online suchen
+Systemprozess {0} beenden?
+{0} beenden?
+Prozessstruktur von {0} beenden?
+{0} Prozesse werden beendet. Nicht Gespeichertes geht verloren.
+Effizienzmodus für {0} einschalten?
+Abbilddatei erstellt unter
+Priorität von {0} ändern?
+Echtzeit
+Hoch
+Höher als normal
+Normal
+Niedriger als normal
+Niedrig
+Zugehörigkeit von {0}
+{0} anhalten?
+Neuen Task erstellen
+Gesamtauslastung
+Logische Prozessoren
+Kernelzeiten anzeigen
+Neuen Task ausführen
+Ressourcenmonitor
+Arbeitsspeicher
+Datenträger
+S:
+E:
+60 Sekunden
+Aktiviert
+Basisgeschwindigkeit:
+Sockets:
+Kerne:
+Logische Prozessoren:
+Virtualisierung:
+% Auslastung pro logischem Prozessor
+% Auslastung
+Auslastung
+Prozesse
+Handles
+Betriebszeit
+Verlötet
+{0} von {1}
+Geschwindigkeit:
+Verwendete Steckplätze:
+Formfaktor:
+Für Hardware reserviert:
+Speicherauslastung
+Speicherzusammensetzung
+In Verwendung (komprimiert)
+Zugesichert
+Im Cache
+Auslagerungspool
+Nicht ausgelagerter Pool
+In Verwendung
+Geändert
+Standby
+Frei
+Datenträgerübertragungsrate
+Durchschn. Antwortzeit
+Lesegeschwindigkeit
+Schreibgeschwindigkeit
+Kapazität:
+Systemdatenträger:
+Ja
+Nein
+Auslagerungsdatei:
+Typ:
+Durchsatz
+Senden
+Empfangen
+Adaptername:
+DNS-Name:
+Verbindungstyp:
+Verbindungsgeschwindigkeit:
+IPv4-Adresse:
+IPv6-Adresse:
+Signalstärke:
+Kopieren
+Videodecodierung
+Videocodierung
+Dedizierter GPU-Speicher
+Gemeinsamer GPU-Speicher
+Dedizierter Speicher
+GPU-Speicher
+Gemeinsamer Speicher
+Treiberversion:
+Treiberdatum:
+Der Dienst hat zu lange nicht geantwortet.
+Beendet
+Wird gestartet
+Wird beendet
+Wird ausgeführt
+Angehalten
+Keine
+Hoch
+Mittel
+Niedrig
+Nicht gemessen
+Registrierung
+Name, Herausgeber oder PID zum Suchen eingeben
+Leerlaufprozess
+Speicherkomprimierung
+Keine Rückmeldung
+Angehalten
+Zugriff verweigert. Windows schützt diesen Prozess.
+Dienst starten
+Dienst beenden
+Dienst neu starten
+Dienste öffnen
+Autostart-Apps
+App-Verlauf
+Benutzer
+Abmelden
+Die Programme dieses Kontos werden geschlossen und nicht Gespeichertes geht verloren.
+Die Programme bleiben offen und sind bei der nächsten Anmeldung wieder da.
+Startseite
+Wird beim Öffnen des Managers angezeigt
+Aktualisierungsgeschwindigkeit
+Wie oft sich die Zahlen ändern
+Immer im Vordergrund
+Bleibt vor den anderen Fenstern
+Bei Verwendung von Wechseln zu minimieren
+Originaler Manager
+Anstelle des Windows-Managers verwenden
+Gilt für Strg + Alt + Entf, Strg + Umschalt + Esc und den Rechtsklick auf die Taskleiste
+Windows-Manager öffnen
+Das Original bleibt installiert und kann jederzeit geöffnet werden
+Ohne Administratorrechte sind Datenträger und Netzwerk pro Programm unvollständig und manche Prozesse lassen sich nicht beenden.
+Status
+Benutzername
+Architektur
+Sitzung
+CPU-Zeit
+Arbeitssatz
+Spitzenspeicher
+Zugesicherte Größe
+GPU-Speicher
+Übergeordnete PID
+Priorität
+Mit erhöhten Rechten
+Herausgeber
+Pfad
+Befehlszeile
+Gruppe
+Startauswirkungen
+Letzte BIOS-Zeit:
+Sekunden
+Aktivieren
+Deaktivieren
+Nutzungsverlauf löschen
+Ressourcennutzung seit {0}. Das Netzwerk wird nur gezählt, während dieser Manager geöffnet ist.
+Benutzer
+Konten verwalten
+Reduzieren
+Erweitern
+{0} abmelden?
+{0} trennen?
+Leistung
+Nach Typ gruppieren
+Alle erweitern
+Alle reduzieren
+Hintergrundprozesse
+Windows-Prozesse
+Diensthost:
+Prozessname
+GPU-Modul
+Öffnet sich mit Strg + Alt + Entf und Strg + Umschalt + Esc. Der von Windows bleibt erhalten und kommt beim Deinstallieren zurück
+Der Task-Manager von KShell UI benötigt 64-Bit-Windows.
+Zum Ersetzen des Task-Managers sind Administratorrechte nötig.
+Der Task-Manager von KShell UI ist nicht installiert.
+Fenster

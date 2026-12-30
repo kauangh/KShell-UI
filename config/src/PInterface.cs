@@ -34,6 +34,8 @@ namespace Config {
       p.Chave("E8E5", "Usar nas janelas de abrir e salvar", "Os outros programas escolhem arquivos por aqui. Desligue se algum deles tiver problema", Casca.Dialogo, v => Casca.Dialogo = v);
       Es(p, "E8FD", "Exibição das pastas", null, "arqmodo", "Detalhes", new[] { "Detalhes", "Blocos", "Ícones grandes", "Ícones extra grandes" }, new[] { /*~*/"Detalhes", /*~*/"Blocos", "Grandes", "Enormes" }, false);
 
+      if (System.IO.File.Exists(System.IO.Path.Combine(Casca.Dir, Casca.ExeTarefas))) { p.Secao("Gerenciador de Tarefas"); p.Chave("E9D9", "Usar no lugar do gerenciador do Windows", "Vale para Ctrl + Alt + Del, Ctrl + Shift + Esc e o botão direito na barra de tarefas", Casca.Tarefas, v => Casca.Tarefas = v); }
+
       p.Secao("Ao entrar no Windows");
       p.Carregar("Verificando", () => new[] { Casca.ComWindows, Casca.Substitui, Casca.Bloqueado, Casca.OriginaisAbertos }, (cx, x) => {
         cx.Children.Add(Ui.Cartao("E7B5", "Abrir a interface junto com o Windows", "Como administrador, sem perguntar. A barra original fica escondida desde a entrada", Ui.Chave(x[0], v => Casca.ComWindows = v)));

@@ -1439,3 +1439,197 @@ Saisissez le nom d'un programme, dossier, document ou site web.
 Ctrl + Maj + Entrée ouvre en tant qu'administrateur
 Programmes
 Tous les fichiers
+Windows n'autorise pas l'arrêt de ce processus.
+Abandonner les données non enregistrées et arrêter
+Arrêter ce processus rend Windows inutilisable ou l'arrête immédiatement. Les données non enregistrées seront perdues.
+Arrêter quand même
+Si un programme ouvert utilise ce processus, il sera fermé et les données non enregistrées seront perdues.
+Arrêter le processus
+Arrêter l'arborescence
+Réduit la priorité du processus et économise l'énergie, mais peut rendre certains programmes instables ou lents.
+Activer le mode d'efficacité
+Création du fichier de vidage. Cela peut prendre un moment.
+Modifier la priorité de certains processus peut rendre le système instable.
+Modifier la priorité
+Choisissez les processeurs autorisés à exécuter ce processus.
+Le programme reste figé jusqu'à ce que vous le repreniez.
+Créer cette tâche avec des privilèges d'administrateur
+Basculer vers
+Fermer la fenêtre
+Arrêter l'arborescence du processus
+Mode d'efficacité
+Définir la priorité
+Définir l'affinité
+Créer un fichier de vidage
+Accéder aux détails
+Accéder aux services
+Rechercher en ligne
+Arrêter le processus système {0} ?
+Arrêter {0} ?
+Arrêter l'arborescence de {0} ?
+{0} processus seront arrêtés. Leurs données non enregistrées seront perdues.
+Activer le mode d'efficacité pour {0} ?
+Fichier de vidage créé dans
+Modifier la priorité de {0} ?
+Temps réel
+Haute
+Supérieure à la normale
+Normale
+Inférieure à la normale
+Basse
+Affinité de {0}
+Suspendre {0} ?
+Créer une tâche
+Utilisation globale
+Processeurs logiques
+Afficher les temps du noyau
+Exécuter une nouvelle tâche
+Moniteur de ressources
+Mémoire
+Disque
+E:
+R:
+60 secondes
+Activé
+Vitesse de base :
+Sockets :
+Cœurs :
+Processeurs logiques :
+Virtualisation :
+% d'utilisation par processeur logique
+% d'utilisation
+Utilisation
+Processus
+Descripteurs
+Durée de fonctionnement
+Soudée
+{0} sur {1}
+Vitesse :
+Emplacements utilisés :
+Facteur de forme :
+Réservée au matériel :
+Utilisation de la mémoire
+Composition de la mémoire
+En cours d'utilisation (compressée)
+Validée
+En cache
+Réserve paginée
+Réserve non paginée
+En cours d'utilisation
+Modifiée
+En attente
+Libre
+Taux de transfert du disque
+Temps de réponse moyen
+Vitesse de lecture
+Vitesse d'écriture
+Capacité :
+Disque système :
+Oui
+Non
+Fichier d'échange :
+Type :
+Débit
+Envoyer
+Recevoir
+Nom de la carte :
+Nom DNS :
+Type de connexion :
+Vitesse de la liaison :
+Adresse IPv4 :
+Adresse IPv6 :
+Puissance du signal :
+Copie
+Décodage vidéo
+Encodage vidéo
+Mémoire GPU dédiée
+Mémoire GPU partagée
+Mémoire dédiée
+Mémoire GPU
+Mémoire partagée
+Version du pilote :
+Date du pilote :
+Le service a mis trop de temps à répondre.
+Arrêté
+Démarrage
+Arrêt en cours
+En cours d'exécution
+En pause
+Aucun
+Élevé
+Moyen
+Faible
+Non mesuré
+Registre
+Tapez un nom, un éditeur ou un PID à rechercher
+Processus inactif du système
+Compression de la mémoire
+Ne répond pas
+Suspendu
+Accès refusé. Windows protège ce processus.
+Démarrer le service
+Arrêter le service
+Redémarrer le service
+Ouvrir Services
+Applications de démarrage
+Historique des applications
+Utilisateurs
+Se déconnecter
+Les programmes de ce compte seront fermés et les données non enregistrées seront perdues.
+Les programmes restent ouverts et reviennent quand la personne se reconnecte.
+Page de démarrage
+Celle qui s'affiche à l'ouverture du gestionnaire
+Fréquence de mise à jour
+Fréquence de changement des chiffres
+Toujours visible
+Reste devant les autres fenêtres
+Réduire lors de l'utilisation de Basculer vers
+Gestionnaire d'origine
+Utiliser à la place du gestionnaire de Windows
+Vaut pour Ctrl + Alt + Suppr, Ctrl + Maj + Échap et le clic droit sur la barre des tâches
+Ouvrir le gestionnaire de Windows
+L'original reste installé et peut être ouvert à tout moment
+Sans autorisation d'administrateur, le disque et le réseau par programme sont incomplets et certains processus ne peuvent pas être arrêtés.
+Statut
+Nom d'utilisateur
+Architecture
+Session
+Temps processeur
+Plage de travail
+Pic de mémoire
+Taille de validation
+Mémoire GPU
+PID du parent
+Priorité
+Avec élévation
+Éditeur
+Chemin
+Ligne de commande
+Groupe
+Impact du démarrage
+Heure du dernier BIOS :
+secondes
+Activer
+Désactiver
+Supprimer l'historique d'utilisation
+Utilisation des ressources depuis {0}. Le réseau n'est compté que lorsque ce gestionnaire est ouvert.
+Utilisateur
+Gérer les comptes
+Réduire
+Développer
+Déconnecter le compte {0} ?
+Déconnecter {0} ?
+Performance
+Grouper par type
+Développer tout
+Réduire tout
+Processus en arrière-plan
+Processus Windows
+Hôte de service :
+Nom du processus
+Moteur de processeur graphique
+S'ouvre avec Ctrl + Alt + Suppr et Ctrl + Maj + Échap. Celui de Windows est conservé et revient à la désinstallation
+Le Gestionnaire des tâches de KShell UI nécessite Windows 64 bits.
+Vous devez être administrateur pour remplacer le Gestionnaire des tâches.
+Le Gestionnaire des tâches de KShell UI n'est pas installé.
+Fenêtre

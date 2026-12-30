@@ -1439,3 +1439,197 @@ Ketik nama program, folder, dokumen, atau situs web.
 Ctrl + Shift + Enter membuka sebagai administrator
 Program
 Semua file
+Windows tidak mengizinkan proses ini diakhiri.
+Abaikan data yang belum disimpan dan matikan
+Mengakhiri proses ini membuat Windows berhenti bekerja atau langsung mati. Data yang belum disimpan akan hilang.
+Tetap akhiri
+Jika program yang terbuka memakai proses ini, program akan ditutup dan data yang belum disimpan hilang.
+Akhiri proses
+Akhiri pohon
+Menurunkan prioritas proses dan menghemat energi, tetapi dapat membuat beberapa program tidak stabil atau lambat.
+Aktifkan mode efisiensi
+Membuat file dump. Ini mungkin perlu waktu.
+Mengubah prioritas beberapa proses dapat membuat sistem tidak stabil.
+Ubah prioritas
+Pilih prosesor yang boleh menjalankan proses ini.
+Program tetap beku sampai Anda melanjutkannya.
+Buat tugas ini dengan hak istimewa administratif
+Beralih ke
+Tutup jendela
+Akhiri pohon proses
+Mode efisiensi
+Atur prioritas
+Atur afinitas
+Buat file dump
+Buka detail
+Buka layanan
+Cari online
+Akhiri proses sistem {0}?
+Akhiri {0}?
+Akhiri pohon proses {0}?
+{0} proses akan diakhiri. Data yang belum disimpan akan hilang.
+Aktifkan mode efisiensi untuk {0}?
+File dump dibuat di
+Ubah prioritas {0}?
+Realtime
+Tinggi
+Di atas normal
+Normal
+Di bawah normal
+Rendah
+Afinitas {0}
+Tangguhkan {0}?
+Buat tugas baru
+Penggunaan keseluruhan
+Prosesor logis
+Tampilkan waktu kernel
+Jalankan tugas baru
+Monitor Sumber Daya
+Memori
+Disk
+K:
+T:
+60 detik
+Diaktifkan
+Kecepatan dasar:
+Soket:
+Inti:
+Prosesor logis:
+Virtualisasi:
+% penggunaan per prosesor logis
+% penggunaan
+Penggunaan
+Proses
+Handle
+Waktu aktif
+Disolder
+{0} dari {1}
+Kecepatan:
+Slot terpakai:
+Faktor bentuk:
+Dicadangkan untuk perangkat keras:
+Penggunaan memori
+Komposisi memori
+Digunakan (terkompresi)
+Diterapkan
+Di-cache
+Pool halaman
+Pool non-halaman
+Digunakan
+Dimodifikasi
+Siaga
+Bebas
+Kecepatan transfer disk
+Waktu respons rata-rata
+Kecepatan baca
+Kecepatan tulis
+Kapasitas:
+Disk sistem:
+Ya
+Tidak
+File halaman:
+Jenis:
+Throughput
+Kirim
+Terima
+Nama adaptor:
+Nama DNS:
+Jenis koneksi:
+Kecepatan tautan:
+Alamat IPv4:
+Alamat IPv6:
+Kekuatan sinyal:
+Salin
+Dekode video
+Enkode video
+Memori GPU khusus
+Memori GPU bersama
+Memori khusus
+Memori GPU
+Memori bersama
+Versi driver:
+Tanggal driver:
+Layanan terlalu lama merespons.
+Dihentikan
+Memulai
+Menghentikan
+Berjalan
+Dijeda
+Tidak ada
+Tinggi
+Sedang
+Rendah
+Tidak diukur
+Registri
+Ketik nama, penerbit, atau PID untuk mencari
+Proses diam sistem
+Kompresi memori
+Tidak merespons
+Ditangguhkan
+Akses ditolak. Windows melindungi proses ini.
+Mulai layanan
+Hentikan layanan
+Mulai ulang layanan
+Buka Layanan
+Aplikasi startup
+Riwayat aplikasi
+Pengguna
+Keluar
+Program akun ini akan ditutup dan data yang belum disimpan hilang.
+Program tetap terbuka dan kembali saat orang itu masuk lagi.
+Halaman awal
+Yang tampil saat pengelola dibuka
+Kecepatan pembaruan
+Seberapa sering angka berubah
+Selalu di atas
+Tetap di depan jendela lain
+Kecilkan saat memakai Beralih ke
+Pengelola asli
+Gunakan sebagai pengganti pengelola Windows
+Berlaku untuk Ctrl + Alt + Del, Ctrl + Shift + Esc, dan klik kanan bilah tugas
+Buka pengelola Windows
+Yang asli tetap terpasang dan bisa dibuka kapan saja
+Tanpa izin administrator, disk dan jaringan per program tidak lengkap dan beberapa proses tidak bisa diakhiri.
+Status
+Nama pengguna
+Arsitektur
+Sesi
+Waktu CPU
+Set kerja
+Memori puncak
+Ukuran penerapan
+Memori GPU
+PID induk
+Prioritas
+Ditingkatkan
+Penerbit
+Jalur
+Baris perintah
+Grup
+Dampak startup
+Waktu BIOS terakhir:
+detik
+Aktifkan
+Nonaktifkan
+Hapus riwayat penggunaan
+Penggunaan sumber daya sejak {0}. Jaringan hanya dihitung saat pengelola ini terbuka.
+Pengguna
+Kelola akun
+Ciutkan
+Perluas
+Keluarkan {0}?
+Putuskan sambungan {0}?
+Performa
+Kelompokkan menurut jenis
+Perluas semua
+Ciutkan semua
+Proses latar belakang
+Proses Windows
+Host Layanan:
+Nama proses
+Mesin GPU
+Terbuka dengan Ctrl + Alt + Del dan Ctrl + Shift + Esc. Milik Windows tetap disimpan dan kembali saat dihapus
+Pengelola Tugas KShell UI memerlukan Windows 64-bit.
+Anda harus menjadi administrator untuk mengganti Pengelola Tugas.
+Pengelola Tugas KShell UI tidak terpasang.
+Jendela

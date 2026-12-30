@@ -4,6 +4,8 @@
 
 KShell UI sustituye la interfaz de Windows por su propia barra de tareas, menú Inicio, escritorio, explorador de archivos y Configuración, al estilo de Windows 11. Incluye Universal Store, que busca, instala, actualiza y quita aplicaciones de Winget, Chocolatey, Scoop y otros.
 
+**Administrador de tareas.** También trae su propio Administrador de tareas, un programa aparte con el aspecto del de Windows 11 que también funciona en Windows 10. Se abre con Ctrl+Alt+Supr y Ctrl+Mayús+Esc. El archivo de Windows no se modifica y el original vuelve al desinstalar.
+
 **Ocupa el lugar del Explorador.** En modo completo, la barra, Inicio y Búsqueda originales no quedan abiertos, para que el equipo vaya más rápido y use menos RAM. En el PC del autor, iniciar sesión es unas 4 veces más rápido, lo que tardaba unos segundos ahora se abre al instante y la interfaz usa menos de la mitad de RAM. El resultado varía según el PC.
 
 **Probado en:**
@@ -12,8 +14,8 @@ KShell UI sustituye la interfaz de Windows por su propia barra de tareas, menú 
 
 ## Descargar
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): todo
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): solo la tienda
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): todo
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): solo la tienda
 
 **Después de instalar, cierra la sesión de Windows y vuelve a iniciarla.** Es necesario para que KShell UI reemplace la interfaz original.
 

@@ -4,6 +4,8 @@
 
 KShell UI উইন্ডোজের ইন্টারফেসের বদলে Windows 11-এর ধাঁচে নিজস্ব টাস্কবার, স্টার্ট মেনু, ডেস্কটপ, ফাইল এক্সপ্লোরার ও সেটিংস দেয়। সঙ্গে আছে Universal Store, যা Winget, Chocolatey, Scoop ও অন্যান্য থেকে অ্যাপ খোঁজে, ইনস্টল, আপডেট ও অপসারণ করে।
 
+**টাস্ক ম্যানেজার।** এতে নিজস্ব টাস্ক ম্যানেজারও আছে, যা Windows 11-এর মতো দেখতে একটি আলাদা প্রোগ্রাম এবং Windows 10-এও চলে। Ctrl+Alt+Del ও Ctrl+Shift+Esc দিয়ে খোলে। Windows-এর ফাইল বদলানো হয় না, আর আনইনস্টল করলে মূলটি ফিরে আসে।
+
 **এটি Explorer-এর জায়গা নেয়।** পূর্ণ মোডে আসল টাস্কবার, স্টার্ট ও সার্চ চালু থাকে না, যাতে কম্পিউটার দ্রুত হয় ও কম RAM লাগে। লেখকের PC-তে সাইন-ইন প্রায় ৪ গুণ দ্রুত হয়েছে, যা খুলতে কয়েক সেকেন্ড লাগত তা এখন সঙ্গে সঙ্গে খোলে, আর ইন্টারফেস অর্ধেকেরও কম RAM নেয়। ফল PC ভেদে আলাদা হয়।
 
 **পরীক্ষিত:**
@@ -12,8 +14,8 @@ KShell UI উইন্ডোজের ইন্টারফেসের বদ�
 
 ## ডাউনলোড
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): সবকিছু
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): শুধু স্টোর
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): সবকিছু
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): শুধু স্টোর
 
 **ইনস্টল করার পর Windows থেকে সাইন আউট করে আবার সাইন ইন করুন।** মূল ইন্টারফেসের জায়গায় KShell UI আসার জন্য এটি জরুরি।
 

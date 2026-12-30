@@ -1439,3 +1439,197 @@ Type the name of a program, folder, document or website.
 Ctrl + Shift + Enter opens as administrator
 Programs
 All files
+Windows doesn't allow this process to be ended.
+Abandon unsaved data and shut down
+Ending this process makes Windows stop working or shut down right away. Anything unsaved will be lost.
+End anyway
+If an open program uses this process, it will close and anything unsaved will be lost.
+End process
+End tree
+Lowers the process priority and saves energy, but may make some programs unstable or slow.
+Turn on efficiency mode
+Creating the dump file. This may take a while.
+Changing the priority of some processes can make the system unstable.
+Change priority
+Choose which processors can run this process.
+The program stays frozen until you resume it.
+Create this task with administrative privileges
+Switch to
+Close window
+End process tree
+Efficiency mode
+Set priority
+Set affinity
+Create dump file
+Go to details
+Go to services
+Search online
+End the system process {0}?
+End {0}?
+End the process tree of {0}?
+{0} processes will be ended. Anything unsaved in them will be lost.
+Turn on efficiency mode for {0}?
+Dump file created at
+Change the priority of {0}?
+Realtime
+High
+Above normal
+Normal
+Below normal
+Low
+Affinity of {0}
+Suspend {0}?
+Create new task
+Overall utilization
+Logical processors
+Show kernel times
+Run new task
+Resource Monitor
+Memory
+Disk
+S:
+R:
+60 seconds
+Enabled
+Base speed:
+Sockets:
+Cores:
+Logical processors:
+Virtualization:
+% utilization per logical processor
+% utilization
+Utilization
+Processes
+Handles
+Up time
+Soldered
+{0} of {1}
+Speed:
+Slots used:
+Form factor:
+Hardware reserved:
+Memory usage
+Memory composition
+In use (compressed)
+Committed
+Cached
+Paged pool
+Non-paged pool
+In use
+Modified
+Standby
+Free
+Disk transfer rate
+Average response time
+Read speed
+Write speed
+Capacity:
+System disk:
+Yes
+No
+Page file:
+Type:
+Throughput
+Send
+Receive
+Adapter name:
+DNS name:
+Connection type:
+Link speed:
+IPv4 address:
+IPv6 address:
+Signal strength:
+Copy
+Video decode
+Video encode
+Dedicated GPU memory
+Shared GPU memory
+Dedicated memory
+GPU memory
+Shared memory
+Driver version:
+Driver date:
+The service took too long to respond.
+Stopped
+Starting
+Stopping
+Running
+Paused
+None
+High
+Medium
+Low
+Not measured
+Registry
+Type a name, publisher, or PID to search
+System idle process
+Memory compression
+Not responding
+Suspended
+Access denied. Windows protects this process.
+Start service
+Stop service
+Restart service
+Open Services
+Startup apps
+App history
+Users
+Sign out
+This account's programs will be closed and anything unsaved will be lost.
+The programs stay open and come back when the person signs in again.
+Default start page
+The one shown when the manager opens
+Update speed
+How often the numbers change
+Always on top
+Stays in front of other windows
+Minimize when using Switch to
+Original manager
+Use in place of the Windows manager
+Applies to Ctrl + Alt + Del, Ctrl + Shift + Esc and right-clicking the taskbar
+Open the Windows manager
+The original is still installed and can be opened at any time
+Without administrator permission, per-program disk and network are incomplete and some processes can't be ended.
+Status
+User name
+Architecture
+Session
+CPU time
+Working set
+Peak memory
+Commit size
+GPU memory
+Parent PID
+Priority
+Elevated
+Publisher
+Path
+Command line
+Group
+Startup impact
+Last BIOS time:
+seconds
+Enable
+Disable
+Delete usage history
+Resource usage since {0}. Network is only counted while this manager is open.
+User
+Manage accounts
+Collapse
+Expand
+Sign {0} out?
+Disconnect {0}?
+Performance
+Group by type
+Expand all
+Collapse all
+Background processes
+Windows processes
+Service Host:
+Process name
+GPU engine
+Opens with Ctrl + Alt + Del and Ctrl + Shift + Esc. The Windows one is kept and comes back when you uninstall
+The KShell UI Task Manager needs 64-bit Windows.
+You need to be an administrator to replace Task Manager.
+The KShell UI Task Manager isn't installed.
+Window

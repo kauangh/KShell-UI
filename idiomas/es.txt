@@ -1439,3 +1439,197 @@ Escribe el nombre de un programa, carpeta, documento o sitio web.
 Ctrl + Mayús + Entrar abre como administrador
 Programas
 Todos los archivos
+Windows no permite finalizar este proceso.
+Descartar lo no guardado y apagar
+Finalizar este proceso hace que Windows deje de funcionar o se apague al instante. Se perderá lo que no se haya guardado.
+Finalizar de todos modos
+Si un programa abierto usa este proceso, se cerrará y se perderá lo no guardado.
+Finalizar proceso
+Finalizar árbol
+Reduce la prioridad del proceso y ahorra energía, pero puede volver inestables o lentos algunos programas.
+Activar el modo de eficiencia
+Creando el archivo de volcado. Puede tardar.
+Cambiar la prioridad de algunos procesos puede volver inestable el sistema.
+Cambiar prioridad
+Elige qué procesadores pueden ejecutar este proceso.
+El programa queda congelado hasta que lo reanudes.
+Crear esta tarea con privilegios administrativos
+Cambiar a
+Cerrar la ventana
+Finalizar el árbol de procesos
+Modo de eficiencia
+Establecer prioridad
+Establecer afinidad
+Crear archivo de volcado
+Ir a detalles
+Ir a servicios
+Buscar en línea
+¿Finalizar el proceso del sistema {0}?
+¿Finalizar {0}?
+¿Finalizar el árbol de procesos de {0}?
+Se finalizarán {0} procesos. Se perderá lo que no se haya guardado en ellos.
+¿Activar el modo de eficiencia para {0}?
+Archivo de volcado creado en
+¿Cambiar la prioridad de {0}?
+Tiempo real
+Alta
+Por encima de lo normal
+Normal
+Por debajo de lo normal
+Baja
+Afinidad de {0}
+¿Suspender {0}?
+Crear nueva tarea
+Uso general
+Procesadores lógicos
+Mostrar tiempos del kernel
+Ejecutar nueva tarea
+Monitor de recursos
+Memoria
+Disco
+E:
+R:
+60 segundos
+Habilitado
+Velocidad de base:
+Sockets:
+Núcleos:
+Procesadores lógicos:
+Virtualización:
+% de uso por procesador lógico
+% de uso
+Uso
+Procesos
+Identificadores
+Tiempo activo
+Soldada
+{0} de {1}
+Velocidad:
+Ranuras usadas:
+Factor de forma:
+Reservada para hardware:
+Uso de memoria
+Composición de memoria
+En uso (comprimida)
+Confirmada
+En caché
+Bloque paginado
+Bloque no paginado
+En uso
+Modificada
+En espera
+Libre
+Velocidad de transferencia de disco
+Tiempo promedio de respuesta
+Velocidad de lectura
+Velocidad de escritura
+Capacidad:
+Disco del sistema:
+Sí
+No
+Archivo de paginación:
+Tipo:
+Rendimiento
+Enviar
+Recibir
+Nombre del adaptador:
+Nombre DNS:
+Tipo de conexión:
+Velocidad del vínculo:
+Dirección IPv4:
+Dirección IPv6:
+Intensidad de la señal:
+Copia
+Decodificación de vídeo
+Codificación de vídeo
+Memoria de GPU dedicada
+Memoria de GPU compartida
+Memoria dedicada
+Memoria de GPU
+Memoria compartida
+Versión del controlador:
+Fecha del controlador:
+El servicio tardó demasiado en responder.
+Detenido
+Iniciando
+Deteniendo
+En ejecución
+En pausa
+Ninguno
+Alto
+Medio
+Bajo
+No medido
+Registro
+Escribe un nombre, editor o PID para buscar
+Proceso inactivo del sistema
+Compresión de memoria
+No responde
+Suspendido
+Acceso denegado. Windows protege este proceso.
+Iniciar servicio
+Detener servicio
+Reiniciar servicio
+Abrir Servicios
+Aplicaciones de arranque
+Historial de aplicaciones
+Usuarios
+Cerrar sesión
+Los programas de esta cuenta se cerrarán y se perderá lo no guardado.
+Los programas siguen abiertos y vuelven cuando la persona inicia sesión de nuevo.
+Página de inicio
+La que aparece al abrir el administrador
+Velocidad de actualización
+Con qué frecuencia cambian los números
+Siempre visible
+Se mantiene delante de las demás ventanas
+Minimizar al usar Cambiar a
+Administrador original
+Usar en lugar del administrador de Windows
+Vale para Ctrl + Alt + Supr, Ctrl + Mayús + Esc y el botón derecho en la barra de tareas
+Abrir el administrador de Windows
+El original sigue instalado y se puede abrir en cualquier momento
+Sin permiso de administrador, el disco y la red por programa quedan incompletos y algunos procesos no se pueden finalizar.
+Estado
+Nombre de usuario
+Arquitectura
+Sesión
+Tiempo de CPU
+Espacio de trabajo
+Pico de memoria
+Tamaño de confirmación
+Memoria de GPU
+PID del padre
+Prioridad
+Con privilegios elevados
+Editor
+Ruta
+Línea de comandos
+Grupo
+Impacto en el arranque
+Última hora de la BIOS:
+segundos
+Habilitar
+Deshabilitar
+Eliminar historial de uso
+Uso de recursos desde {0}. La red solo se cuenta mientras este administrador está abierto.
+Usuario
+Administrar cuentas
+Contraer
+Expandir
+¿Cerrar la sesión de {0}?
+¿Desconectar a {0}?
+Rendimiento
+Agrupar por tipo
+Expandir todo
+Contraer todo
+Procesos en segundo plano
+Procesos de Windows
+Host de servicio:
+Nombre del proceso
+Motor de GPU
+Se abre con Ctrl + Alt + Supr y Ctrl + Mayús + Esc. El de Windows se conserva y vuelve al desinstalar
+El Administrador de tareas de KShell UI necesita Windows de 64 bits.
+Debes ser administrador para cambiar el Administrador de tareas.
+El Administrador de tareas de KShell UI no está instalado.
+Ventana

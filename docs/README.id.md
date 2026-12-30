@@ -4,6 +4,8 @@
 
 KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop, penjelajah file, dan Pengaturan sendiri bergaya Windows 11. Dilengkapi Universal Store untuk mencari, menginstal, memperbarui, dan menghapus aplikasi dari Winget, Chocolatey, Scoop, dan lainnya.
 
+**Pengelola Tugas.** Tersedia juga Pengelola Tugas sendiri, program terpisah yang tampilannya seperti Windows 11 dan juga berjalan di Windows 10. Terbuka dengan Ctrl+Alt+Del dan Ctrl+Shift+Esc. File Windows tidak diubah, dan yang asli kembali saat dihapus.
+
 **Ia menempati posisi Explorer.** Dalam mode penuh, bilah tugas, Mulai, dan Pencarian asli tidak tetap berjalan, agar komputer lebih cepat dan memakai lebih sedikit RAM. Di PC pembuatnya, masuk ke akun menjadi sekitar 4 kali lebih cepat, hal yang tadinya perlu beberapa detik kini langsung terbuka, dan antarmuka memakai kurang dari setengah RAM. Hasilnya berbeda di tiap PC.
 
 **Diuji di:**
@@ -12,8 +14,8 @@ KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop
 
 ## Unduh
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): semuanya
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): hanya toko
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): semuanya
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): hanya toko
 
 **Setelah menginstal, keluar dari akun Windows lalu masuk lagi.** Ini diperlukan agar KShell UI menggantikan antarmuka asli.
 

@@ -1,0 +1,30 @@
+#!/bin/bash
+# Gerenciador de Tarefas: programa separado da interface.
+set -e
+cd "$(dirname "$0")"; mkdir -p build
+W=${WPF_GAC:-/tmp/wp3/drive_c/windows/mono/mono-2.0/lib/mono/gac}
+R=""; for a in PresentationFramework PresentationCore WindowsBase System.Xaml; do R="$R -r:$(find $W/$a -name $a.dll | head -1)"; done
+cat > build/app.rc <<X
+1 ICON "res/icone.ico"
+1 24 "res/app.manifest"
+1 VERSIONINFO
+FILEVERSION 3,0,0,0
+PRODUCTVERSION 3,0,0,0
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "041604B0" BEGIN
+  VALUE "FileDescription", "KShell UI Task Manager"
+  VALUE "ProductName", "KShell UI"
+  VALUE "FileVersion", "3.0.0"
+  VALUE "ProductVersion", "3.0.0"
+  VALUE "CompanyName", "@kauan_prog Lightweight Solutions"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x416, 1200 END
+END
+X
+x86_64-w64-mingw32-windres --use-temp-file --preprocessor=cat -O res -i build/app.rc -o build/app.res
+C=../config/src
+python3 ../idiomas/marcar.py build/src src/*.cs ../casca/src/Ui.cs ../casca/src/Comum.cs $C/Casca.cs $C/Textos.cs $C/Elevar.cs $C/Core.cs
+mcs -sdk:4.7.2-api -target:winexe -unsafe -optimize+ -langversion:7 -nowarn:0649,0169,0414,0219,0168,0618 $D $R -r:System.dll -r:System.Core.dll -r:System.Xml.dll -r:System.Management.dll -r:System.ServiceProcess.dll -r:Microsoft.CSharp.dll \
+ -win32res:build/app.res -resource:build/src/textos.gz,textos.gz -resource:../casca/res/Tema.xaml,Tema.xaml -resource:../casca/res/Tema2.xaml,Tema2.xaml -resource:res/icone.png,icone.png \
+ -out:build/${O:-KShellTaskmgr}.exe build/src/*.cs
+ls -la build/${O:-KShellTaskmgr}.exe

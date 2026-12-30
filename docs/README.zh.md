@@ -4,6 +4,8 @@
 
 KShell UI 用自己的任务栏、开始菜单、桌面、文件资源管理器和设置替换 Windows 界面，风格与 Windows 11 相近。内含 Universal Store，可搜索、安装、更新和删除来自 Winget、Chocolatey、Scoop 等的应用。
 
+**任务管理器。** 还自带任务管理器，它是独立程序，外观与 Windows 11 的相同，也可在 Windows 10 上使用。按 Ctrl+Alt+Del 或 Ctrl+Shift+Esc 即可打开。Windows 的文件不会被修改，卸载后恢复原来的任务管理器。
+
 **它取代资源管理器。** 在完整模式下，原来的任务栏、开始和搜索不会继续运行，目的是让电脑更快、占用更少内存。在作者的电脑上，登录速度约为原来的 4 倍，过去需要几秒才能打开的内容现在立即打开，界面占用的内存不到原来的一半。效果因电脑而异。
 
 **测试环境:**
@@ -12,8 +14,8 @@ KShell UI 用自己的任务栏、开始菜单、桌面、文件资源管理器�
 
 ## 下载
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): 全部
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): 仅商店
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): 全部
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): 仅商店
 
 **安装完成后，请注销 Windows 并重新登录。** 只有这样，KShell UI 才能取代原来的界面。
 

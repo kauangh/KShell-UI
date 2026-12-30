@@ -1439,3 +1439,197 @@ Digite o nome de um programa, pasta, documento ou site.
 Ctrl + Shift + Enter abre como administrador
 Programas
 Todos os arquivos
+O Windows não permite finalizar este processo.
+Abandonar o que não foi salvo e desligar
+Finalizar este processo faz o Windows parar de funcionar ou desligar na hora. O que não foi salvo será perdido.
+Finalizar mesmo assim
+Se um programa aberto usa este processo, ele será fechado e o que não foi salvo será perdido.
+Finalizar processo
+Finalizar árvore
+Reduz a prioridade do processo e poupa energia, mas pode deixar alguns programas instáveis ou lentos.
+Ligar o modo de eficiência
+Criando o arquivo de despejo. Pode demorar.
+Mudar a prioridade de alguns processos pode deixar o sistema instável.
+Alterar prioridade
+Escolha os processadores que podem executar este processo.
+O programa fica congelado até você retomar.
+Criar esta tarefa com privilégios administrativos
+Alternar para
+Fechar a janela
+Finalizar árvore de processos
+Modo de eficiência
+Definir prioridade
+Definir afinidade
+Criar arquivo de despejo
+Ir para detalhes
+Ir para serviços
+Pesquisar online
+Finalizar o processo do sistema {0}?
+Finalizar {0}?
+Finalizar a árvore de processos de {0}?
+Serão finalizados {0} processos. O que não foi salvo neles será perdido.
+Ligar o modo de eficiência para {0}?
+Arquivo de despejo criado em
+Alterar a prioridade de {0}?
+Tempo real
+Alta
+Acima do normal
+Normal
+Abaixo do normal
+Baixa
+Afinidade de {0}
+Suspender {0}?
+Criar nova tarefa
+Utilização geral
+Processadores lógicos
+Mostrar o tempo do sistema
+Executar nova tarefa
+Monitor de Recursos
+Memória
+Disco
+E:
+R:
+60 segundos
+Habilitado
+Velocidade base:
+Soquetes:
+Núcleos:
+Processadores lógicos:
+Virtualização:
+% de utilização por processador lógico
+% de utilização
+Utilização
+Processos
+Identificadores
+Tempo de atividade
+Soldada
+{0} de {1}
+Velocidade:
+Slots usados:
+Formato:
+Reservada para hardware:
+Uso de memória
+Composição da memória
+Em uso (compactada)
+Confirmada
+Em cache
+Pool paginável
+Pool não paginável
+Em uso
+Modificada
+Em espera
+Livre
+Taxa de transferência do disco
+Tempo médio de resposta
+Velocidade de leitura
+Velocidade de gravação
+Capacidade:
+Disco do sistema:
+Sim
+Não
+Arquivo de paginação:
+Tipo:
+Taxa de transferência
+Enviar
+Receber
+Nome do adaptador:
+Nome DNS:
+Tipo de conexão:
+Velocidade do link:
+Endereço IPv4:
+Endereço IPv6:
+Intensidade do sinal:
+Cópia
+Decodificação de vídeo
+Codificação de vídeo
+Memória dedicada da GPU
+Memória compartilhada da GPU
+Memória dedicada
+Memória da GPU
+Memória compartilhada
+Versão do driver:
+Data do driver:
+O serviço demorou demais para responder.
+Parado
+Iniciando
+Parando
+Em execução
+Em pausa
+Nenhum
+Alto
+Médio
+Baixo
+Não medido
+Registro
+Digite um nome, editor ou PID para pesquisar
+Processo ocioso do sistema
+Compactação de memória
+Não está respondendo
+Suspenso
+Acesso negado. O Windows protege este processo.
+Iniciar serviço
+Parar serviço
+Reiniciar serviço
+Abrir Serviços
+Aplicativos de inicialização
+Histórico de aplicativos
+Usuários
+Sair da conta
+Os programas dessa conta serão fechados e o que não foi salvo será perdido.
+Os programas continuam abertos e voltam quando a pessoa entrar de novo.
+Página inicial
+A que aparece quando o gerenciador abre
+Velocidade de atualização
+Com que frequência os números mudam
+Sempre visível
+Fica na frente das outras janelas
+Minimizar ao usar Alternar para
+Gerenciador original
+Usar no lugar do gerenciador do Windows
+Vale para Ctrl + Alt + Del, Ctrl + Shift + Esc e o botão direito na barra de tarefas
+Abrir o gerenciador do Windows
+O original continua instalado e pode ser aberto a qualquer momento
+Sem permissão de administrador, o disco e a rede por programa ficam incompletos e alguns processos não podem ser finalizados.
+Status
+Nome de usuário
+Arquitetura
+Sessão
+Tempo de CPU
+Conjunto de trabalho
+Pico de memória
+Memória reservada
+Memória de GPU
+PID do pai
+Prioridade
+Elevado
+Editor
+Caminho
+Linha de comando
+Grupo
+Impacto na inicialização
+Último tempo do BIOS:
+segundos
+Habilitar
+Desabilitar
+Excluir histórico de uso
+Uso de recursos desde {0}. A rede só é contada enquanto este gerenciador está aberto.
+Usuário
+Gerenciar contas
+Recolher
+Expandir
+Sair da conta de {0}?
+Desconectar {0}?
+Desempenho
+Agrupar por tipo
+Expandir tudo
+Recolher tudo
+Processos em segundo plano
+Processos do Windows
+Host de Serviço:
+Nome do processo
+Mecanismo de GPU
+Abre no Ctrl + Alt + Del e no Ctrl + Shift + Esc. O do Windows continua guardado e volta ao desinstalar
+O Gerenciador de Tarefas do KShell UI precisa do Windows de 64 bits.
+É preciso ser administrador para trocar o Gerenciador de Tarefas.
+O Gerenciador de Tarefas do KShell UI não está instalado.
+Janela

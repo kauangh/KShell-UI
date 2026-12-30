@@ -19,6 +19,7 @@ The results are `instalador/build/KShell-UI-Setup.exe` and `instalador/build/Uni
 |---|---|
 | `casca` | Taskbar, Start menu, desktop and file explorer |
 | `config` | Settings app, and code shared by the programs |
+| `gerente` | Task Manager, a separate program |
 | `unistore` | Universal Store |
 | `instalador` | Both installers |
 | `idiomas` | Translations, one line per text; `pt.txt` holds the originals |

@@ -1439,3 +1439,197 @@ Digita il nome di un programma, cartella, documento o sito.
 Ctrl + Maiusc + Invio apre come amministratore
 Programmi
 Tutti i file
+Windows non consente di terminare questo processo.
+Abbandona i dati non salvati e arresta
+Terminando questo processo Windows smette di funzionare o si arresta subito. I dati non salvati andranno persi.
+Termina comunque
+Se un programma aperto usa questo processo, verrà chiuso e i dati non salvati andranno persi.
+Termina processo
+Termina albero
+Riduce la priorità del processo e risparmia energia, ma può rendere alcuni programmi instabili o lenti.
+Attiva modalità efficienza
+Creazione del file di dump. Può richiedere tempo.
+Cambiare la priorità di alcuni processi può rendere instabile il sistema.
+Cambia priorità
+Scegli quali processori possono eseguire questo processo.
+Il programma resta bloccato finché non lo riprendi.
+Crea questa attività con privilegi amministrativi
+Passa a
+Chiudi finestra
+Termina albero processi
+Modalità efficienza
+Imposta priorità
+Imposta affinità
+Crea file di dump
+Vai ai dettagli
+Vai ai servizi
+Cerca online
+Terminare il processo di sistema {0}?
+Terminare {0}?
+Terminare l'albero dei processi di {0}?
+Verranno terminati {0} processi. I loro dati non salvati andranno persi.
+Attivare la modalità efficienza per {0}?
+File di dump creato in
+Cambiare la priorità di {0}?
+Tempo reale
+Alta
+Superiore al normale
+Normale
+Inferiore al normale
+Bassa
+Affinità di {0}
+Sospendere {0}?
+Crea nuova attività
+Utilizzo complessivo
+Processori logici
+Mostra tempi del kernel
+Esegui nuova attività
+Monitoraggio risorse
+Memoria
+Disco
+I:
+R:
+60 secondi
+Abilitato
+Velocità di base:
+Socket:
+Core:
+Processori logici:
+Virtualizzazione:
+% di utilizzo per processore logico
+% di utilizzo
+Utilizzo
+Processi
+Handle
+Tempo di attività
+Saldata
+{0} di {1}
+Velocità:
+Slot utilizzati:
+Fattore di forma:
+Riservata per l'hardware:
+Utilizzo memoria
+Composizione memoria
+In uso (compressa)
+Sottoposta a commit
+Memorizzata nella cache
+Pool di paging
+Pool non di paging
+In uso
+Modificata
+Standby
+Libera
+Velocità di trasferimento disco
+Tempo medio di risposta
+Velocità di lettura
+Velocità di scrittura
+Capacità:
+Disco di sistema:
+Sì
+No
+File di paging:
+Tipo:
+Velocità effettiva
+Invio
+Ricezione
+Nome scheda:
+Nome DNS:
+Tipo di connessione:
+Velocità collegamento:
+Indirizzo IPv4:
+Indirizzo IPv6:
+Potenza segnale:
+Copia
+Decodifica video
+Codifica video
+Memoria GPU dedicata
+Memoria GPU condivisa
+Memoria dedicata
+Memoria GPU
+Memoria condivisa
+Versione driver:
+Data driver:
+Il servizio ha impiegato troppo tempo a rispondere.
+Arrestato
+Avvio in corso
+Arresto in corso
+In esecuzione
+In pausa
+Nessuno
+Alto
+Medio
+Basso
+Non misurato
+Registro
+Digita un nome, un autore o un PID da cercare
+Processo di inattività del sistema
+Compressione memoria
+Non risponde
+Sospeso
+Accesso negato. Windows protegge questo processo.
+Avvia servizio
+Arresta servizio
+Riavvia servizio
+Apri Servizi
+App di avvio
+Cronologia applicazioni
+Utenti
+Disconnetti
+I programmi di questo account verranno chiusi e i dati non salvati andranno persi.
+I programmi restano aperti e tornano quando la persona accede di nuovo.
+Pagina iniziale
+Quella mostrata all'apertura del gestore
+Velocità di aggiornamento
+Con quale frequenza cambiano i numeri
+Sempre in primo piano
+Resta davanti alle altre finestre
+Riduci a icona quando usi Passa a
+Gestore originale
+Usa al posto del gestore di Windows
+Vale per Ctrl + Alt + Canc, Ctrl + Maiusc + Esc e il clic destro sulla barra delle applicazioni
+Apri il gestore di Windows
+L'originale resta installato e si può aprire in qualsiasi momento
+Senza autorizzazione di amministratore, disco e rete per programma sono incompleti e alcuni processi non si possono terminare.
+Stato
+Nome utente
+Architettura
+Sessione
+Tempo CPU
+Working set
+Picco di memoria
+Dimensioni commit
+Memoria GPU
+PID padre
+Priorità
+Con privilegi elevati
+Autore
+Percorso
+Riga di comando
+Gruppo
+Impatto di avvio
+Ora dell'ultimo BIOS:
+secondi
+Abilita
+Disabilita
+Elimina cronologia utilizzo
+Utilizzo delle risorse dal {0}. La rete viene conteggiata solo mentre questo gestore è aperto.
+Utente
+Gestisci account
+Comprimi
+Espandi
+Disconnettere l'account {0}?
+Disconnettere {0}?
+Prestazioni
+Raggruppa per tipo
+Espandi tutto
+Comprimi tutto
+Processi in background
+Processi di Windows
+Host servizi:
+Nome processo
+Motore GPU
+Si apre con Ctrl + Alt + Canc e Ctrl + Maiusc + Esc. Quello di Windows resta e torna alla disinstallazione
+Gestione attività di KShell UI richiede Windows a 64 bit.
+Devi essere amministratore per sostituire Gestione attività.
+Gestione attività di KShell UI non è installato.
+Finestra

@@ -6,6 +6,8 @@
 
 يستبدل KShell UI واجهة Windows بشريط مهام وقائمة ابدأ وسطح مكتب ومستكشف ملفات وإعدادات خاصة به، على نمط Windows 11. ويتضمن Universal Store للبحث عن التطبيقات وتثبيتها وتحديثها وإزالتها من Winget وChocolatey وScoop وغيرها.
 
+**مدير المهام.** يتضمن أيضًا مدير مهام خاصًا به، وهو برنامج منفصل بمظهر مدير Windows 11 ويعمل كذلك على Windows 10. يُفتح بـ Ctrl+Alt+Del و Ctrl+Shift+Esc. لا يُعدَّل ملف Windows، ويعود المدير الأصلي عند إلغاء التثبيت.
+
 **يحل محل Explorer.** في الوضع الكامل لا يبقى شريط المهام وابدأ والبحث الأصلية قيد التشغيل، ليصبح الكمبيوتر أسرع ويستهلك ذاكرة أقل. على كمبيوتر المؤلف أصبح تسجيل الدخول أسرع بنحو 4 مرات، وما كان يستغرق ثواني صار يفتح فورًا، وتستهلك الواجهة أقل من نصف الذاكرة. تختلف النتيجة من جهاز إلى آخر.
 
 **تم الاختبار على:**
@@ -14,8 +16,8 @@
 
 ## تنزيل
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): كل شيء
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): المتجر فقط
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): كل شيء
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): المتجر فقط
 
 **بعد التثبيت، سجّل الخروج من Windows ثم سجّل الدخول مرة أخرى.** هذا ضروري ليحل KShell UI محل الواجهة الأصلية.
 

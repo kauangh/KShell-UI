@@ -4,6 +4,8 @@
 
 KShell UI заменяет интерфейс Windows собственными панелью задач, меню «Пуск», рабочим столом, проводником и параметрами в стиле Windows 11. В комплекте Universal Store: поиск, установка, обновление и удаление приложений из Winget, Chocolatey, Scoop и других источников.
 
+**Диспетчер задач.** В комплекте есть собственный диспетчер задач: отдельная программа в стиле Windows 11, которая работает и в Windows 10. Открывается по Ctrl+Alt+Del и Ctrl+Shift+Esc. Файл Windows не изменяется, а исходный диспетчер возвращается после удаления.
+
 **Он работает вместо Проводника.** В полном режиме исходные панель, «Пуск» и «Поиск» не остаются запущенными, чтобы компьютер работал быстрее и расходовал меньше ОЗУ. На ПК автора вход в систему стал примерно в 4 раза быстрее, то, что открывалось несколько секунд, открывается мгновенно, а интерфейс занимает менее половины прежнего объёма ОЗУ. На других ПК результат может отличаться.
 
 **Проверено на:**
@@ -12,8 +14,8 @@ KShell UI заменяет интерфейс Windows собственными �
 
 ## Скачать
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): всё
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): только магазин
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): всё
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): только магазин
 
 **После установки выйдите из учётной записи Windows и войдите снова.** Это нужно, чтобы KShell UI заменил исходный интерфейс.
 

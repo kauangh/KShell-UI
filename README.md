@@ -4,6 +4,8 @@
 
 KShell UI replaces the Windows interface with its own taskbar, Start menu, desktop, file explorer and Settings app, in the style of Windows 11. It includes Universal Store, which searches, installs, updates and removes apps from Winget, Chocolatey, Scoop and others.
 
+**Task Manager.** It also brings its own Task Manager, a separate program that looks like the Windows 11 one and also works on Windows 10. It opens with Ctrl+Alt+Del and Ctrl+Shift+Esc. The Windows file is not changed, and the original comes back when you uninstall.
+
 **It takes the place of Explorer.** In full mode the original taskbar, Start and Search are not left running, to make the computer faster and use less RAM. On the author's PC, signing in became about 4 times faster, menus and windows that took a few seconds now open instantly, and the interface uses less than half the RAM. Results vary from PC to PC.
 
 **Tested on:**
@@ -12,8 +14,8 @@ KShell UI replaces the Windows interface with its own taskbar, Start menu, deskt
 
 ## Download
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): everything
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): only the store
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): everything
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): only the store
 
 **After installing, sign out of Windows and sign back in.** This is required for KShell UI to replace the original interface.
 

@@ -4,6 +4,8 @@
 
 KShell UI, Windows के इंटरफ़ेस की जगह अपना टास्कबार, स्टार्ट मेनू, डेस्कटॉप, फ़ाइल एक्सप्लोरर और सेटिंग्स लाता है, Windows 11 की शैली में। इसमें Universal Store भी है, जो Winget, Chocolatey, Scoop और अन्य से ऐप खोजता, इंस्टॉल, अपडेट और हटाता है।
 
+**टास्क मैनेजर।** इसमें अपना टास्क मैनेजर भी है, जो Windows 11 जैसा दिखने वाला अलग प्रोग्राम है और Windows 10 पर भी चलता है। यह Ctrl+Alt+Del और Ctrl+Shift+Esc से खुलता है। Windows की फ़ाइल नहीं बदली जाती, और अनइंस्टॉल करने पर मूल मैनेजर लौट आता है।
+
 **यह Explorer की जगह लेता है।** पूरे मोड में मूल टास्कबार, स्टार्ट और खोज चलते नहीं रहते, ताकि कंप्यूटर तेज़ हो और कम RAM ले। लेखक के PC पर साइन-इन लगभग 4 गुना तेज़ हुआ, जो चीज़ें कुछ सेकंड में खुलती थीं वे तुरंत खुलती हैं, और इंटरफ़ेस आधे से भी कम RAM लेता है। नतीजा हर PC पर अलग हो सकता है।
 
 **परीक्षण:**
@@ -12,8 +14,8 @@ KShell UI, Windows के इंटरफ़ेस की जगह अपना
 
 ## डाउनलोड
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): सब कुछ
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): केवल स्टोर
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): सब कुछ
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): केवल स्टोर
 
 **इंस्टॉल करने के बाद Windows से साइन आउट करें और फिर से साइन इन करें।** KShell UI को मूल इंटरफ़ेस की जगह लेने के लिए यह ज़रूरी है।
 

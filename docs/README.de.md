@@ -4,6 +4,8 @@
 
 KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, Desktop, Datei-Explorer und Einstellungen im Stil von Windows 11. Enthalten ist Universal Store zum Suchen, Installieren, Aktualisieren und Entfernen von Apps aus Winget, Chocolatey, Scoop und anderen.
 
+**Task-Manager.** Enthalten ist auch ein eigener Task-Manager, ein separates Programm im Stil von Windows 11, das auch unter Windows 10 läuft. Er öffnet sich mit Strg+Alt+Entf und Strg+Umschalt+Esc. Die Windows-Datei wird nicht verändert, und das Original kommt beim Deinstallieren zurück.
+
 **Es tritt an die Stelle des Explorers.** Im vollen Modus laufen die originale Taskleiste, Start und Suche nicht weiter, damit der Computer schneller wird und weniger RAM braucht. Auf dem PC des Autors geht die Anmeldung etwa 4-mal so schnell, was vorher einige Sekunden brauchte, öffnet sich sofort, und die Oberfläche braucht weniger als halb so viel RAM. Das Ergebnis ist je nach PC verschieden.
 
 **Getestet auf:**
@@ -12,8 +14,8 @@ KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, D
 
 ## Herunterladen
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): alles
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): nur der Store
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): alles
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): nur der Store
 
 **Nach der Installation von Windows abmelden und wieder anmelden.** Das ist nötig, damit KShell UI die ursprüngliche Oberfläche ersetzt.
 

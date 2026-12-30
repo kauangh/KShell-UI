@@ -4,6 +4,8 @@
 
 KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 표시줄, 시작 메뉴, 바탕 화면, 파일 탐색기, 설정으로 바꿉니다. Winget, Chocolatey, Scoop 등의 앱을 검색, 설치, 업데이트, 제거하는 Universal Store도 포함됩니다.
 
+**작업 관리자.** 자체 작업 관리자도 포함됩니다. Windows 11과 같은 모양의 별도 프로그램이며 Windows 10에서도 작동합니다. Ctrl+Alt+Del과 Ctrl+Shift+Esc로 열립니다. Windows 파일은 변경되지 않으며 제거하면 원래 관리자가 돌아옵니다.
+
 **Explorer를 대신합니다.** 전체 모드에서는 원래 작업 표시줄, 시작, 검색이 계속 실행되지 않아 컴퓨터를 더 빠르게 하고 RAM을 덜 쓰도록 만들었습니다. 제작자의 PC에서는 로그인이 약 4배 빨라졌고, 몇 초 걸리던 것이 바로 열리며, 인터페이스의 RAM 사용량은 절반 아래로 줄었습니다. 결과는 PC마다 다릅니다.
 
 **테스트 환경:**
@@ -12,8 +14,8 @@ KShell UI는 Windows 인터페이스를 Windows 11 스타일의 자체 작업 �
 
 ## 다운로드
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): 전체
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): 스토어만
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): 전체
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): 스토어만
 
 **설치 후 Windows에서 로그아웃했다가 다시 로그인하세요.** KShell UI가 원래 인터페이스를 대체하려면 필요합니다.
 

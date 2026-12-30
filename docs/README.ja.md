@@ -4,6 +4,8 @@
 
 KShell UI は、Windows の画面を Windows 11 風の独自のタスク バー、スタート メニュー、デスクトップ、ファイル エクスプローラー、設定に置き換えます。Winget、Chocolatey、Scoop などのアプリを検索、インストール、更新、削除できる Universal Store も含まれます。
 
+**タスク マネージャー。** 独自のタスク マネージャーも付属します。Windows 11 風の独立したプログラムで、Windows 10 でも動作します。Ctrl+Alt+Del と Ctrl+Shift+Esc で開きます。Windows のファイルは変更されず、アンインストールすると元に戻ります。
+
 **Explorer の代わりに動作します。** 完全モードでは元のタスク バー、スタート、検索が動き続けないため、パソコンを速くし、メモリの使用量を減らすことを目指しています。作者の PC では、サインインが約 4 倍速くなり、数秒かかっていたものがすぐに開き、画面まわりのメモリ使用量は半分以下になりました。効果は PC によって異なります。
 
 **動作確認:**
@@ -12,8 +14,8 @@ KShell UI は、Windows の画面を Windows 11 風の独自のタスク バー�
 
 ## ダウンロード
 
-- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): すべて
-- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): ストアのみ
+- [KShell-UI-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.0.exe): すべて
+- [Universal-Store-Setup-3.0.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.0.exe): ストアのみ
 
 **インストール後、Windows からサインアウトし、もう一度サインインしてください。** KShell UI が元の画面に置き換わるために必要です。
 

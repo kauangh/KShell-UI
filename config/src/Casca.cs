@@ -98,6 +98,17 @@ namespace Config {
     public static bool Bloquear(bool on) { if (!on && !AlgumNegado) return true; if (!Admin || !Privilegio()) return false; bool ok = true; var l = Arquivos(); foreach (var f in l) if (!Regra(f, on)) ok = false; return ok && (l.Count > 0 || !on); }
     // O método anterior (chaves "Debugger") não tinha efeito neste Windows; some com o que ele deixou.
     public static void LimparAntigo() { foreach (var n in Originais) try { using (var k = Registry.LocalMachine.OpenSubKey(Ifeo + n + ".exe", true)) { if (k == null) continue; if ((k.GetValue("Debugger") as string ?? "").EndsWith("systray.exe", StringComparison.OrdinalIgnoreCase)) k.DeleteValue("Debugger", false); if (k.ValueCount + k.SubKeyCount > 0) continue; } Registry.LocalMachine.DeleteSubKey(Ifeo + n + ".exe", false); } catch { } }
+    // ---- gerenciador de tarefas. O Windows abre o programa registrado aqui sempre que alguém pede o Taskmgr.exe; o arquivo original não é tocado.
+    // Se já havia outro substituto registrado, ele fica guardado e volta quando o nosso sai.
+    public const string ExeTarefas = "KShellTaskmgr.exe"; const string AntesTarefas = "KShellAntes";
+    public static bool Tarefas {
+      get { return Reg.Texto(@"HKLM\" + Ifeo + "taskmgr.exe", "Debugger").IndexOf(ExeTarefas, StringComparison.OrdinalIgnoreCase) >= 0; }
+      set {
+        if (value == Tarefas && !value) return; if (value && !Environment.Is64BitOperatingSystem) throw new Falha("O Gerenciador de Tarefas do KShell UI precisa do Windows de 64 bits."); if (!Admin) throw new Falha("É preciso ser administrador para trocar o Gerenciador de Tarefas."); string f = Path.Combine(Dir, ExeTarefas);
+        if (value) { if (!File.Exists(f)) throw new Falha("O Gerenciador de Tarefas do KShell UI não está instalado."); using (var b = RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, Environment.Is64BitOperatingSystem ? RegistryView.Registry64 : RegistryView.Default)) using (var k = b.CreateSubKey(Ifeo + "taskmgr.exe")) { var a = k.GetValue("Debugger") as string; if (!string.IsNullOrEmpty(a) && a.IndexOf(ExeTarefas, StringComparison.OrdinalIgnoreCase) < 0) k.SetValue(AntesTarefas, a); k.SetValue("Debugger", "\"" + f + "\""); } return; }
+        using (var b = RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, Environment.Is64BitOperatingSystem ? RegistryView.Registry64 : RegistryView.Default)) { using (var k = b.OpenSubKey(Ifeo + "taskmgr.exe", true)) { if (k == null) return; var a = k.GetValue(AntesTarefas) as string; k.DeleteValue(AntesTarefas, false); if (!string.IsNullOrEmpty(a)) { k.SetValue("Debugger", a); return; } k.DeleteValue("Debugger", false); if (k.ValueCount + k.SubKeyCount > 0) return; } b.DeleteSubKey(Ifeo + "taskmgr.exe", false); }
+      }
+    }
     public static int Encerrar() { int c = 0; foreach (var n in Originais) foreach (var p in Process.GetProcessesByName(n)) try { p.Kill(); c++; } catch { } return c; }
     public static bool OriginaisAbertos { get { foreach (var n in Originais) if (Process.GetProcessesByName(n).Length > 0) return true; return false; } }
 
