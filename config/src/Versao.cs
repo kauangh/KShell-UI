@@ -8,7 +8,7 @@ using System.Text.RegularExpressions;
 namespace Config {
   // Atualizações: lê um arquivo de três linhas no repositório e compara com a versão instalada.
   static class Versao {
-    public const string Atual = "3.1.0";
+    public const string Atual = "3.1.1";
     // Só instala o que estiver assinado com este certificado (assinatura/cert.cer). Quem fizer a própria versão troca aqui também.
     const string Digital = "DD125DF96960395B228386601C19E7D55C89F56D735F567BCBE99DAB4EED815B";
     const string Base = "https://raw.githubusercontent.com/kauangh/KShell-UI/main/downloads/";

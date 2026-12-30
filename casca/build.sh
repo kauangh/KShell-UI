@@ -7,14 +7,14 @@ cat > build/app.rc <<X
 1 ICON "res/icone.ico"
 1 24 "res/app.manifest"
 1 VERSIONINFO
-FILEVERSION 3,1,0,0
-PRODUCTVERSION 3,1,0,0
+FILEVERSION 3,1,1,0
+PRODUCTVERSION 3,1,1,0
 BEGIN
  BLOCK "StringFileInfo" BEGIN BLOCK "041604B0" BEGIN
   VALUE "FileDescription", "KShell UI"
   VALUE "ProductName", "KShell UI"
-  VALUE "FileVersion", "3.1.0"
-  VALUE "ProductVersion", "3.1.0"
+  VALUE "FileVersion", "3.1.1"
+  VALUE "ProductVersion", "3.1.1"
  END END
  BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x416, 1200 END
 END
