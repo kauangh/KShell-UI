@@ -1636,3 +1636,4 @@ Window
 Time ran out before it was confirmed on the device.
 The device didn't accept. Remove this computer from the device's Bluetooth list, put it in pairing mode and try again.
 The device isn't ready. Put it in pairing mode and try again.
+More open apps

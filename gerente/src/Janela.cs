@@ -14,7 +14,7 @@ using System.Windows.Shell;
 using System.Windows.Threading;
 
 [assembly: AssemblyTitle("KShell UI Task Manager")]
-[assembly: AssemblyVersion("3.0.2.0")]
+[assembly: AssemblyVersion("3.0.3.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace Config {

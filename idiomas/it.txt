@@ -1636,3 +1636,4 @@ Finestra
 Il tempo è scaduto prima della conferma sul dispositivo.
 Il dispositivo non ha accettato. Elimina questo computer dall'elenco Bluetooth del dispositivo, mettilo in modalità di associazione e riprova.
 Il dispositivo non è pronto. Mettilo in modalità di associazione e riprova.
+Altre app aperte

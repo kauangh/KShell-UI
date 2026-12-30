@@ -14,8 +14,8 @@ KShell UI sostituisce l'interfaccia di Windows con barra delle applicazioni, men
 
 ## Scarica
 
-- [KShell-UI-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.2.exe): tutto
-- [Universal-Store-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.2.exe): solo lo store
+- [KShell-UI-Setup-3.0.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.3.exe): tutto
+- [Universal-Store-Setup-3.0.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.3.exe): solo lo store
 
 **Dopo l'installazione, esci dall'account di Windows e accedi di nuovo.** È necessario perché KShell UI sostituisca l'interfaccia originale.
 

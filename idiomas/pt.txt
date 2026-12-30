@@ -1636,3 +1636,4 @@ Janela
 O tempo acabou antes da confirmação no aparelho.
 O aparelho não aceitou. Apague este computador da lista de Bluetooth do aparelho, coloque-o em modo de pareamento e tente de novo.
 O aparelho não está pronto. Coloque-o em modo de pareamento e tente de novo.
+Mais aplicativos abertos

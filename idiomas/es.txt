@@ -1636,3 +1636,4 @@ Ventana
 Se acabó el tiempo antes de confirmar en el dispositivo.
 El dispositivo no aceptó. Borra este equipo de la lista de Bluetooth del dispositivo, ponlo en modo de emparejamiento e inténtalo de nuevo.
 El dispositivo no está listo. Ponlo en modo de emparejamiento e inténtalo de nuevo.
+Más aplicaciones abiertas

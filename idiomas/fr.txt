@@ -1636,3 +1636,4 @@ Fenêtre
 Le délai a expiré avant la confirmation sur l'appareil.
 L'appareil a refusé. Supprimez cet ordinateur de la liste Bluetooth de l'appareil, mettez-le en mode d'association et réessayez.
 L'appareil n'est pas prêt. Mettez-le en mode d'association et réessayez.
+Autres applications ouvertes

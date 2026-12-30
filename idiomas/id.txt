@@ -1636,3 +1636,4 @@ Jendela
 Waktu habis sebelum dikonfirmasi di perangkat.
 Perangkat menolak. Hapus komputer ini dari daftar Bluetooth perangkat, aktifkan mode pemasangan, lalu coba lagi.
 Perangkat belum siap. Aktifkan mode pemasangan, lalu coba lagi.
+Aplikasi terbuka lainnya

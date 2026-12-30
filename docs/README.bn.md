@@ -14,8 +14,8 @@ KShell UI উইন্ডোজের ইন্টারফেসের বদ�
 
 ## ডাউনলোড
 
-- [KShell-UI-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.2.exe): সবকিছু
-- [Universal-Store-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.2.exe): শুধু স্টোর
+- [KShell-UI-Setup-3.0.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.3.exe): সবকিছু
+- [Universal-Store-Setup-3.0.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.3.exe): শুধু স্টোর
 
 **ইনস্টল করার পর Windows থেকে সাইন আউট করে আবার সাইন ইন করুন।** মূল ইন্টারফেসের জায়গায় KShell UI আসার জন্য এটি জরুরি।
 

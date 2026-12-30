@@ -14,8 +14,8 @@ KShell UI, Windows के इंटरफ़ेस की जगह अपना
 
 ## डाउनलोड
 
-- [KShell-UI-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.2.exe): सब कुछ
-- [Universal-Store-Setup-3.0.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.2.exe): केवल स्टोर
+- [KShell-UI-Setup-3.0.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.0.3.exe): सब कुछ
+- [Universal-Store-Setup-3.0.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.0.3.exe): केवल स्टोर
 
 **इंस्टॉल करने के बाद Windows से साइन आउट करें और फिर से साइन इन करें।** KShell UI को मूल इंटरफ़ेस की जगह लेने के लिए यह ज़रूरी है।
 
