@@ -1435,3 +1435,7 @@ KShell UI needs Windows 10 version 1809 or newer.
 Windows 10 settings applied
 Windows 11 settings applied
 Project
+Type the name of a program, folder, document or website.
+Ctrl + Shift + Enter opens as administrator
+Programs
+All files

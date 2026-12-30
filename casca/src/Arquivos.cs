@@ -27,7 +27,12 @@ namespace Config {
     // Pedido de fora: seleciona os arquivos que o outro programa quer mostrar e vem para a frente.
     Ponte ponte; string pede; readonly HashSet<string> pedidos = new HashSet<string>(); DispatcherTimer tPede;
     void Mostrar(string n) { if (tPede == null) tPede = T(80, () => { if (g == null) return; var s = new HashSet<string>(pedidos, StringComparer.OrdinalIgnoreCase); pedidos.Clear(); Item prim = null; if (lista == g.Cam) { L.SelectedItems.Clear(); foreach (var i in itens) if (s.Contains(i.Nome ?? "")) { L.SelectedItems.Add(i); if (prim == null) prim = i; } } if (prim != null) L.ScrollIntoView(prim); else foreach (var x in s) { g.Sel = x; g.Rol = 0; Abrir(); break; } if (w.WindowState == WindowState.Minimized) w.WindowState = WindowState.Normal; w.Topmost = true; w.Activate(); w.Topmost = false; }); pedidos.Add(n); tPede.Stop(); tPede.Start(); }
-    void Apresentar() { ponte = new Ponte(h, g.Cam, n => w.Dispatcher.BeginInvoke((Action)(() => Mostrar(n))), c => w.Dispatcher.BeginInvoke((Action)(() => Ui.Tentar(() => Ir(c))))); w.Closed += (o, e) => ponte.Fechar();
+    void Apresentar() {
+#if TESTE
+      File.AppendAllText(@"C:\ponte-h.txt", "h=" + h + " real=" + new WindowInteropHelper(w).Handle + "\r\n");
+#endif
+      // Este aviso chega antes do que guarda o número da janela; com 0, o Windows recusa e ninguém consegue marcar o arquivo.
+      h = new WindowInteropHelper(w).EnsureHandle(); ponte = new Ponte(h, g.Cam, n => w.Dispatcher.BeginInvoke((Action)(() => Mostrar(n))), c => w.Dispatcher.BeginInvoke((Action)(() => Ui.Tentar(() => Ir(c))))); w.Closed += (o, e) => ponte.Fechar();
 #if TESTE
       if (File.Exists(@"C:\ponte.txt")) { var x = new DispatcherTimer { Interval = TimeSpan.FromSeconds(4) }; x.Tick += (o, e) => { x.Stop(); try { ponte.Simular(File.ReadAllText(@"C:\ponte.txt").Trim()); } catch (Exception z) { Dados.Erro(z); } }; x.Start(); }
 #endif

@@ -1435,3 +1435,7 @@ KShell UI 需要 Windows 10 版本 1809 或更高版本。
 Windows 10 适配
 Windows 11 适配
 投影
+输入程序、文件夹、文档或网站的名称。
+Ctrl + Shift + Enter 以管理员身份打开
+程序
+所有文件

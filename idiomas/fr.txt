@@ -1435,3 +1435,7 @@ KShell UI nécessite Windows 10 version 1809 ou plus récent.
 réglages pour Windows 10
 réglages pour Windows 11
 Projeter
+Saisissez le nom d'un programme, dossier, document ou site web.
+Ctrl + Maj + Entrée ouvre en tant qu'administrateur
+Programmes
+Tous les fichiers

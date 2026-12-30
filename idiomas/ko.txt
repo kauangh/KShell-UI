@@ -1435,3 +1435,7 @@ KShell UI에는 Windows 10 버전 1809 이상이 필요합니다.
 Windows 10용 설정
 Windows 11용 설정
 투사
+프로그램, 폴더, 문서 또는 웹사이트 이름을 입력하세요.
+Ctrl + Shift + Enter: 관리자 권한으로 열기
+프로그램
+모든 파일

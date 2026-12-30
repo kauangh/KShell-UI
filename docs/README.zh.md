@@ -12,8 +12,8 @@ KShell UI 用自己的任务栏、开始菜单、桌面、文件资源管理器�
 
 ## 下载
 
-- [KShell-UI-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.0.exe): 全部
-- [Universal-Store-Setup-2.9.0.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.0.exe): 仅商店
+- [KShell-UI-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-2.9.1.exe): 全部
+- [Universal-Store-Setup-2.9.1.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-2.9.1.exe): 仅商店
 
 **安装完成后，请注销 Windows 并重新登录。** 只有这样，KShell UI 才能取代原来的界面。
 

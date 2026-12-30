@@ -1435,3 +1435,7 @@ KShell UI richiede Windows 10 versione 1809 o successiva.
 impostazioni per Windows 10
 impostazioni per Windows 11
 Proietta
+Digita il nome di un programma, cartella, documento o sito.
+Ctrl + Maiusc + Invio apre come amministratore
+Programmi
+Tutti i file

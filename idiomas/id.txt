@@ -1435,3 +1435,7 @@ KShell UI memerlukan Windows 10 versi 1809 atau lebih baru.
 penyesuaian Windows 10
 penyesuaian Windows 11
 Proyeksikan
+Ketik nama program, folder, dokumen, atau situs web.
+Ctrl + Shift + Enter membuka sebagai administrator
+Program
+Semua file

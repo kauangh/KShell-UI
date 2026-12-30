@@ -1435,3 +1435,7 @@ KShell UI necesita Windows 10 versión 1809 o posterior.
 ajustes de Windows 10
 ajustes de Windows 11
 Proyectar
+Escribe el nombre de un programa, carpeta, documento o sitio web.
+Ctrl + Mayús + Entrar abre como administrador
+Programas
+Todos los archivos

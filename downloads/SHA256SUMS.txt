@@ -1,2 +1,2 @@
-793a2e86c8e64ca8b29c9d8f72143e58cbee4d26d6c341a83c39c796b30be445  KShell-UI-Setup-2.9.0.exe
-e9a88b06b2595d45a4b45679eb9fad41173e61e0d09bbd6d7e2cdae41afd9165  Universal-Store-Setup-2.9.0.exe
+24f312fb20fd1e0d0a207f05cb61dc8f4423e5d3959b7cc161582f5b8759ab95  KShell-UI-Setup-2.9.1.exe
+a1e92a0ae81bc7697a275e2c7b0cd493abaf22ff1c143c9180922065b843e913  Universal-Store-Setup-2.9.1.exe
