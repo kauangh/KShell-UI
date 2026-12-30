@@ -16,7 +16,6 @@ Al iniciar sesión en Windows
 Abrir en lugar de la barra y el Inicio de Windows
 Se inicia sola en cada inicio de sesión
 Usar en lugar de todo el Explorador
-Dejan de funcionar: aplicaciones de Microsoft Store, la Configuración original, avisos en pantalla y Windows + V
 Impedir que se abran el Inicio y la Búsqueda originales
 Vuelven si regresas al original o desinstalas
 Abrir carpetas en el nuevo explorador
@@ -1651,3 +1650,6 @@ No se pudo actualizar
 La versión {0} está disponible. Estás usando la {1}.
 Descargando la versión {0}
 La descarga se interrumpió. Revisa la conexión a Internet e inténtalo de nuevo.
+La próxima vez que inicies sesión, la interfaz se abre en lugar del Explorador, con su propio escritorio.
+Dejan de funcionar: la Configuración original, Seguridad de Windows, los avisos en pantalla y Windows + V.
+Para volver, mantén Mayús al iniciar sesión, usa esta página o ejecuta explorer.exe desde el Administrador de tareas (Ctrl + Mayús + Esc).

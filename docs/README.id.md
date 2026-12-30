@@ -14,14 +14,14 @@ KShell UI menggantikan antarmuka Windows dengan bilah tugas, menu Mulai, desktop
 
 ## Unduh
 
-- [KShell-UI-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.2.exe): semuanya
-- [Universal-Store-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.2.exe): hanya toko
+- [KShell-UI-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.3.exe): semuanya
+- [Universal-Store-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.3.exe): hanya toko
 
 **Setelah menginstal, keluar dari akun Windows lalu masuk lagi.** Ini diperlukan agar KShell UI menggantikan antarmuka asli.
 
 ## Penting
 
-Dalam mode penuh, aplikasi Microsoft Store, Pengaturan asli, notifikasi layar, dan Windows + V berhenti berfungsi.
+Dalam mode penuh, Pengaturan asli, notifikasi layar, dan Windows + V berhenti berfungsi.
 
 ## Kembali ke asli
 

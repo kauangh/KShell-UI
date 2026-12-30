@@ -14,14 +14,14 @@ KShell UI は、Windows の画面を Windows 11 風の独自のタスク バー�
 
 ## ダウンロード
 
-- [KShell-UI-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.2.exe): すべて
-- [Universal-Store-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.2.exe): ストアのみ
+- [KShell-UI-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.3.exe): すべて
+- [Universal-Store-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.3.exe): ストアのみ
 
 **インストール後、Windows からサインアウトし、もう一度サインインしてください。** KShell UI が元の画面に置き換わるために必要です。
 
 ## 重要
 
-完全モードでは、Microsoft Store アプリ、元の設定、画面上の通知、Windows + V が使えなくなります。
+完全モードでは、元の設定、画面上の通知、Windows + V が使えなくなります。
 
 ## 元に戻す
 

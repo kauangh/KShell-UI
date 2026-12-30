@@ -16,7 +16,6 @@ When signing in to Windows
 Open in place of the Windows taskbar and Start
 Starts by itself at every sign-in
 Use in place of the whole Explorer
-These stop working: Microsoft Store apps, the original Settings, on-screen notifications and Windows + V
 Prevent the original Start and Search from opening
 They come back if you return to the original or uninstall
 Open folders in the new explorer
@@ -1651,3 +1650,6 @@ Couldn't update
 Version {0} is available. You are using {1}.
 Downloading version {0}
 The download was interrupted. Check your internet connection and try again.
+Next time you sign in, the interface opens in place of Explorer, with its own desktop.
+These stop working: the original Settings, Windows Security, on-screen notifications and Windows + V.
+To go back, hold Shift while signing in, use this page, or run explorer.exe from Task Manager (Ctrl + Shift + Esc).

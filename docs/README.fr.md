@@ -14,14 +14,14 @@ KShell UI remplace l'interface de Windows par ses propres barre des tâches, men
 
 ## Télécharger
 
-- [KShell-UI-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.2.exe): tout
-- [Universal-Store-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.2.exe): la boutique seule
+- [KShell-UI-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.3.exe): tout
+- [Universal-Store-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.3.exe): la boutique seule
 
 **Après l'installation, déconnectez-vous de Windows puis reconnectez-vous.** C'est nécessaire pour que KShell UI remplace l'interface d'origine.
 
 ## Important
 
-En mode complet, les applications du Microsoft Store, les Paramètres d'origine, les notifications à l'écran et Windows + V ne fonctionnent plus.
+En mode complet, les Paramètres d'origine, les notifications à l'écran et Windows + V ne fonctionnent plus.
 
 ## Revenir en arrière
 

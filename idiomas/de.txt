@@ -16,7 +16,6 @@ Beim Anmelden bei Windows
 Anstelle von Windows-Taskleiste und Start öffnen
 Startet bei jeder Anmeldung von selbst
 Anstelle des gesamten Explorers verwenden
-Funktionieren nicht mehr: Microsoft Store-Apps, die originalen Einstellungen, Bildschirmhinweise und Windows + V
 Öffnen von originalem Start und Suche verhindern
 Kommen zurück, wenn Sie zum Original wechseln oder deinstallieren
 Ordner im neuen Explorer öffnen
@@ -1651,3 +1650,6 @@ Update nicht möglich
 Version {0} ist verfügbar. Sie verwenden {1}.
 Version {0} wird heruntergeladen
 Der Download wurde unterbrochen. Überprüfen Sie die Internetverbindung und versuchen Sie es erneut.
+Bei der nächsten Anmeldung öffnet sich die Oberfläche anstelle des Explorers, mit eigenem Desktop.
+Nicht mehr verfügbar: die originalen Einstellungen, Windows-Sicherheit, Bildschirmhinweise und Windows + V.
+Zum Zurückkehren beim Anmelden die Umschalttaste halten, diese Seite verwenden oder explorer.exe im Task-Manager ausführen (Strg + Umschalt + Esc).

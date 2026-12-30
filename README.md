@@ -14,14 +14,14 @@ KShell UI replaces the Windows interface with its own taskbar, Start menu, deskt
 
 ## Download
 
-- [KShell-UI-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.2.exe): everything
-- [Universal-Store-Setup-3.1.2.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.2.exe): only the store
+- [KShell-UI-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.3.exe): everything
+- [Universal-Store-Setup-3.1.3.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.3.exe): only the store
 
 **After installing, sign out of Windows and sign back in.** This is required for KShell UI to replace the original interface.
 
 ## Important
 
-In full mode, Microsoft Store apps, the original Settings, on-screen notifications and Windows + V stop working.
+In full mode, the original Settings, on-screen notifications and Windows + V stop working.
 
 ## Going back
 

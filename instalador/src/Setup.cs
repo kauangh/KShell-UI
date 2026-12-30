@@ -14,7 +14,7 @@ using System.Windows.Media.Imaging;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("KShell UI Setup")]
-[assembly: AssemblyVersion("3.1.2.0")]
+[assembly: AssemblyVersion("3.1.3.0")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace Config {
@@ -72,14 +72,14 @@ namespace Config {
     }
 #if SOLOJA
     public static void CriarAtalhos(bool mesa) {
-      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "3.1.2"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
+      if (Junto) return; var p = new[] { "Universal Store", "UniversalStore.exe", "" }; Atalho(Menu, p); if (mesa) Atalho(Mesa, p); else Apagar(Path.Combine(Mesa, "Universal Store.lnk")); string k = @"HKLM\" + Uni; Reg.Gravar(k, "DisplayName", "Universal Store"); Reg.Gravar(k, "DisplayVersion", "3.1.3"); Reg.Gravar(k, "Publisher", Autor); Reg.Gravar(k, "DisplayIcon", Loja); Reg.Gravar(k, "InstallLocation", Dir); Reg.Gravar(k, "UninstallString", "\"" + Tirar + "\" /desinstalar"); Reg.Gravar(k, "NoModify", 1); Reg.Gravar(k, "NoRepair", 1); Reg.Gravar(k, "EstimatedSize", (int)((new FileInfo(Loja).Length + new FileInfo(Tirar).Length) / 1024));
     }
 #else
     // Os atalhos podem ter sido criados em outro idioma.
     static void TirarAtalhos() { var l = new List<string>(Atalhos); l.AddRange(Nomes_Antigos); foreach (var a in l) if (!TemSoLoja || !a.StartsWith("Universal Store")) foreach (var t in new List<string>(Tx.Todas(a.Split('|')[0]))) Apagar(Path.Combine(Menu, t + ".lnk"), Path.Combine(Mesa, t + ".lnk")); }
     public static void CriarAtalhos(Escolhas e) {
       TirarAtalhos(); foreach (var a in Atalhos) { var p = a.Split('|'); p[0] = Tx.G(p[0]); bool tem = p[1] == "Interface.exe" ? e.Interface : p[1] != "UniversalStore.exe" || e.Store; if (!tem) continue; Atalho(Menu, p); if (e.Mesa && p[3] == "1") Atalho(Mesa, p); }
-      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|3.1.2", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
+      Reg.Gravar(@"HKLM\" + Uni, "DisplayName", "KShell UI"); foreach (var x in new[] { "DisplayVersion|3.1.3", "Publisher|" + Autor, "DisplayIcon|" + Path.Combine(Dir, "Interface.exe"), "InstallLocation|" + Dir, "UninstallString|\"" + Tirar + "\" /desinstalar" }) { var p = x.Split(new[] { '|' }, 2); Reg.Gravar(@"HKLM\" + Uni, p[0], p[1]); } long t = 0; foreach (var f in Directory.GetFiles(Dir)) t += new FileInfo(f).Length; foreach (var x in new[] { "NoModify", "NoRepair" }) Reg.Gravar(@"HKLM\" + Uni, x, 1); Reg.Gravar(@"HKLM\" + Uni, "EstimatedSize", (int)(t / 1024));
     }
 #endif
 #if SOLOJA
@@ -164,7 +164,7 @@ Removido = true;
     static bool V(string k) { return cx[k].IsChecked == true; } static void Depender() { }
 #else
     static bool V(string k) { return cx[k].IsEnabled && cx[k].IsChecked == true; }
-    static void Depender() { bool i = cx["interface"].IsChecked == true; foreach (var k in new[] { "iniciar", "inteiro", "bloquear", "pastas" }) cx[k].IsEnabled = i; if (cx["inteiro"].IsChecked == true) { cx["pastas"].IsChecked = true; cx["pastas"].IsEnabled = false; } }
+    static void Depender() { bool i = cx["interface"].IsChecked == true; foreach (var k in new[] { "iniciar", "bloquear", "pastas" }) cx[k].IsEnabled = i; if (cx["iniciar"].IsChecked == true) { cx["pastas"].IsChecked = true; cx["pastas"].IsEnabled = false; } }
 
 #endif
     static void Idioma() {
@@ -183,7 +183,7 @@ Removido = true;
       if (Win.Build > 0 && Win.Build < 17763) { Cab("Este Windows é antigo demais", "O KShell UI precisa do Windows 10 versão 1809 ou mais novo."); Botoes(null, null, "Fechar", Local.Instalado); return; }
       bool tem = Local.Instalado; Cab(tem ? "Atualizar o KShell UI" : "Instalar o KShell UI", Tx.G("Barra de tarefas, menu Iniciar, explorador de arquivos, Configurações e Universal Store. Nada do Windows é apagado.") + "\n" + Sistema());
       Sec("O que instalar"); Op("interface", "E737", "Barra de tarefas, Iniciar e Arquivos", "Ficam no lugar dos originais", true); Op("store", "E719", "Universal Store", "Novo visual, abre como administrador", true); Op("tarefas", "E9D9", "Gerenciador de Tarefas", "Abre no Ctrl + Alt + Del e no Ctrl + Shift + Esc. O do Windows continua guardado e volta ao desinstalar", Environment.Is64BitOperatingSystem && (!tem || !File.Exists(Path.Combine(Casca.Dir, Casca.ExeTarefas)) || Casca.Tarefas)); Op("mesa", "E8FC", "Atalhos na área de trabalho", "Configurações, Universal Store e Voltar ao Windows original", true);
-      Sec("Ao entrar no Windows"); Op("iniciar", "E7B5", "Abrir no lugar da barra e do Iniciar do Windows", "Começa sozinha em cada entrada", !tem || Casca.ComWindows); Op("inteiro", "E8AB", "Usar no lugar do Explorer inteiro", "Param: aplicativos da Microsoft Store, Configurações original, avisos na tela e Windows + V", Casca.Op("inteiro", "1") == "1"); Op("bloquear", "E72E", "Impedir que o Iniciar e o Pesquisar originais abram", "Voltam se você voltar ao original ou desinstalar", !tem || Casca.Op("bloquear", "1") == "1"); Op("pastas", "E838", "Abrir pastas no novo explorador", "Ao abrir uma pasta ou unidade por outros programas", !tem || Casca.Pastas);
+      Sec("Ao entrar no Windows"); Op("iniciar", "E7B5", "Abrir no lugar da barra e do Iniciar do Windows", "Começa sozinha em cada entrada", true); Op("bloquear", "E72E", "Impedir que o Iniciar e o Pesquisar originais abram", "Voltam se você voltar ao original ou desinstalar", !tem || Casca.Op("bloquear", "1") == "1"); Op("pastas", "E838", "Abrir pastas no novo explorador", "Ao abrir uma pasta ou unidade por outros programas", !tem || Casca.Pastas);
        Depender(); Botoes(tem ? "Atualizar agora" : "Instalar", Instalar, "Cancelar", tem); w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Loaded, (Action)Caber);
     }
 #endif
@@ -204,9 +204,10 @@ Removido = true;
     static void Perguntar() { Cab("Desinstalar?", "Remove a Universal Store deste computador. Os programas que você instalou por ela continuam."); Botoes("Desinstalar", () => Passos("Desinstalando", new List<KeyValuePair<string, Action>> { P("Remover a Universal Store", Local.Remover) }, () => { F<TextBlock>("Titulo").Text = "Removido"; Botoes(null, null, "Fechar", false); }), "Cancelar", false); Confirmar(); }
 #else
     // Atualização pedida pelo próprio KShell UI: mantém tudo como está neste computador e já começa.
-    static void Sozinho() { tela = Escolher; Escolher(); if (!cx.ContainsKey("mesa")) return; cx["interface"].IsChecked = Local.Tem("Interface.exe"); cx["store"].IsChecked = Local.Tem("UniversalStore.exe"); cx["mesa"].IsChecked = Local.TemNaMesa; Depender(); w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle, (Action)Instalar); }
+    // Quem instala à mão sempre fica com a interface no lugar do Explorer inteiro; a atualização respeita quem voltou ao Explorer pelas Configurações.
+    static bool sozinho; static void Sozinho() { sozinho = true; tela = Escolher; Escolher(); if (!cx.ContainsKey("mesa")) return; cx["interface"].IsChecked = Local.Tem("Interface.exe"); cx["store"].IsChecked = Local.Tem("UniversalStore.exe"); cx["mesa"].IsChecked = Local.TemNaMesa; cx["iniciar"].IsChecked = Casca.ComWindows || Casca.Substitui; Depender(); w.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.ApplicationIdle, (Action)Instalar); }
     static void Instalar() {
-      var e = new Escolhas { Interface = V("interface"), Store = V("store"), Iniciar = V("iniciar"), Inteiro = V("inteiro"), Bloquear = V("bloquear"), Pastas = V("pastas"), Mesa = V("mesa"), Tarefas = V("tarefas") };
+      var e = new Escolhas { Interface = V("interface"), Store = V("store"), Iniciar = V("iniciar"), Inteiro = V("iniciar") && (!sozinho || Casca.Op("inteiro", "1") == "1"), Bloquear = V("bloquear"), Pastas = V("pastas"), Mesa = V("mesa"), Tarefas = V("tarefas") };
       var l = new List<KeyValuePair<string, Action>> { P("Fechar as versões abertas", () => { Local.Fechar(); Casca.MostrarBarraOriginal(); }), P("Copiar os programas", () => Local.Arquivos(e)), P("Criar os atalhos", () => Local.CriarAtalhos(e)), P("Ajustar a entrada no Windows", () => { Local.Entrada(e); Casca.IdiomaDaLoja(Tx.Id); }), P("Confiar na assinatura destes programas", () => Local.Confiar(true)) }; if (e.Interface) l.Add(P("Abrir a interface", Local.Abrir));
       Passos("Instalando", l, () => { F<TextBlock>("Titulo").Text = "Tudo pronto"; F<TextBlock>("Sub").Text = e.Interface ? (e.Inteiro ? "Saia da conta e entre de novo para ela ficar no lugar do Explorer inteiro. " : "") + "A interface já está aberta. Para voltar ao original, use o botão direito em um espaço vazio da barra ou o atalho Voltar ao Windows original." : "Os programas estão no menu Iniciar."; if (Local.Recusou) F<TextBlock>("Sub").Text += "\n\n" + Tx.G("Assinatura") + ": " + Tx.G("O Windows recusou a alteração."); F<TextBlock>("Sub").Visibility = Visibility.Visible; Botoes("Abrir Configurações", () => { Process.Start(new ProcessStartInfo(Casca.Exe("Configuracoes.exe"), e.Interface ? "/pagina interface" : "") { UseShellExecute = true }); w.Close(); }, "Fechar", false); });
     }

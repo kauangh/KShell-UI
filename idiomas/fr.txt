@@ -16,7 +16,6 @@ Toujours inclus, avec les options de l'interface
 Ouvrir à la place de la barre et du menu Démarrer de Windows
 Démarre seule à chaque ouverture de session
 Utiliser à la place de tout l'Explorateur
-Ne fonctionnent plus : applications du Microsoft Store, Paramètres d'origine, notifications à l'écran et Windows + V
 Empêcher l'ouverture de Démarrer et Rechercher d'origine
 Ils reviennent si vous revenez à l'original ou désinstallez
 Ouvrir les dossiers dans le nouvel explorateur
@@ -1651,3 +1650,6 @@ Mise à jour impossible
 La version {0} est disponible. Vous utilisez la {1}.
 Téléchargement de la version {0}
 Le téléchargement a été interrompu. Vérifiez votre connexion Internet et réessayez.
+À la prochaine connexion, l'interface s'ouvre à la place de l'Explorateur, avec son propre bureau.
+Ne fonctionnent plus : les Paramètres d'origine, Sécurité Windows, les notifications à l'écran et Windows + V.
+Pour revenir, maintenez Maj pendant la connexion, utilisez cette page ou exécutez explorer.exe depuis le Gestionnaire des tâches (Ctrl + Maj + Échap).

@@ -16,7 +16,6 @@ All'accesso a Windows
 Apri al posto della barra e di Start di Windows
 Si avvia da sola a ogni accesso
 Usa al posto dell'intero Explorer
-Smettono di funzionare: app del Microsoft Store, Impostazioni originali, avvisi a schermo e Windows + V
 Impedisci l'apertura di Start e Ricerca originali
 Tornano se ripristini l'originale o disinstalli
 Apri le cartelle nel nuovo esplora file
@@ -1651,3 +1650,6 @@ Impossibile aggiornare
 È disponibile la versione {0}. Stai usando la {1}.
 Download della versione {0}
 Il download è stato interrotto. Controlla la connessione a Internet e riprova.
+Al prossimo accesso l'interfaccia si apre al posto di Esplora risorse, con un proprio desktop.
+Smettono di funzionare: le Impostazioni originali, Sicurezza di Windows, le notifiche sullo schermo e Windows + V.
+Per tornare indietro, tieni premuto Maiusc durante l'accesso, usa questa pagina o esegui explorer.exe da Gestione attività (Ctrl + Maiusc + Esc).
