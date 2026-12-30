@@ -11,7 +11,7 @@ namespace Config {
   abstract class Pagina {
     public string Id, Titulo, Glifo; public FrameworkElement Corpo; public readonly List<Button> Acoes = new List<Button>(); public string Busca = ""; public bool Filtra = true;
     public virtual void Abrir() { } public virtual void Sair() { } public virtual void Atualizar(Foto f) { } public virtual void Buscar(string s) { Busca = s; Atualizar(Motor.Ultima); } public virtual void Achar(string chave) { }
-    protected Button Acao(string g, string t, Action a) { var s = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(10, 0, 10, 0) }; var i = Ui.Icone(g, 14); s.Children.Add(i); s.Children.Add(Fab.Em(Fab.Linha(t, 13), 9)); var b = Fab.Leve(s, a, double.NaN, 34, t); Acoes.Add(b); return b; }
+    protected Button Acao(string g, string t, Action a) { var s = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(10, 0, 10, 0) }; var i = Ui.Icone(g, 14); s.Children.Add(i); s.Children.Add(Fab.Em(Fab.Linha(t, 13), 9)); var b = Fab.Leve(s, a, double.NaN, 34, t); b.ToolTip = t; Acoes.Add(b); return b; }
     protected bool Bate(params string[] v) { if (Busca == "") return true; foreach (var x in v) if (x != null && CultureInfo.CurrentCulture.CompareInfo.IndexOf(x, Busca, CompareOptions.IgnoreCase | CompareOptions.IgnoreNonSpace) >= 0) return true; return false; }
     public static int Cmp(string a, string b) { return string.Compare(a, b, StringComparison.CurrentCultureIgnoreCase); }
   }

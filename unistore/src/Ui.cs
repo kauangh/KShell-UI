@@ -15,6 +15,9 @@ namespace UniversalStore
 {
     public static class Ui
     {
+        [DllImport("user32.dll", EntryPoint = "GetWindowLongW")] static extern int GetWindowLong(IntPtr h, int i);
+        [DllImport("user32.dll", EntryPoint = "SetWindowLongW")] static extern int SetWindowLong(IntPtr h, int i, int v);
+        [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr a, int x, int y, int w, int t, int f);
         [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr h, int a, ref int v, int t);
 
         // Mesmas cores do app Configurações; as últimas linhas são só da loja.
@@ -69,6 +72,8 @@ namespace UniversalStore
             {
                 var h = new WindowInteropHelper(w).Handle;
                 if (h == IntPtr.Zero) return;
+                // Sem isto os botões do Windows aparecem por baixo dos nossos no fundo translúcido.
+                int est = GetWindowLong(h, -16); if ((est & 0x80000) != 0) { SetWindowLong(h, -16, est & ~0x80000); SetWindowPos(h, IntPtr.Zero, 0, 0, 0, 0, 0x37); }
                 int e = Escuro ? 1 : 0, mica = 2;
                 if (DwmSetWindowAttribute(h, 20, ref e, 4) != 0) DwmSetWindowAttribute(h, 19, ref e, 4);
                 bool ok = Sistema.Build >= 22621 && !SystemParameters.HighContrast && DwmSetWindowAttribute(h, 38, ref mica, 4) == 0;

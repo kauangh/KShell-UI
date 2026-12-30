@@ -44,13 +44,16 @@ namespace Config {
     public static event Action TemaMudou;
     // Fundo translúcido do Windows 11; sem suporte, usa cor sólida. tipo: 2 = janelas, 3 = painéis.
     public static void Vidro(Window w, int tipo, bool cantos) {
-      var h = new WindowInteropHelper(w).Handle; if (h == IntPtr.Zero) return; int v = Escuro ? 1 : 0, c = cantos ? 2 : 1; bool ok = false;
+      var h = new WindowInteropHelper(w).Handle; if (h == IntPtr.Zero) return; int v = Escuro ? 1 : 0, c = cantos ? 2 : 1; bool ok = false; if (tipo == 2) SemBotoes(h);
       try {
         Win.DwmSetWindowAttribute(h, 20, ref v, 4); Win.DwmSetWindowAttribute(h, 33, ref c, 4); bool quer = tipo != 3 && Win.Build >= 22621 && Reg.Num(Tm, "EnableTransparency", 1) == 1 && !SystemParameters.HighContrast; int t = quer ? tipo : 1;
         ok = Win.DwmSetWindowAttribute(h, 38, ref t, 4) == 0 && quer; if (ok) HwndSource.FromHwnd(h).CompositionTarget.BackgroundColor = Colors.Transparent;
       } catch { ok = false; }
       if (ok) w.SetResourceReference(Control.BackgroundProperty, tipo == 3 ? "Veu3" : "Nada"); else w.SetResourceReference(Control.BackgroundProperty, tipo == 3 ? "Painel" : "Janela");
     }
+    // O Windows desenha os botões dele por baixo do fundo translúcido, e eles apareciam dobrados com os nossos.
+    static void SemBotoes(IntPtr h) { try { int e = Win.GetWindowLong(h, -16); if ((e & 0x80000) == 0) return; Win.SetWindowLong(h, -16, e & ~0x80000); SetWindowPos(h, IntPtr.Zero, 0, 0, 0, 0, 0x37); } catch { } }
+    [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr a, int x, int y, int w, int t, int f);
     // Mantém o painel com aparência de ativo mesmo sem foco; senão o Windows apaga a transparência.
     public static IntPtr SempreAtivo(IntPtr h, int m, IntPtr w, IntPtr l, ref bool ok) { if (m == 0x86) { ok = true; return DefWindowProc(h, 0x86, (IntPtr)1, (IntPtr)(-1)); } return IntPtr.Zero; }
     [System.Runtime.InteropServices.DllImport("user32.dll")] static extern IntPtr DefWindowProc(IntPtr h, int m, IntPtr w, IntPtr l);
