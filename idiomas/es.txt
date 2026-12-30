@@ -1637,3 +1637,17 @@ Se acabó el tiempo antes de confirmar en el dispositivo.
 El dispositivo no aceptó. Borra este equipo de la lista de Bluetooth del dispositivo, ponlo en modo de emparejamiento e inténtalo de nuevo.
 El dispositivo no está listo. Ponlo en modo de emparejamiento e inténtalo de nuevo.
 Más aplicaciones abiertas
+Actualizaciones
+Compara con la versión publicada en GitHub
+Buscar actualizaciones
+Ya tienes la versión más reciente.
+Nueva versión de KShell UI
+Más tarde
+No se pudo comprobar. Revisa la conexión a Internet e inténtalo de nuevo.
+Avisar cuando haya una versión nueva
+Comprueba una vez después de iniciar sesión en Windows
+El archivo descargado no es el original y se eliminó.
+No se pudo actualizar
+La versión {0} está disponible. Estás usando la {1}.
+Descargando la versión {0}
+La descarga se interrumpió. Revisa la conexión a Internet e inténtalo de nuevo.

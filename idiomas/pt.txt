@@ -1637,3 +1637,17 @@ O tempo acabou antes da confirmação no aparelho.
 O aparelho não aceitou. Apague este computador da lista de Bluetooth do aparelho, coloque-o em modo de pareamento e tente de novo.
 O aparelho não está pronto. Coloque-o em modo de pareamento e tente de novo.
 Mais aplicativos abertos
+Atualizações
+Compara com a versão publicada no GitHub
+Verificar atualizações
+Você já está na versão mais nova.
+Nova versão do KShell UI
+Deixar para depois
+Não foi possível verificar. Confira a internet e tente de novo.
+Avisar quando houver versão nova
+Confere uma vez depois que você entra no Windows
+O arquivo baixado não é o original e foi apagado.
+Não foi possível atualizar
+A versão {0} está disponível. Você está usando a {1}.
+Baixando a versão {0}
+O download foi interrompido. Confira a internet e tente de novo.

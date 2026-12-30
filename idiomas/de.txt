@@ -1637,3 +1637,17 @@ Die Zeit ist abgelaufen, bevor am Gerät bestätigt wurde.
 Das Gerät hat abgelehnt. Entfernen Sie diesen Computer aus der Bluetooth-Liste des Geräts, aktivieren Sie den Kopplungsmodus und versuchen Sie es erneut.
 Das Gerät ist nicht bereit. Aktivieren Sie den Kopplungsmodus und versuchen Sie es erneut.
 Weitere geöffnete Apps
+Updates
+Vergleicht mit der auf GitHub veröffentlichten Version
+Nach Updates suchen
+Sie haben bereits die neueste Version.
+Neue Version von KShell UI
+Später
+Prüfung nicht möglich. Überprüfen Sie die Internetverbindung und versuchen Sie es erneut.
+Bei neuer Version benachrichtigen
+Prüft einmal nach der Anmeldung bei Windows
+Die heruntergeladene Datei ist nicht das Original und wurde gelöscht.
+Update nicht möglich
+Version {0} ist verfügbar. Sie verwenden {1}.
+Version {0} wird heruntergeladen
+Der Download wurde unterbrochen. Überprüfen Sie die Internetverbindung und versuchen Sie es erneut.

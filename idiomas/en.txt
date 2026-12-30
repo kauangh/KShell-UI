@@ -1637,3 +1637,17 @@ Time ran out before it was confirmed on the device.
 The device didn't accept. Remove this computer from the device's Bluetooth list, put it in pairing mode and try again.
 The device isn't ready. Put it in pairing mode and try again.
 More open apps
+Updates
+Compares with the version published on GitHub
+Check for updates
+You already have the latest version.
+New version of KShell UI
+Later
+Couldn't check. Check your internet connection and try again.
+Notify me when there's a new version
+Checks once after you sign in to Windows
+The downloaded file isn't the original and was deleted.
+Couldn't update
+Version {0} is available. You are using {1}.
+Downloading version {0}
+The download was interrupted. Check your internet connection and try again.

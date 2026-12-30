@@ -138,10 +138,23 @@ namespace Config {
 
   // Carrega ícones e miniaturas fora da thread da janela, um pedido por vez.
   static class Fila {
-    static readonly LinkedList<Action> l = new LinkedList<Action>(); static readonly object t = new object(); static bool on;
-    public static void Por(Action a, bool urgente = true) { lock (t) { if (urgente) l.AddFirst(a); else l.AddLast(a); if (!on) { on = true; for (int i = 0; i < 2; i++) { var th = new Thread(Rodar) { IsBackground = true, Priority = ThreadPriority.BelowNormal }; th.SetApartmentState(ApartmentState.STA); th.Start(); } } Monitor.Pulse(t); } }
-    static void Rodar() { while (true) { Action a; lock (t) { while (l.Count == 0) Monitor.Wait(t); a = l.First.Value; l.RemoveFirst(); } try { a(); } catch { } } }
-    public static void Imagem(string parse, IntPtr pidl, int px, bool mini, Action<ImageSource> ok) { Por(() => { var i = Sh.Imagem(parse, pidl, px, mini); if (i != null) Application.Current.Dispatcher.BeginInvoke((Action)(() => ok(i)), System.Windows.Threading.DispatcherPriority.Background); }); }
+    class Braco { public DateTime Desde; public bool Ocupado, Solto; }
+    static readonly LinkedList<Action> l = new LinkedList<Action>(); static readonly object t = new object(); static readonly List<Braco> bracos = new List<Braco>(); static Timer ronda; static int soltos;
+    static void Novo() { var b = new Braco(); bracos.Add(b); var th = new Thread(() => Rodar(b)) { IsBackground = true, Priority = ThreadPriority.BelowNormal }; th.SetApartmentState(ApartmentState.STA); th.Start(); }
+    public static void Por(Action a, bool urgente = true) { lock (t) { if (urgente) l.AddFirst(a); else l.AddLast(a); if (bracos.Count == 0) { ronda = new Timer(_ => Rever()); for (int i = 0; i < 2; i++) Novo(); } Monitor.Pulse(t); ronda.Change(5000, Timeout.Infinite); } }
+    // Um ícone que trava dentro do Windows não pode segurar os outros: outra linha de trabalho assume o lugar dela.
+    static void Rever() { lock (t) { bool falta = false; foreach (var b in bracos.ToArray()) if (b.Ocupado) { if ((DateTime.UtcNow - b.Desde).TotalSeconds < 5) falta = true; else if (soltos < 8) { soltos++; b.Solto = true; bracos.Remove(b); Novo(); } } if (falta || l.Count > 0) ronda.Change(3000, Timeout.Infinite); } }
+    static void Rodar(Braco b) { while (true) { Action a; lock (t) { b.Ocupado = false; if (b.Solto) { soltos--; return; } while (l.Count == 0) Monitor.Wait(t); a = l.First.Value; l.RemoveFirst(); b.Ocupado = true; b.Desde = DateTime.UtcNow; } try { a(); } catch { } } }
+    // Se o Windows não entregar o ícone agora (comum logo depois de um jogo), tenta de novo algumas vezes.
+    public static void Imagem(string parse, IntPtr pidl, int px, bool mini, Action<ImageSource> ok, int vez = 0) { Por(() => {
+#if TESTE
+      if (Falhar(parse)) { if (vez < 4) Depois(parse, pidl, px, mini, ok, vez); return; }
+#endif
+      var i = Sh.Imagem(parse, pidl, px, mini); if (i != null) Application.Current.Dispatcher.BeginInvoke((Action)(() => ok(i)), System.Windows.Threading.DispatcherPriority.Background); else if (vez < 4) Depois(parse, pidl, px, mini, ok, vez); }); }
+    static void Depois(string parse, IntPtr pidl, int px, bool mini, Action<ImageSource> ok, int vez) { Application.Current.Dispatcher.BeginInvoke((Action)(() => { var r = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(1 << vez) }; r.Tick += (o, e) => { r.Stop(); Imagem(parse, pidl, px, mini, ok, vez + 1); }; r.Start(); })); }
+#if TESTE
+    static bool Falhar(string p) { try { if (p == null || !File.Exists(@"C:\icones.txt")) return false; var m = File.ReadAllText(@"C:\icones.txt").Trim(); if (m == "trava" && (p.EndsWith("b2.txt") || p.EndsWith("c3.txt"))) Thread.Sleep(600000); return m == "falha"; } catch { return false; } }
+#endif
   }
 
   class Jan { public IntPtr H; public string Titulo, Exe, Aumid; public int Pid; }
@@ -152,6 +165,12 @@ namespace Config {
     [DllImport("user32.dll")] public static extern bool IsWindow(IntPtr h);
     [DllImport("user32.dll")] public static extern bool IsIconic(IntPtr h);
     [DllImport("user32.dll")] static extern bool IsHungAppWindow(IntPtr h);
+    [DllImport("user32.dll", EntryPoint = "SystemParametersInfoW")] static extern bool SpiM(int a, int b, int[] v, int f);
+    // Sem o Explorer, uma janela minimizada vira um retângulo pequeno acima da barra. Aqui elas ficam escondidas, e o ajuste é refeito se algum programa o desfizer.
+    public static void Esconder() {
+      var v = new[] { 20, 0, 0, 0, 0 }; if (!SpiM(0x2B, 20, v, 0) || (v[4] & 8) == 0) SpiM(0x2C, 20, new[] { 20, 0, 0, 0, 8 }, 0);
+      EnumWindows((h, l) => { RECT r; if (IsIconic(h) && IsWindowVisible(h) && GetWindowRect(h, out r) && r.L > -20000 && r.T > -20000) SetWindowPos(h, IntPtr.Zero, -32000, -32000, 0, 0, 0x4015); return true; }, IntPtr.Zero);
+    }
     [DllImport("user32.dll")] static extern IntPtr GetWindow(IntPtr h, int c);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern int GetWindowText(IntPtr h, StringBuilder s, int n);
     [DllImport("user32.dll", CharSet = CharSet.Unicode)] public static extern int GetClassName(IntPtr h, StringBuilder s, int n);

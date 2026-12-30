@@ -1637,3 +1637,17 @@ Waktu habis sebelum dikonfirmasi di perangkat.
 Perangkat menolak. Hapus komputer ini dari daftar Bluetooth perangkat, aktifkan mode pemasangan, lalu coba lagi.
 Perangkat belum siap. Aktifkan mode pemasangan, lalu coba lagi.
 Aplikasi terbuka lainnya
+Pembaruan
+Membandingkan dengan versi yang diterbitkan di GitHub
+Periksa pembaruan
+Anda sudah memakai versi terbaru.
+Versi baru KShell UI
+Nanti
+Tidak dapat memeriksa. Periksa koneksi internet lalu coba lagi.
+Beri tahu saat ada versi baru
+Memeriksa sekali setelah Anda masuk ke Windows
+File yang diunduh bukan yang asli dan telah dihapus.
+Tidak dapat memperbarui
+Versi {0} tersedia. Anda memakai {1}.
+Mengunduh versi {0}
+Unduhan terputus. Periksa koneksi internet lalu coba lagi.

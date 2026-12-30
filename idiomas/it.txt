@@ -1637,3 +1637,17 @@ Il tempo è scaduto prima della conferma sul dispositivo.
 Il dispositivo non ha accettato. Elimina questo computer dall'elenco Bluetooth del dispositivo, mettilo in modalità di associazione e riprova.
 Il dispositivo non è pronto. Mettilo in modalità di associazione e riprova.
 Altre app aperte
+Aggiornamenti
+Confronta con la versione pubblicata su GitHub
+Verifica aggiornamenti
+Hai già la versione più recente.
+Nuova versione di KShell UI
+Più tardi
+Impossibile verificare. Controlla la connessione a Internet e riprova.
+Avvisa quando c'è una nuova versione
+Controlla una volta dopo l'accesso a Windows
+Il file scaricato non è l'originale ed è stato eliminato.
+Impossibile aggiornare
+È disponibile la versione {0}. Stai usando la {1}.
+Download della versione {0}
+Il download è stato interrotto. Controlla la connessione a Internet e riprova.

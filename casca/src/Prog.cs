@@ -21,13 +21,12 @@ namespace Config {
     [DllImport("user32.dll")] static extern bool SetShellWindow(IntPtr h);
     [DllImport("kernel32.dll", CharSet = CharSet.Unicode)] static extern IntPtr OpenEvent(int a, bool i, string n);
     [DllImport("kernel32.dll")] static extern bool SetEvent(IntPtr h);
-    [DllImport("user32.dll", EntryPoint = "SystemParametersInfoW")] static extern bool SpiM(int a, int b, int[] v, int f);
     public static string Exe { get { return System.Reflection.Assembly.GetExecutingAssembly().Location; } }
 
     [STAThread]
     static int Main(string[] a) {
       AppDomain.CurrentDomain.UnhandledException += (o, e) => Dados.Erro(e.ExceptionObject as Exception ?? new Exception("erro")); string m = a.Length > 0 ? a[0].ToLower() : "";
-      if (m == "/restaurar") return Restaurar(); 
+      if (m == "/restaurar") return Restaurar(); if (m == "/versao") try { return Atualiza.Rodar(a.Length > 1 && a[1] == "agora"); } catch (Exception e) { Dados.Erro(e); return 3; }
 #if TESTE
       if (m == "/moldura") { File.WriteAllText(@"C:\moldura.txt", Sh.ProvaMoldura()); return 0; }
 #endif
@@ -63,7 +62,7 @@ namespace Config {
     static Mutex marcaVigia, marcaBarra;
     static int Vigiar(bool completo) {
       bool novo; marcaVigia = new Mutex(true, "InterfaceKauanVigia", out novo); if (!novo) return 0; try { if (Casca.Admin) Casca.LimparCompat(); } catch (Exception e) { Dados.Erro(e); }
-      var quedas = new List<DateTime>(); while (true) {
+      Atualiza.Vigiar(); var quedas = new List<DateTime>(); while (true) {
         Process p; try { p = Process.Start(new ProcessStartInfo(Exe, "/barra" + (completo ? " completo" : "")) { UseShellExecute = false }); } catch (Exception e) { Dados.Erro(e); Devolver(completo); return 1; } p.WaitForExit(); int c = p.ExitCode; if (c == 77) continue; if (c == 79) return 0; if (c == 0 || c == 78) { Devolver(completo && c == 78); return 0; }
         quedas.Add(DateTime.Now); quedas.RemoveAll(x => (DateTime.Now - x).TotalSeconds > 60); if (quedas.Count >= 3) { Devolver(completo); return 1; } Thread.Sleep(400);
       }
@@ -81,7 +80,7 @@ namespace Config {
       visto = File.GetLastWriteTimeUtc(Recado_); Telas.Iniciar(); if (!Completo) { for (int i = 0; i < 400 && Jans.BarraOriginal() == IntPtr.Zero && !Teste; i++) Thread.Sleep(100); Barra.Original(false); }
       if (Dados.Op("bloquear", "0") == "1") try { Casca.Bloquear(true); Casca.Encerrar(); } catch (Exception e) { Dados.Erro(e); }
       Jans.SetCurrentProcessExplicitAppUserModelID("Kauan.Interface"); if (Reg.Num(@"HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Personalize", "SystemUsesLightTheme", 1) != Reg.Num(@"HKCU\SOFTWARE\Microsoft\Windows\CurrentVersion\Themes\Personalize", "AppsUseLightTheme", 1)) { }
-      Ui.ChaveModo = "SystemUsesLightTheme"; var app = Novo(); Ui.AoRecado = s => Balao.Mostrar(null, s); app.ShutdownMode = ShutdownMode.OnExplicitShutdown; new Iniciar(); new Rapido(); new Avisos(); if (Completo) { SpiM(0x2C, 20, new[] { 20, 0, 0, 0, 8 }, 0); Mesa.Chamar(); Bandeja.Aviso = Balao.Mostrar; } var b = new Barra(); b.Show(); Teclas.Iniciar(); Apps.Atualizar(); if (Completo && Primeira()) Partida(); app.SessionEnding += (o, e) => { Saindo = true; Environment.ExitCode = 79; app.Shutdown(79); };
+      Ui.ChaveModo = "SystemUsesLightTheme"; var app = Novo(); Ui.AoRecado = s => Balao.Mostrar(null, s); app.ShutdownMode = ShutdownMode.OnExplicitShutdown; new Iniciar(); new Rapido(); new Avisos(); if (Completo) { Jans.Esconder(); Mesa.Chamar(); Bandeja.Aviso = Balao.Mostrar; } var b = new Barra(); b.Show(); Teclas.Iniciar(); Apps.Atualizar(); if (Completo && Primeira()) Partida(); app.SessionEnding += (o, e) => { Saindo = true; Environment.ExitCode = 79; app.Shutdown(79); };
       if (Dados.Op("ola", "") == "") { Dados.Por("ola", 1); Balao.Mostrar("Sua interface está ativa", "Clique com o botão direito em um espaço vazio da barra para mudar a aparência ou voltar para a barra do Windows."); } try { Environment.ExitCode = 0; return app.Run(); } finally { Teclas.Parar(); Bandeja.Parar(); if (!Completo) Barra.Original(true); }
     }
     public static Application Novo() {

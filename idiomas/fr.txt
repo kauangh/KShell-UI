@@ -1637,3 +1637,17 @@ Le délai a expiré avant la confirmation sur l'appareil.
 L'appareil a refusé. Supprimez cet ordinateur de la liste Bluetooth de l'appareil, mettez-le en mode d'association et réessayez.
 L'appareil n'est pas prêt. Mettez-le en mode d'association et réessayez.
 Autres applications ouvertes
+Mises à jour
+Compare avec la version publiée sur GitHub
+Rechercher des mises à jour
+Vous avez déjà la dernière version.
+Nouvelle version de KShell UI
+Plus tard
+Vérification impossible. Vérifiez votre connexion Internet et réessayez.
+M'avertir quand une nouvelle version est disponible
+Vérifie une fois après la connexion à Windows
+Le fichier téléchargé n'est pas l'original et a été supprimé.
+Mise à jour impossible
+La version {0} est disponible. Vous utilisez la {1}.
+Téléchargement de la version {0}
+Le téléchargement a été interrompu. Vérifiez votre connexion Internet et réessayez.

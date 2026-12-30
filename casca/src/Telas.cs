@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Windows;
+using System.Windows.Media;
 
 namespace Config {
   // Tamanho da tela lido na hora. Os valores do WPF ficam guardados e podem estar velhos logo depois de uma troca.
@@ -24,7 +25,7 @@ namespace Config {
     // A escala vale para o processo inteiro desde que ele abre, por isso pede reabertura. O Windows muda a escala sozinho em resoluções baixas, então só conta com a tela parada e fora de jogo.
     static int ultima = -1; public static bool EscalaMudou() { int e = Escala(); if (e < 0 || escala0 < 0 || e == escala0 || agitou || Tela.Temporaria) { vezes = 0; return false; } if (e != ultima) { ultima = e; vezes = 0; return false; } return ++vezes >= 3; }
     // Depois de um jogo em tela cheia a placa de vídeo pode perder o que já estava desenhado; isto refaz tudo.
-    public static void Redesenhar(Window w) { var s = PresentationSource.FromVisual(w) as System.Windows.Interop.HwndSource; if (s == null || s.CompositionTarget == null) return; var t = s.CompositionTarget; var a = t.RenderMode; t.RenderMode = System.Windows.Interop.RenderMode.SoftwareOnly; w.InvalidateVisual(); w.UpdateLayout(); w.Dispatcher.BeginInvoke((Action)(() => { try { t.RenderMode = a; w.InvalidateVisual(); RedrawWindow(s.Handle, IntPtr.Zero, IntPtr.Zero, 0x185); } catch { } }), System.Windows.Threading.DispatcherPriority.ApplicationIdle); }
+    public static void Redesenhar(Window w) { var s = PresentationSource.FromVisual(w) as System.Windows.Interop.HwndSource; if (s == null || s.CompositionTarget == null) return; if (RenderOptions.ProcessRenderMode == System.Windows.Interop.RenderMode.SoftwareOnly) { w.InvalidateVisual(); RedrawWindow(s.Handle, IntPtr.Zero, IntPtr.Zero, 0x185); return; } var t = s.CompositionTarget; var a = t.RenderMode; t.RenderMode = System.Windows.Interop.RenderMode.SoftwareOnly; w.InvalidateVisual(); w.UpdateLayout(); w.Dispatcher.BeginInvoke((Action)(() => { try { t.RenderMode = a; w.InvalidateVisual(); RedrawWindow(s.Handle, IntPtr.Zero, IntPtr.Zero, 0x185); } catch { } }), System.Windows.Threading.DispatcherPriority.ApplicationIdle); }
     [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool RedrawWindow(IntPtr h, IntPtr r, IntPtr g, int f);
   }
 }

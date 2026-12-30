@@ -54,7 +54,7 @@ namespace Config {
     void Registrar() {
       object l = Local(pasta), nada = null; if (l == null) return; js = (IJanelasPasta)new JanelasPasta(); const int Classe = 1; string erro = ""; int c = 0; try { c = js.RegisterPending(GetCurrentThreadId(), ref l, ref nada, Classe); } catch (Exception e) { erro = " espera: 0x" + e.HResult.ToString("X8"); }
       foreach (int k in new[] { Classe, 0, 2 }) try { cookie = js.Register(this, h.ToInt32(), k); if (cookie != 0) break; } catch (Exception e) { erro += " classe " + k + ": " + e.GetType().Name + " 0x" + e.HResult.ToString("X8"); }
-      if (cookie == 0) { if (c != 0) try { js.Revoke(c); } catch { } js = null; Dados.Erro(new Exception("mostrar na pasta 3.0.3: janela " + h + erro)); return; }
+      if (cookie == 0) { if (c != 0) try { js.Revoke(c); } catch { } js = null; Dados.Erro(new Exception("mostrar na pasta 3.1.0: janela " + h + erro)); return; }
 #if TESTE
       File.AppendAllText(@"C:\ponte-h.txt", "registrada: " + cookie + erro + "\r\n");
 #endif
