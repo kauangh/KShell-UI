@@ -26,7 +26,7 @@ namespace Config {
     [STAThread]
     static int Main(string[] a) {
       AppDomain.CurrentDomain.UnhandledException += (o, e) => Dados.Erro(e.ExceptionObject as Exception ?? new Exception("erro")); string m = a.Length > 0 ? a[0].ToLower() : "";
-      if (m == "/restaurar") return Restaurar(); if (m == "/versao") try { return Atualiza.Rodar(a.Length > 1 && a[1] == "agora"); } catch (Exception e) { Dados.Erro(e); return 3; }
+      if (m == "/redes") return a.Length > 2 ? Wifi.Entregar(a[1], a[2]) : 2; if (m == "/restaurar") return Restaurar(); if (m == "/versao") try { return Atualiza.Rodar(a.Length > 1 && a[1] == "agora"); } catch (Exception e) { Dados.Erro(e); return 3; }
 #if TESTE
       if (m == "/moldura") { File.WriteAllText(@"C:\moldura.txt", Sh.ProvaMoldura()); return 0; }
 #endif

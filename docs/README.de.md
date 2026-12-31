@@ -14,8 +14,8 @@ KShell UI ersetzt die Windows-Oberfläche durch eigene Taskleiste, Startmenü, D
 
 ## Herunterladen
 
-- [KShell-UI-Setup-3.1.4.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.4.exe): alles
-- [Universal-Store-Setup-3.1.4.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.4.exe): nur der Store
+- [KShell-UI-Setup-3.1.5.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/KShell-UI-Setup-3.1.5.exe): alles
+- [Universal-Store-Setup-3.1.5.exe](https://github.com/kauangh/KShell-UI/raw/main/downloads/Universal-Store-Setup-3.1.5.exe): nur der Store
 
 **Nach der Installation von Windows abmelden und wieder anmelden.** Das ist nötig, damit KShell UI die ursprüngliche Oberfläche ersetzt.
 

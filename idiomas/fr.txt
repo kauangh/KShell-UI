@@ -1653,7 +1653,5 @@ Le téléchargement a été interrompu. Vérifiez votre connexion Internet et r�
 À la prochaine connexion, l'interface s'ouvre à la place de l'Explorateur, avec son propre bureau.
 Ne fonctionnent plus : les Paramètres d'origine, Sécurité Windows, les notifications à l'écran et Windows + V.
 Pour revenir, maintenez Maj pendant la connexion, utilisez cette page ou exécutez explorer.exe depuis le Gestionnaire des tâches (Ctrl + Maj + Échap).
-La localisation a été activée uniquement pour lire cette liste et est de nouveau désactivée.
-Un réglage de cet ordinateur bloque la localisation, donc Windows masque les réseaux à proximité.
-Windows n'a pas affiché les réseaux à proximité. Réessayer redémarre le Wi-Fi et coupe la connexion quelques secondes.
-Supprimer le blocage et afficher les réseaux
+Windows n'a pas affiché les réseaux à proximité. Pour en rejoindre un, saisissez son nom dans « Ajouter un réseau masqué », dans Paramètres.
+Windows n'a pas affiché les réseaux à proximité. Pour en rejoindre un, saisissez son nom dans « Ajouter un réseau masqué ».

@@ -35,4 +35,4 @@ About 40 seconds after sign-in, a short-lived process reads `downloads/versao.tx
 
 ## Wi-Fi list and Location
 
-Windows 11 24H2 only gives the list of nearby networks to desktop programs while Location is on. When it is off, `config/src/Wifi.cs` turns it on, reads the list and puts every value back as it was. The interface does not read the location. If a policy blocks Location, nothing is changed until the user presses the button that removes the block.
+On Windows 11 24H2, Windows may refuse the list of nearby networks to desktop programs while Location is off. The interface does not turn Location on and does not read it. In that case `config/src/Wifi.cs` runs `Interface.exe /redes` once in the system account, through a scheduled task that is deleted right after, and reads the list from it. The exchange files stay in the program folder, where only administrators can write.

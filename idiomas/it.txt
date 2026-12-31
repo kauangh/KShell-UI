@@ -1653,7 +1653,5 @@ Il download è stato interrotto. Controlla la connessione a Internet e riprova.
 Al prossimo accesso l'interfaccia si apre al posto di Esplora risorse, con un proprio desktop.
 Smettono di funzionare: le Impostazioni originali, Sicurezza di Windows, le notifiche sullo schermo e Windows + V.
 Per tornare indietro, tieni premuto Maiusc durante l'accesso, usa questa pagina o esegui explorer.exe da Gestione attività (Ctrl + Maiusc + Esc).
-La posizione è stata attivata solo per leggere questo elenco ed è di nuovo disattivata.
-Un'impostazione di questo computer blocca la posizione, quindi Windows nasconde le reti vicine.
-Windows non ha mostrato le reti vicine. Riprovando il Wi-Fi si riavvia e la connessione cade per alcuni secondi.
-Rimuovi blocco e mostra reti
+Windows non ha mostrato le reti vicine. Per accedere a una, digita il nome in “Aggiungi rete nascosta”, in Impostazioni.
+Windows non ha mostrato le reti vicine. Per accedere a una, digita il nome in “Aggiungi rete nascosta”.

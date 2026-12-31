@@ -37,18 +37,17 @@ namespace Config {
       c.Children.Add(Ui.Expansor("E946", "Propriedades de " + w, s == 0 ? null : "Sinal " + s + "%, " + m + " Mbps", null, k => { NetworkInterface n = null; foreach (var x in NetworkInterface.GetAllNetworkInterfaces()) if (x.Id.Trim('{', '}').Equals(g.ToString(), StringComparison.OrdinalIgnoreCase)) n = x; if (n != null) Detalhes(k, n); else k.Children.Add(Ui.Sub("Sem detalhes de IP", null, null)); }));
     }
     static string Sinal(int s) { return s > 75 ? "E701" : s > 50 ? "E874" : s > 25 ? "E873" : "E872"; }
-    static void Redes(Pg p, StackPanel c, Guid g, bool procurar, bool religar = false) {
+    static void Redes(Pg p, StackPanel c, Guid g, bool procurar) {
       c.Children.Clear(); c.Children.Add(Ui.Girando("Procurando redes..."));
-      bool emp = false; Ui.Fundo(() => Wifi.Lista(g, procurar ? 2500 : 0, religar, out emp), l => {
+      Ui.Fundo(() => Wifi.Lista(g, procurar ? 2500 : 0), l => {
         if (!p.Viva) return; c.Children.Clear(); var d = new DockPanel(); var at = Ui.Botao("Atualizar", () => Redes(p, c, g, true)); at.Margin = new Thickness(0, 14, 0, 6); DockPanel.SetDock(at, Dock.Right); d.Children.Add(at); d.Children.Add(Ui.Secao("Redes disponíveis")); c.Children.Add(d); if (l.Count == 0) c.Children.Add(Ui.Aviso("Nenhuma rede por perto."));
         foreach (var r in l) { var x = r; c.Children.Add(Ui.Expansor(Sinal(r.Sinal), r.Nome, (r.Conectada ? "Conectada, " : "") + (r.Segura ? "segura" : "aberta") + (r.Salva && !r.Conectada ? ", salva" : ""), null, k => Rede(p, k, c, g, x))); }
-        if (emp) c.Children.Add(Ui.Aviso("A Localização foi ligada só para ler esta lista e já voltou a ficar desligada."));
-      }, m => { if (!p.Viva) return; c.Children.Clear(); if (m == Wifi.SemLocal) { bool bl = false; Ui.Fundo(() => { bl = Localizacao.Bloqueada; return Wifi.Salvas(g); }, l => { if (p.Viva) { c.Children.Clear(); SemLista(p, c, g, l, bl); } }, z => { }); } else c.Children.Add(Ui.Aviso(m, "Tentar de novo", () => Redes(p, c, g, true), "E7BA")); });
+      }, m => { if (!p.Viva) return; c.Children.Clear(); if (m == Wifi.SemLocal) Ui.Fundo(() => Wifi.Salvas(g), l => { if (p.Viva) { c.Children.Clear(); SemLista(p, c, g, l); } }, z => { }); else c.Children.Add(Ui.Aviso(m, "Tentar de novo", () => Redes(p, c, g, true), "E7BA")); });
     }
     // O Windows negou mesmo assim: redes salvas para conectar, e um botão para resolver.
-    static void SemLista(Pg p, StackPanel c, Guid g, List<Rede> l, bool bl) {
+    static void SemLista(Pg p, StackPanel c, Guid g, List<Rede> l) {
       c.Children.Add(Ui.Secao("Redes salvas")); foreach (var r in l) { var x = r; c.Children.Add(Ui.Expansor("E701", r.Nome, r.Conectada ? "Conectada" : null, null, k => Rede(p, k, c, g, x))); }
-      var b = Ui.Botao(bl ? "Remover bloqueio" : "Tentar de novo", z => Ui.Executar(z, () => { if (bl) Localizacao.Desbloquear(); }, () => { if (p.Viva) Redes(p, c, g, true, !bl); })); c.Children.Add(Ui.Secao("Redes disponíveis")); c.Children.Add(Ui.Cartao("E81D", "Ver as redes por perto", bl ? "Uma configuração deste computador bloqueia a Localização, e com isso o Windows esconde as redes por perto." : "O Windows não mostrou as redes por perto. Tentar de novo reinicia o Wi-Fi, e a conexão cai por alguns segundos.", b));
+      c.Children.Add(Ui.Secao("Redes disponíveis")); c.Children.Add(Ui.Cartao("E701", "Ver as redes por perto", "O Windows não mostrou as redes por perto. Para entrar em uma delas, digite o nome em Adicionar rede oculta.", Ui.Botao("Tentar de novo", () => Redes(p, c, g, true))));
     }
     static void Rede(Pg p, StackPanel k, StackPanel c, Guid g, Rede r) {
       var s = new StackPanel { Margin = new Thickness(58, 4, 16, 16) }; k.Children.Add(s); Action fim = () => { if (p.Viva) App.Recarregar(); };

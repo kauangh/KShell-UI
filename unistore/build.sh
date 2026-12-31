@@ -8,14 +8,14 @@ cat > build/$1.rc <<X
 1 ICON "res/icone.ico"
 1 24 "res/app.manifest"
 1 VERSIONINFO
-FILEVERSION 3,1,4,0
-PRODUCTVERSION 3,1,4,0
+FILEVERSION 3,1,5,0
+PRODUCTVERSION 3,1,5,0
 BEGIN
  BLOCK "StringFileInfo" BEGIN BLOCK "041604B0" BEGIN
   VALUE "FileDescription", "$2"
   VALUE "ProductName", "Universal Store"
-  VALUE "FileVersion", "3.1.4"
-  VALUE "ProductVersion", "3.1.4"
+  VALUE "FileVersion", "3.1.5"
+  VALUE "ProductVersion", "3.1.5"
  END END
  BLOCK "VarFileInfo" BEGIN VALUE "Translation", 0x416, 1200 END
 END

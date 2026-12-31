@@ -1653,7 +1653,5 @@ O download foi interrompido. Confira a internet e tente de novo.
 Na próxima vez que você entrar, a interface abre no lugar do Explorer, com área de trabalho própria.
 Param de funcionar: Configurações original, Segurança do Windows, avisos na tela e Windows + V.
 Para voltar, segure Shift ao entrar, use esta página, ou execute explorer.exe pelo Gerenciador de Tarefas (Ctrl + Shift + Esc).
-A Localização foi ligada só para ler esta lista e já voltou a ficar desligada.
-Uma configuração deste computador bloqueia a Localização, e com isso o Windows esconde as redes por perto.
-O Windows não mostrou as redes por perto. Tentar de novo reinicia o Wi-Fi, e a conexão cai por alguns segundos.
-Remover bloqueio e mostrar redes
+O Windows não mostrou as redes por perto. Para entrar em uma delas, digite o nome em Adicionar rede oculta, nas Configurações.
+O Windows não mostrou as redes por perto. Para entrar em uma delas, digite o nome em Adicionar rede oculta.

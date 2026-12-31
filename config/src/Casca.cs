@@ -58,7 +58,20 @@ namespace Config {
         return Sch("/create /tn \"" + nome + "\" /xml \"" + f + "\" /f") == 0 && Sch("/query /tn \"" + nome + "\"") == 0;
       } catch { return false; } finally { try { File.Delete(f); } catch { } }
     }
-    public static void ApagarTarefa() { Reg.Apagar(Run, "Interface"); Sch("/delete /tn " + Tarefa + " /f"); foreach (var t in new[] { Ajudante, Elevar.Loja, Elevar.Config }) Sch("/delete /tn \"" + t + "\" /f"); }
+    // Roda uma vez um programa desta pasta na conta do sistema. O pedido fica na pasta do programa, onde só administrador escreve.
+    const string NoSistema = "KShell Redes";
+    public static bool RodarNoSistema(string prog, string args) {
+#if TESTE
+      Process.Start(new ProcessStartInfo(Exe(prog), args) { UseShellExecute = false }); return true;
+#else
+      string f = Path.Combine(Dir, "redes.xml"); try {
+        File.WriteAllText(f, "<?xml version=\"1.0\" encoding=\"UTF-16\"?>\r\n<Task version=\"1.2\" xmlns=\"http://schemas.microsoft.com/windows/2004/02/mit/task\"><RegistrationInfo><Description>KShell UI</Description></RegistrationInfo><Triggers /><Principals><Principal id=\"Author\"><UserId>S-1-5-18</UserId><RunLevel>HighestAvailable</RunLevel></Principal></Principals><Settings><DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries><StopIfGoingOnBatteries>false</StopIfGoingOnBatteries><ExecutionTimeLimit>PT1M</ExecutionTimeLimit><Priority>4</Priority></Settings><Actions Context=\"Author\"><Exec><Command>" + System.Security.SecurityElement.Escape(Exe(prog)) + "</Command><Arguments>" + args + "</Arguments></Exec></Actions></Task>", Encoding.Unicode);
+        return Sch("/create /tn \"" + NoSistema + "\" /xml \"" + f + "\" /f") == 0 && Sch("/run /tn \"" + NoSistema + "\"") == 0;
+      } catch { return false; } finally { try { File.Delete(f); } catch { } }
+#endif
+    }
+    public static void ApagarNoSistema() { Sch("/delete /tn \"" + NoSistema + "\" /f"); }
+    public static void ApagarTarefa() { Reg.Apagar(Run, "Interface"); Sch("/delete /tn " + Tarefa + " /f"); foreach (var t in new[] { Ajudante, NoSistema, Elevar.Loja, Elevar.Config }) Sch("/delete /tn \"" + t + "\" /f"); }
     // "Executar como administrador" marcado em Compatibilidade impede a entrada automática e faz até abrir pasta pedir permissão.
     // Os atalhos acompanham a troca de idioma.
     public static void RenomearAtalhos() { foreach (var k in new[] { /*~*/"Arquivos", /*~*/"Configurações do KShell UI", /*~*/"Voltar ao Windows original" }) { string novo = Tx.G(k); foreach (var d in new[] { Environment.SpecialFolder.Programs, Environment.SpecialFolder.DesktopDirectory }) { string p = Environment.GetFolderPath(d), alvo = Path.Combine(p, novo + ".lnk"); foreach (var t in Tx.Todas(k)) { var v = Path.Combine(p, t + ".lnk"); if (t != novo && File.Exists(v)) try { if (File.Exists(alvo)) File.Delete(alvo); File.Move(v, alvo); } catch { } } } } }
