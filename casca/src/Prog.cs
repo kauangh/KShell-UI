@@ -62,7 +62,7 @@ namespace Config {
     static Mutex marcaVigia, marcaBarra;
     static int Vigiar(bool completo) {
       bool novo; marcaVigia = new Mutex(true, "InterfaceKauanVigia", out novo); if (!novo) return 0; try { if (Casca.Admin) Casca.LimparCompat(); } catch (Exception e) { Dados.Erro(e); }
-      Atualiza.Vigiar(); var quedas = new List<DateTime>(); while (true) {
+      System.Threading.ThreadPool.QueueUserWorkItem(_ => Localizacao.DevolverSobra()); Atualiza.Vigiar(); var quedas = new List<DateTime>(); while (true) {
         Process p; try { p = Process.Start(new ProcessStartInfo(Exe, "/barra" + (completo ? " completo" : "")) { UseShellExecute = false }); } catch (Exception e) { Dados.Erro(e); Devolver(completo); return 1; } p.WaitForExit(); int c = p.ExitCode; if (c == 77) continue; if (c == 79) return 0; if (c == 0 || c == 78) { Devolver(completo && c == 78); return 0; }
         quedas.Add(DateTime.Now); quedas.RemoveAll(x => (DateTime.Now - x).TotalSeconds > 60); if (quedas.Count >= 3) { Devolver(completo); return 1; } Thread.Sleep(400);
       }

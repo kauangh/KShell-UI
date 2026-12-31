@@ -1653,3 +1653,7 @@ La descarga se interrumpió. Revisa la conexión a Internet e inténtalo de nuev
 La próxima vez que inicies sesión, la interfaz se abre en lugar del Explorador, con su propio escritorio.
 Dejan de funcionar: la Configuración original, Seguridad de Windows, los avisos en pantalla y Windows + V.
 Para volver, mantén Mayús al iniciar sesión, usa esta página o ejecuta explorer.exe desde el Administrador de tareas (Ctrl + Mayús + Esc).
+La ubicación se activó solo para leer esta lista y ya está desactivada de nuevo.
+Una configuración de este equipo bloquea la ubicación, por eso Windows oculta las redes cercanas.
+Windows no mostró las redes cercanas. Al intentarlo de nuevo se reinicia el Wi-Fi y la conexión se corta unos segundos.
+Quitar bloqueo y mostrar redes

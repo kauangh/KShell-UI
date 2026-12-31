@@ -32,3 +32,7 @@ The private key is not in this repository, so your build is not signed. Replace 
 ## Updates
 
 About 40 seconds after sign-in, a short-lived process reads `downloads/versao.txt` from this repository and compares it with `config/src/Versao.cs`. Nothing else is sent. If the version there is newer, the user is asked whether to update. The installer is only run if its SHA-256 matches `versao.txt` and it is signed with the certificate whose SHA-256 is in `Versao.cs`; a fork needs to change that value and the address. The check can be turned off in Settings.
+
+## Wi-Fi list and Location
+
+Windows 11 24H2 only gives the list of nearby networks to desktop programs while Location is on. When it is off, `config/src/Wifi.cs` turns it on, reads the list and puts every value back as it was. The interface does not read the location. If a policy blocks Location, nothing is changed until the user presses the button that removes the block.

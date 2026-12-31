@@ -12,8 +12,10 @@ namespace Config {
   // não basta: quem liga de verdade é o comando do próprio Windows.
   static class Localizacao {
     const string Cs = @"\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\", Pol = @"HKLM\SOFTWARE\Policies\Microsoft\Windows\LocationAndSensors";
-    public static bool Bloqueada { get { return Reg.Num(Pol, "DisableLocation") == 1; } }
-    public static void Desbloquear() { Reg.Apagar(Pol, "DisableLocation"); }
+    // Programas de "limpeza" do Windows costumam gravar uma destas.
+    const string PolApp = @"HKLM\SOFTWARE\Policies\Microsoft\Windows\AppPrivacy";
+    public static bool Bloqueada { get { return Reg.Num(Pol, "DisableLocation") == 1 || Reg.Num(Pol, "DisableWindowsLocationProvider") == 1 || Reg.Num("HKCU" + Pol.Substring(4), "DisableLocation") == 1 || Reg.Num(PolApp, "LetAppsAccessLocation") == 2; } }
+    public static void Desbloquear() { foreach (var n in new[] { "DisableLocation", "DisableWindowsLocationProvider" }) if (Reg.Num(Pol, n) == 1) Reg.Apagar(Pol, n); if (Reg.Num("HKCU" + Pol.Substring(4), "DisableLocation") == 1) Reg.Apagar("HKCU" + Pol.Substring(4), "DisableLocation"); if (Reg.Num(PolApp, "LetAppsAccessLocation") == 2) Reg.Apagar(PolApp, "LetAppsAccessLocation"); }
     // 0 = o sistema nega, 2 = a pessoa negou, 3 = o Windows vai perguntar, 4 = liberado. Esta consulta não mostra nenhum pedido.
     public static int Acesso() {
       try { var t = WinRt.T("Windows.Security.Authorization.AppCapabilityAccess.AppCapability", "Windows.Security"); var c = t.GetMethod("Create").Invoke(null, new object[] { "wiFiControl" }); return Convert.ToInt32(t.GetMethod("CheckAccess").Invoke(c, null)); } catch (Exception) { }
@@ -31,6 +33,44 @@ namespace Config {
       throw new Falha("O Windows não deixou ligar a Localização.");
     }
     public static void Desligar() { Mudar("location", false); Reg.Gravar("HKCU" + Cs + "location", "Value", "Deny"); }
+
+    // Empréstimo: liga a Localização só enquanto a lista de redes é lida e devolve tudo como estava. O que foi mudado fica anotado
+    // em um arquivo, para ser devolvido na próxima vez se o computador desligar no meio.
+    const string Srv = @"HKLM\SYSTEM\CurrentControlSet\Services\lfsvc";
+    static readonly string Pasta = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Interface"), Notas = System.IO.Path.Combine(Pasta, "localizacao.txt");
+    static void Trocar(string k, string n, object novo) {
+      var a = Reg.Ler(k, n); if (a != null && a.ToString() == novo.ToString()) return;
+      System.IO.Directory.CreateDirectory(Pasta); System.IO.File.AppendAllText(Notas, k + "|" + n + "|" + (a == null ? "-" : a is int ? "d" + a : "s" + a) + "\r\n"); Por(k, n, novo);
+    }
+    static void Por(string k, string n, object v) {
+      if (k == Srv) Exec.Rodar("sc.exe", "config lfsvc start= " + ((int)v == 4 ? "disabled" : (int)v == 2 ? "auto" : "demand")); else if (v == null) Reg.Apagar(k, n); else if (k == "HKLM" + Cs + "location") Mudar("location", v.ToString() == "Allow"); else Reg.Gravar(k, n, v);
+    }
+    static void Devolver() {
+      if (!System.IO.File.Exists(Notas)) return; var l = System.IO.File.ReadAllLines(Notas); bool parar = false;
+      for (int i = l.Length - 1; i >= 0; i--) { var p = l[i].Split('|'); if (p.Length != 3 || p[2].Length == 0) continue; try { if (p[0] == Srv && p[2] == "d4") parar = true; Por(p[0], p[1], p[2][0] == '-' ? null : p[2][0] == 'd' ? (object)int.Parse(p[2].Substring(1)) : p[2].Substring(1)); } catch (Exception) { } }
+      if (parar) Exec.Rodar("sc.exe", "stop lfsvc"); System.IO.File.Delete(Notas);
+    }
+    static T Um<T>(Func<T> f) { using (var m = new Mutex(false, @"Global\KShellLocalizacao")) { bool meu; try { meu = m.WaitOne(60000); } catch (AbandonedMutexException) { meu = true; } if (!meu) throw new Falha(Wifi.SemLocal); try { return f(); } finally { m.ReleaseMutex(); } } }
+    public static void DevolverSobra() { try { if (System.IO.File.Exists(Notas)) Um(() => { Devolver(); return 0; }); } catch (Exception) { } }
+    static void Reler() { Exec.Rodar("sc.exe", "stop camsvc"); Thread.Sleep(800); Exec.Rodar("sc.exe", "start camsvc"); }
+    // "pode" experimenta de verdade; "religar" diz se dá para reiniciar o serviço de Wi-Fi, que às vezes guarda a recusa antiga.
+    public static T Emprestar<T>(Func<bool> pode, Func<bool> religar, Func<T> f) {
+      return Um(() => {
+        var nota = new StringBuilder("acesso " + Acesso()); bool releu = false;
+        try {
+          Devolver(); string u = "HKCU" + Cs + "location";
+          if (Reg.Num(Srv, "Start", 3) == 4) Trocar(Srv, "Start", 3); if (Reg.Num(Srv + @"\Service\Configuration", "Status", 1) == 0) Trocar(Srv + @"\Service\Configuration", "Status", 1);
+          const string sen = @"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Sensor\Overrides\{BFA794E4-F964-4FDB-90F6-51056BFE4B44}"; if (Reg.Num(sen, "SensorPermissionState", 1) == 0) Trocar(sen, "SensorPermissionState", 1);
+          Trocar("HKLM" + Cs + "location", "Value", "Allow"); Trocar(u, "Value", "Allow"); Trocar(u + @"\NonPackaged", "Value", "Allow"); Trocar(u + @"\NonPackaged\" + System.Reflection.Assembly.GetEntryAssembly().Location.Replace('\\', '#'), "Value", "Allow"); Exec.Rodar("sc.exe", "start lfsvc");
+          bool ok = false; for (int i = 0; i < 12 && !(ok = pode()); i++) { if (i == 3) { releu = true; Reler(); } Thread.Sleep(400); } nota.Append(", ligada " + Acesso() + (ok ? " ok" : " negou"));
+          if (!ok && religar()) { Exec.Rodar("net.exe", "stop wlansvc /y"); Exec.Rodar("net.exe", "start wlansvc"); for (int i = 0; i < 20 && !(ok = pode()); i++) Thread.Sleep(500); nota.Append(ok ? ", reiniciou ok" : ", reiniciou e negou"); }
+          if (!ok) throw new Falha(Wifi.SemLocal); return f();
+        } catch (Exception e) { nota.Append(", " + e.Message); throw; }
+        finally { try { Devolver(); if (releu) Reler(); nota.Append(", devolvida " + Acesso()); } catch (Exception e) { nota.Append(", devolver: " + e.Message); } Guardar(nota.ToString()); }
+      });
+    }
+    // Últimas leituras em wifi.log, sem nome de rede, para achar o motivo se algum Windows ainda negar.
+    static void Guardar(string s) { try { var f = System.IO.Path.Combine(Pasta, "wifi.log"); if (System.IO.File.Exists(f) && new System.IO.FileInfo(f).Length > 30000) System.IO.File.Delete(f); System.IO.File.AppendAllText(f, DateTime.Now + " build " + Reg.Texto(@"HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion", "CurrentBuildNumber") + ": " + s + "\r\n"); } catch { } }
   }
 
   static class Wifi {
@@ -134,8 +174,23 @@ namespace Config {
       Usar(h => { WlanScan(h, ref g, IntPtr.Zero, IntPtr.Zero, IntPtr.Zero); return 0; });
 #endif
     }
-    public static List<Rede> Redes(Guid g) {
+    // Redes por perto. Com a Localização desligada, ela é ligada só durante a leitura; "emprestou" avisa que foi assim.
+    public static List<Rede> Lista(Guid g, int espera, bool religar, out bool emprestou) {
+      Func<List<Rede>> f = () => { Procurar(g); Thread.Sleep(espera); return Redes(g); }; emprestou = false;
+      if (PodeVer) try { return f(); } catch (Falha e) { if (e.Message != SemLocal) throw; }
+      if (Localizacao.Bloqueada) throw new Falha(SemLocal);
+      var l = Localizacao.Emprestar(() => Acessivel(g), () => religar || !Conectada(g), f); emprestou = true; return l;
+    }
 #if TESTE
+    static bool Conectada(Guid g) { return true; }
+    static bool Acessivel(Guid g) { if (PodeVer) return true; if (System.IO.File.ReadAllText(@"C:\semlocal.txt").Contains("nega")) return false; const string c = @"\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\location"; foreach (var k in new[] { "HKLM" + c, "HKCU" + c, "HKCU" + c + @"\NonPackaged" }) if (Reg.Texto(k, "Value") != "Allow") return false; return true; }
+#else
+    static bool Conectada(Guid g) { return Ativa(g); }
+    static bool Acessivel(Guid g) { return Usar(h => { IntPtr l; int r = WlanGetAvailableNetworkList(h, ref g, 0, IntPtr.Zero, out l); if (r == 0) WlanFreeMemory(l); return r != 5; }); }
+#endif
+    static List<Rede> Redes(Guid g) {
+#if TESTE
+      if (!Acessivel(g)) throw new Falha(SemLocal);
       return new List<Rede> { new Rede { Nome = "Casa_5G", Sinal = 90, Segura = true, Conectada = true, Salva = true, Perfil = "Casa_5G", Auth = 7 }, new Rede { Nome = "Oficina", Sinal = 62, Segura = true, Auth = 7, Salva = true, Perfil = "Oficina" }, new Rede { Nome = "Visitantes", Sinal = 40, Auth = 1 }, new Rede { Nome = "Vizinho & Cia <2G>", Sinal = 18, Segura = true, Auth = 9 } };
 #else
       return Usar(h => {

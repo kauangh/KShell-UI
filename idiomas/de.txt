@@ -1653,3 +1653,7 @@ Der Download wurde unterbrochen. Überprüfen Sie die Internetverbindung und ver
 Bei der nächsten Anmeldung öffnet sich die Oberfläche anstelle des Explorers, mit eigenem Desktop.
 Nicht mehr verfügbar: die originalen Einstellungen, Windows-Sicherheit, Bildschirmhinweise und Windows + V.
 Zum Zurückkehren beim Anmelden die Umschalttaste halten, diese Seite verwenden oder explorer.exe im Task-Manager ausführen (Strg + Umschalt + Esc).
+Der Standort wurde nur zum Lesen dieser Liste eingeschaltet und ist wieder ausgeschaltet.
+Eine Einstellung dieses Computers blockiert den Standort, daher blendet Windows Netzwerke in der Nähe aus.
+Windows hat keine Netzwerke in der Nähe angezeigt. Ein neuer Versuch startet das WLAN neu, die Verbindung ist einige Sekunden unterbrochen.
+Sperre entfernen und Netzwerke anzeigen

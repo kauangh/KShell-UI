@@ -1653,3 +1653,7 @@ Unduhan terputus. Periksa koneksi internet lalu coba lagi.
 Saat Anda masuk berikutnya, antarmuka terbuka menggantikan Explorer, dengan desktopnya sendiri.
 Yang berhenti berfungsi: Pengaturan asli, Keamanan Windows, notifikasi layar, dan Windows + V.
 Untuk kembali, tahan Shift saat masuk, gunakan halaman ini, atau jalankan explorer.exe dari Pengelola Tugas (Ctrl + Shift + Esc).
+Lokasi dinyalakan hanya untuk membaca daftar ini dan sekarang sudah mati lagi.
+Sebuah pengaturan di komputer ini memblokir Lokasi, sehingga Windows menyembunyikan jaringan di sekitar.
+Windows tidak menampilkan jaringan di sekitar. Mencoba lagi akan memulai ulang Wi-Fi dan koneksi terputus beberapa detik.
+Hapus blokir dan tampilkan jaringan

@@ -1653,3 +1653,7 @@ The download was interrupted. Check your internet connection and try again.
 Next time you sign in, the interface opens in place of Explorer, with its own desktop.
 These stop working: the original Settings, Windows Security, on-screen notifications and Windows + V.
 To go back, hold Shift while signing in, use this page, or run explorer.exe from Task Manager (Ctrl + Shift + Esc).
+Location was turned on only to read this list and is off again.
+A setting on this computer blocks Location, so Windows hides nearby networks.
+Windows did not show nearby networks. Trying again restarts Wi-Fi, and the connection drops for a few seconds.
+Remove block and show networks
